@@ -1,0 +1,29 @@
+trait	name	type	n	n_cases	n_controls	neff	h2	h2_z	selected	reason_code	flags	median_se	fit_unit	extra_variance	se_factor
+ASDC	ASDC	quantitative	751	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.168935	26.3799	0	1
+B_intermediate	B intermediate	quantitative	1918	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.028701	4.26068	0	1
+B_memory	B memory	quantitative	1921	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0295972	4.35503	0	1
+B_naive	B naive	quantitative	1920	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0213964	3.06014	0	1
+CD14_Mono	CD14 Mono	quantitative	1892	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0245823	3.6587	0	1
+CD16_Mono	CD16 Mono	quantitative	1876	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0297283	4.25103	0	1
+CD4_CTL	CD4 CTL	quantitative	1753	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0360109	4.96568	0	1
+CD4_Naive	CD4 Naive	quantitative	1924	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0153916	2.31011	0	1
+CD4_Proliferating	CD4 Proliferating	quantitative	1160	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.108469	17.6055	0	1
+CD4_TCM	CD4 TCM	quantitative	1925	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0143095	2.19939	0	1
+CD4_TEM	CD4 TEM	quantitative	1925	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0260626	3.77648	0	1
+CD8_Naive	CD8 Naive	quantitative	1918	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0244699	3.67028	0	1
+CD8_Proliferating	CD8 Proliferating	quantitative	1071	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.128975	20.1773	0	1
+CD8_TCM	CD8 TCM	quantitative	1924	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0265462	4.01349	0	1
+CD8_TEM	CD8 TEM	quantitative	1925	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0165203	2.40335	0	1
+HSPC	HSPC	quantitative	1390	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0798079	13.8404	0	1
+ILC	ILC	quantitative	1450	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.13679	20.4474	0	1
+MAIT	MAIT	quantitative	1906	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.033915	4.7907	0	1
+NK	NK	quantitative	1925	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0155259	2.23965	0	1
+NK_CD56bright	NK CD56bright	quantitative	1910	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0411523	6.00707	0	1
+NK_Proliferating	NK Proliferating	quantitative	1837	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0642925	10.0242	0	1
+Plasmablast	Plasmablast	quantitative	1450	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0863247	13.066	0	1
+Treg	Treg	quantitative	1925	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0324809	4.63308	0	1
+cDC1	cDC1	quantitative	867	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.125035	19.5709	0	1
+cDC2	cDC2	quantitative	1808	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0375158	6.15688	0	1
+dnT	dnT	quantitative	1737	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0882702	12.607	0	1
+gdT	gdT	quantitative	1916	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0333116	4.83907	0	1
+pDC	pDC	quantitative	1553	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.0731284	11.0861	0	1

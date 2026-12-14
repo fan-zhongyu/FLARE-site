@@ -1,0 +1,2508 @@
+spec_version: 1
+run:
+  name: panukbb137
+  seed: 20261203
+panel:
+  ancestry: EUR
+  cohort: Pan-UKBB
+traits:
+  - id: alanine_aminotransferase
+    name: Alanine aminotransferase
+    file: files/alanine_aminotransferase.tsv.gz
+    type: quantitative
+    'n': 400822
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: albumin
+    name: Albumin
+    file: files/albumin.tsv.gz
+    type: quantitative
+    'n': 367192
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: alkaline_phosphatase
+    name: Alkaline phosphatase
+    file: files/alkaline_phosphatase.tsv.gz
+    type: quantitative
+    'n': 400988
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: aspartate_aminotransferase
+    name: Aspartate aminotransferase
+    file: files/aspartate_aminotransferase.tsv.gz
+    type: quantitative
+    'n': 399482
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: c_reactive_protein
+    name: C-reactive protein
+    file: files/c_reactive_protein.tsv.gz
+    type: quantitative
+    'n': 400094
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: calcium
+    name: Calcium
+    file: files/calcium.tsv.gz
+    type: quantitative
+    'n': 367050
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: creatinine
+    name: Creatinine
+    file: files/creatinine.tsv.gz
+    type: quantitative
+    'n': 400761
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: cystatin_c
+    name: Cystatin C
+    file: files/cystatin_c.tsv.gz
+    type: quantitative
+    'n': 400940
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: gamma_glutamyltransferase
+    name: Gamma glutamyltransferase
+    file: files/gamma_glutamyltransferase.tsv.gz
+    type: quantitative
+    'n': 400751
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: glucose
+    name: Glucose
+    file: files/glucose.tsv.gz
+    type: quantitative
+    'n': 366759
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: glycated_haemoglobin_hba1c
+    name: Glycated haemoglobin (HbA1c)
+    file: files/glycated_haemoglobin_hba1c.tsv.gz
+    type: quantitative
+    'n': 400825
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hdl_cholesterol
+    name: HDL cholesterol
+    file: files/hdl_cholesterol.tsv.gz
+    type: quantitative
+    'n': 367021
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: igf1
+    name: IGF-1
+    file: files/igf1.tsv.gz
+    type: quantitative
+    'n': 398797
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: phosphate
+    name: Phosphate
+    file: files/phosphate.tsv.gz
+    type: quantitative
+    'n': 366484
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: SHBG
+    name: SHBG
+    file: files/SHBG.tsv.gz
+    type: quantitative
+    'n': 363650
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: testosterone
+    name: Testosterone
+    file: files/testosterone.tsv.gz
+    type: quantitative
+    'n': 363203
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: total_bilirubin
+    name: Total bilirubin
+    file: files/total_bilirubin.tsv.gz
+    type: quantitative
+    'n': 399286
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: triglycerides
+    name: Triglycerides
+    file: files/triglycerides.tsv.gz
+    type: quantitative
+    'n': 400639
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: urea
+    name: Urea
+    file: files/urea.tsv.gz
+    type: quantitative
+    'n': 400687
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: vitamin_d
+    name: Vitamin D
+    file: files/vitamin_d.tsv.gz
+    type: quantitative
+    'n': 383324
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: 3mm_cylindrical_power_R
+    name: 3mm cylindrical power (right)
+    file: files/3mm_cylindrical_power_R.tsv.gz
+    type: quantitative
+    'n': 85881
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: 3mm_strong_meridian_angle_L
+    name: 3mm strong meridian angle (left)
+    file: files/3mm_strong_meridian_angle_L.tsv.gz
+    type: quantitative
+    'n': 85874
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: 6mm_asymmetry_angle_L
+    name: 6mm asymmetry angle (left)
+    file: files/6mm_asymmetry_angle_L.tsv.gz
+    type: quantitative
+    'n': 46255
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: 6mm_asymmetry_index_L
+    name: 6mm asymmetry index (left)
+    file: files/6mm_asymmetry_index_L.tsv.gz
+    type: quantitative
+    'n': 46255
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: 6mm_strong_meridian_L
+    name: 6mm strong meridian (left)
+    file: files/6mm_strong_meridian_L.tsv.gz
+    type: quantitative
+    'n': 74603
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: age_at_first_intercourse
+    name: Age first had sexual intercourse
+    file: files/age_at_first_intercourse.tsv.gz
+    type: quantitative
+    'n': 370065
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: ankle_spacing_width
+    name: Ankle spacing width
+    file: files/ankle_spacing_width.tsv.gz
+    type: quantitative
+    'n': 242926
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: belief_in_meaningful_life
+    name: Belief that own life is meaningful
+    file: files/belief_in_meaningful_life.tsv.gz
+    type: quantitative
+    'n': 133194
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: birth_weight
+    name: Birth weight
+    file: files/birth_weight.tsv.gz
+    type: quantitative
+    'n': 239716
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: body_size_age_10_comparative
+    name: Comparative body size at age 10
+    file: files/body_size_age_10_comparative.tsv.gz
+    type: quantitative
+    'n': 413370
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: chronotype
+    name: Morning/evening person (chronotype)
+    file: files/chronotype.tsv.gz
+    type: quantitative
+    'n': 375390
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: corneal_resistance_factor_R
+    name: Corneal resistance factor (right)
+    file: files/corneal_resistance_factor_R.tsv.gz
+    type: quantitative
+    'n': 87199
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: DBP
+    name: Diastolic blood pressure, combined automated + manual reading, adjusted
+      by medication
+    file: files/DBP.tsv.gz
+    type: quantitative
+    'n': 417003
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: difficulty_sleeping
+    name: Sleeplessness / insomnia
+    file: files/difficulty_sleeping.tsv.gz
+    type: quantitative
+    'n': 420013
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: direct_LDL
+    name: LDL direct, adjusted by medication
+    file: files/direct_LDL.tsv.gz
+    type: quantitative
+    'n': 398402
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: eosinophil_count
+    name: Eosinophill count
+    file: files/eosinophil_count.tsv.gz
+    type: quantitative
+    'n': 407265
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: FEV1
+    name: Forced expiratory volume in 1-second (FEV1), predicted percentage
+    file: files/FEV1.tsv.gz
+    type: quantitative
+    'n': 137532
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: FEV1_FVC_ratio
+    name: FEV1/FVC ratio
+    file: files/FEV1_FVC_ratio.tsv.gz
+    type: quantitative
+    'n': 316932
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: fluid_intelligence_score
+    name: Fluid intelligence score
+    file: files/fluid_intelligence_score.tsv.gz
+    type: quantitative
+    'n': 135088
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: forced_vital_capacity
+    name: Forced vital capacity (FVC)
+    file: files/forced_vital_capacity.tsv.gz
+    type: quantitative
+    'n': 383471
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: frequency_of_alcohol
+    name: Frequency of drinking alcohol
+    file: files/frequency_of_alcohol.tsv.gz
+    type: quantitative
+    'n': 136187
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: guilt_for_drinking
+    name: Frequency of feeling guilt or remorse after drinking alcohol in last year
+    file: files/guilt_for_drinking.tsv.gz
+    type: quantitative
+    'n': 75091
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hand_grip_strength_L
+    name: Hand grip strength (left)
+    file: files/hand_grip_strength_L.tsv.gz
+    type: quantitative
+    'n': 418776
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: heel_bone_mineral_density
+    name: Heel bone mineral density (BMD)
+    file: files/heel_bone_mineral_density.tsv.gz
+    type: quantitative
+    'n': 242809
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: intra_ocular_pressure
+    name: Intra-ocular pressure, corneal-compensated (left)
+    file: files/intra_ocular_pressure.tsv.gz
+    type: quantitative
+    'n': 87054
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: lymphocyte_count
+    name: Lymphocyte count
+    file: files/lymphocyte_count.tsv.gz
+    type: quantitative
+    'n': 407265
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: lymphocyte_percent
+    name: Lymphocyte percentage
+    file: files/lymphocyte_percent.tsv.gz
+    type: quantitative
+    'n': 407282
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: max_digits_remembered
+    name: Maximum digits remembered correctly
+    file: files/max_digits_remembered.tsv.gz
+    type: quantitative
+    'n': 43741
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: maximum_heart_rate
+    name: Maximum heart rate during fitness test
+    file: files/maximum_heart_rate.tsv.gz
+    type: quantitative
+    'n': 61200
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mean_carotid_IMT
+    name: Mean carotid IMT (intima-medial thickness) at 210 degrees
+    file: files/mean_carotid_IMT.tsv.gz
+    type: quantitative
+    'n': 22559
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mean_corpuscular_hemoglobin_conc
+    name: Mean corpuscular haemoglobin concentration
+    file: files/mean_corpuscular_hemoglobin_conc.tsv.gz
+    type: quantitative
+    'n': 408000
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mean_corpuscular_volume
+    name: Mean corpuscular volume
+    file: files/mean_corpuscular_volume.tsv.gz
+    type: quantitative
+    'n': 407993
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mean_platelet_volume
+    name: Mean platelet (thrombocyte) volume
+    file: files/mean_platelet_volume.tsv.gz
+    type: quantitative
+    'n': 407987
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: monocyte_count
+    name: Monocyte count
+    file: files/monocyte_count.tsv.gz
+    type: quantitative
+    'n': 407265
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: monocyte_percent
+    name: Monocyte percentage
+    file: files/monocyte_percent.tsv.gz
+    type: quantitative
+    'n': 407270
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: multisite_chronic_pain
+    name: Multi-site chronic pain
+    file: files/multisite_chronic_pain.tsv.gz
+    type: quantitative
+    'n': 412985
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: narcolepsy
+    name: Daytime dozing / sleeping (narcolepsy)
+    file: files/narcolepsy.tsv.gz
+    type: quantitative
+    'n': 418874
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: neuroticism_score
+    name: Neuroticism score
+    file: files/neuroticism_score.tsv.gz
+    type: quantitative
+    'n': 341239
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: non-albumin_protein
+    name: Non-albumin protein
+    file: files/non-albumin_protein.tsv.gz
+    type: quantitative
+    'n': 368642
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: number_of_sexual_partners
+    name: Lifetime number of sexual partners
+    file: files/number_of_sexual_partners.tsv.gz
+    type: quantitative
+    'n': 345504
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: pairs_matching
+    name: Time to complete round
+    file: files/pairs_matching.tsv.gz
+    type: quantitative
+    'n': 413099
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: peak_expiratory_flow
+    name: Peak expiratory flow (PEF)
+    file: files/peak_expiratory_flow.tsv.gz
+    type: quantitative
+    'n': 383471
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: platelet_count
+    name: Platelet count
+    file: files/platelet_count.tsv.gz
+    type: quantitative
+    'n': 407992
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: platelet_distribution_width
+    name: Platelet distribution width
+    file: files/platelet_distribution_width.tsv.gz
+    type: quantitative
+    'n': 407987
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: pulse_pressure
+    name: Pulse pressure, combined automated + manual reading, adjusted by medication
+    file: files/pulse_pressure.tsv.gz
+    type: quantitative
+    'n': 417001
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: pulse_rate
+    name: Pulse rate, automated reading
+    file: files/pulse_rate.tsv.gz
+    type: quantitative
+    'n': 396667
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: pulse_wave_reflection_index
+    name: Pulse wave reflection index
+    file: files/pulse_wave_reflection_index.tsv.gz
+    type: quantitative
+    'n': 136938
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: rbc_count
+    name: Red blood cell (erythrocyte) count
+    file: files/rbc_count.tsv.gz
+    type: quantitative
+    'n': 407995
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: rbc_distribution_width
+    name: Red blood cell (erythrocyte) distribution width
+    file: files/rbc_distribution_width.tsv.gz
+    type: quantitative
+    'n': 407993
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: responsiveness_button_press
+    name: Duration to first press of snap-button in each round
+    file: files/responsiveness_button_press.tsv.gz
+    type: quantitative
+    'n': 417435
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: reticulocyte_count_high_light_scatter
+    name: High light scatter reticulocyte count
+    file: files/reticulocyte_count_high_light_scatter.tsv.gz
+    type: quantitative
+    'n': 401345
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: skin_color
+    name: Skin colour
+    file: files/skin_color.tsv.gz
+    type: quantitative
+    'n': 415018
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: sleep_duration
+    name: Sleep duration
+    file: files/sleep_duration.tsv.gz
+    type: quantitative
+    'n': 418009
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: sodium_in_urine
+    name: Sodium in urine
+    file: files/sodium_in_urine.tsv.gz
+    type: quantitative
+    'n': 407610
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: spherical_power_left
+    name: Spherical power (left)
+    file: files/spherical_power_left.tsv.gz
+    type: quantitative
+    'n': 88456
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: standing_height
+    name: Standing height
+    file: files/standing_height.tsv.gz
+    type: quantitative
+    'n': 419596
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: wbc_count
+    name: White blood cell (leukocyte) count
+    file: files/wbc_count.tsv.gz
+    type: quantitative
+    'n': 407990
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: whole_body_fat_free_mass
+    name: Whole body fat-free mass
+    file: files/whole_body_fat_free_mass.tsv.gz
+    type: quantitative
+    'n': 413158
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: whole_body_fat_mass
+    name: Whole body fat mass
+    file: files/whole_body_fat_mass.tsv.gz
+    type: quantitative
+    'n': 412524
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: whole_body_impedance
+    name: Impedance of whole body
+    file: files/whole_body_impedance.tsv.gz
+    type: quantitative
+    'n': 413153
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: whr
+    name: pheno 48 / pheno 49
+    file: files/whr.tsv.gz
+    type: quantitative
+    'n': 420531
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: bleeding_gums
+    name: 'Mouth/teeth dental problems: Bleeding gums'
+    file: files/bleeding_gums.tsv.gz
+    type: binary
+    'n': 418978
+    n_cases: 54141
+    n_controls: 364837
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: blonde_hair
+    name: 'Hair colour (natural, before greying): Blonde'
+    file: files/blonde_hair.tsv.gz
+    type: binary
+    'n': 419469
+    n_cases: 47976
+    n_controls: 371493
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: broken_or_fractured_bones
+    name: Fractured/broken bones in last 5 years
+    file: files/broken_or_fractured_bones.tsv.gz
+    type: binary
+    'n': 418261
+    n_cases: 40420
+    n_controls: 377841
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: chest_pain_when_walking
+    name: Chest pain or discomfort walking normally
+    file: files/chest_pain_when_walking.tsv.gz
+    type: binary
+    'n': 65277
+    n_cases: 11416
+    n_controls: 53861
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: cough
+    name: Cough on most days
+    file: files/cough.tsv.gz
+    type: binary
+    'n': 106241
+    n_cases: 14606
+    n_controls: 91635
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: dentures
+    name: 'Mouth/teeth dental problems: Dentures'
+    file: files/dentures.tsv.gz
+    type: binary
+    'n': 418978
+    n_cases: 71479
+    n_controls: 347499
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: depressed_for_week
+    name: Ever depressed for a whole week
+    file: files/depressed_for_week.tsv.gz
+    type: binary
+    'n': 135632
+    n_cases: 72832
+    n_controls: 62800
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: eczema_dermatitis
+    name: 'Non-cancer illness code, self-reported: eczema/dermatitis'
+    file: files/eczema_dermatitis.tsv.gz
+    type: binary
+    'n': 420473
+    n_cases: 10815
+    n_controls: 409658
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: extreme_irritability
+    name: Ever had period extreme irritability
+    file: files/extreme_irritability.tsv.gz
+    type: binary
+    'n': 132146
+    n_cases: 34439
+    n_controls: 97707
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: gout_SR
+    name: 'Non-cancer illness code, self-reported: gout'
+    file: files/gout_SR.tsv.gz
+    type: binary
+    'n': 420473
+    n_cases: 5989
+    n_controls: 414484
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hayfever_allergic_rhinitis
+    name: Doctor diagnosed hayfever or allergic rhinitis
+    file: files/hayfever_allergic_rhinitis.tsv.gz
+    type: binary
+    'n': 106241
+    n_cases: 24013
+    n_controls: 82228
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: headache_pain
+    name: 'Pain type(s) experienced in last month: Headache'
+    file: files/headache_pain.tsv.gz
+    type: binary
+    'n': 419588
+    n_cases: 84036
+    n_controls: 335552
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: headaches_extended
+    name: Headaches for 3+ months
+    file: files/headaches_extended.tsv.gz
+    type: binary
+    'n': 82255
+    n_cases: 37549
+    n_controls: 44706
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hearing_difficulty
+    name: Hearing difficulty/problems with background noise
+    file: files/hearing_difficulty.tsv.gz
+    type: binary
+    'n': 412175
+    n_cases: 156336
+    n_controls: 255839
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hypothyroidism
+    name: 'Non-cancer illness code, self-reported: hypothyroidism/myxoedema'
+    file: files/hypothyroidism.tsv.gz
+    type: binary
+    'n': 420473
+    n_cases: 20563
+    n_controls: 399910
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: light_smoker
+    name: Light smokers, at least 100 smokes in lifetime
+    file: files/light_smoker.tsv.gz
+    type: binary
+    'n': 111989
+    n_cases: 51160
+    n_controls: 60829
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: loose_teeth
+    name: 'Mouth/teeth dental problems: Loose teeth'
+    file: files/loose_teeth.tsv.gz
+    type: binary
+    'n': 418978
+    n_cases: 16744
+    n_controls: 402234
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mania_irritiability
+    name: 'Manifestations of mania or irritability: I was more talkative than usual'
+    file: files/mania_irritiability.tsv.gz
+    type: binary
+    'n': 132146
+    n_cases: 6333
+    n_controls: 125813
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mouth_ulcers
+    name: 'Mouth/teeth dental problems: Mouth ulcers'
+    file: files/mouth_ulcers.tsv.gz
+    type: binary
+    'n': 418978
+    n_cases: 43038
+    n_controls: 375940
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: no_major_eye_problems
+    name: 'Eye problems/disorders: None of the above'
+    file: files/no_major_eye_problems.tsv.gz
+    type: binary
+    'n': 135363
+    n_cases: 105233
+    n_controls: 30130
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: other_serious_medical_condition
+    name: Other serious medical condition/disability diagnosed by doctor
+    file: files/other_serious_medical_condition.tsv.gz
+    type: binary
+    'n': 412744
+    n_cases: 84859
+    n_controls: 327885
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: previous_alcohol_drinker
+    name: 'Alcohol drinker status: Previous'
+    file: files/previous_alcohol_drinker.tsv.gz
+    type: binary
+    'n': 419936
+    n_cases: 14616
+    n_controls: 405320
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: risk_taking
+    name: Risk taking
+    file: files/risk_taking.tsv.gz
+    type: binary
+    'n': 405831
+    n_cases: 104809
+    n_controls: 301022
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: smoking_status
+    name: 'Smoking status: Never'
+    file: files/smoking_status.tsv.gz
+    type: binary
+    'n': 418817
+    n_cases: 227144
+    n_controls: 191673
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: snoring
+    name: Snoring
+    file: files/snoring.tsv.gz
+    type: binary
+    'n': 391531
+    n_cases: 245268
+    n_controls: 146263
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: atrial_fibrillation
+    name: I48 Atrial fibrillation and flutter
+    file: files/atrial_fibrillation.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 19218
+    n_controls: 401313
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: colon_rectum_anus_neoplasm_benign
+    name: D12 Benign neoplasm of colon, rectum, anus and anal canal
+    file: files/colon_rectum_anus_neoplasm_benign.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 16552
+    n_controls: 403979
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: coxarthrosis
+    name: M16 Coxarthrosis [arthrosis of hip]
+    file: files/coxarthrosis.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 14999
+    n_controls: 405532
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: female_genital_prolapse
+    name: N81 Female genital prolapse
+    file: files/female_genital_prolapse.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 13114
+    n_controls: 407417
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: kidney_uretur_calculus
+    name: N20 Calculus of kidney and ureter
+    file: files/kidney_uretur_calculus.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 5530
+    n_controls: 415001
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: mononeuropathies_upper_limb
+    name: G56 Mononeuropathies of upper limb
+    file: files/mononeuropathies_upper_limb.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 12232
+    n_controls: 408299
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: neoplasm_bronchus_lung_malignant
+    name: C34 Malignant neoplasm of bronchus and lung
+    file: files/neoplasm_bronchus_lung_malignant.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 3048
+    n_controls: 417483
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: shoulder_lesions
+    name: M75 Shoulder lesions
+    file: files/shoulder_lesions.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 10863
+    n_controls: 409668
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: skin_neoplasm_malignant_other
+    name: C44 Other malignant neoplasms of skin
+    file: files/skin_neoplasm_malignant_other.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 14388
+    n_controls: 406143
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: abdominal_hernia
+    name: Abdominal hernia
+    file: files/abdominal_hernia.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 56668
+    n_controls: 363863
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: alcohol_related_disorders
+    name: Alcohol-related disorders
+    file: files/alcohol_related_disorders.tsv.gz
+    type: binary
+    'n': 408116
+    n_cases: 16070
+    n_controls: 392046
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: allgery_to_penicilin
+    name: Allergy/adverse effect of penicillin
+    file: files/allgery_to_penicilin.tsv.gz
+    type: binary
+    'n': 403260
+    n_cases: 20021
+    n_controls: 383239
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: anxiety_disorders
+    name: Anxiety disorders
+    file: files/anxiety_disorders.tsv.gz
+    type: binary
+    'n': 380379
+    n_cases: 10449
+    n_controls: 369930
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: asthma
+    name: Asthma
+    file: files/asthma.tsv.gz
+    type: binary
+    'n': 410825
+    n_cases: 31169
+    n_controls: 379656
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: breast_cancer
+    name: Breast cancer
+    file: files/breast_cancer.tsv.gz
+    type: binary
+    'n': 412286
+    n_cases: 13491
+    n_controls: 398795
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: cateract
+    name: Cataract
+    file: files/cateract.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 27820
+    n_controls: 392711
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: cholelithiasis
+    name: Cholelithiasis
+    file: files/cholelithiasis.tsv.gz
+    type: binary
+    'n': 416820
+    n_cases: 17278
+    n_controls: 399542
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: coronary_artherosclerosis
+    name: Coronary atherosclerosis
+    file: files/coronary_artherosclerosis.tsv.gz
+    type: binary
+    'n': 405940
+    n_cases: 23888
+    n_controls: 382052
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: diverticulosis_diverticulitis
+    name: Diverticulosis and diverticulitis
+    file: files/diverticulosis_diverticulitis.tsv.gz
+    type: binary
+    'n': 365929
+    n_cases: 35659
+    n_controls: 330270
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: dupuytrens_disease
+    name: Contracture of palmar fascia [Dupuytren's disease]
+    file: files/dupuytrens_disease.tsv.gz
+    type: binary
+    'n': 391155
+    n_cases: 4233
+    n_controls: 386922
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: glaucoma
+    name: Glaucoma
+    file: files/glaucoma.tsv.gz
+    type: binary
+    'n': 410734
+    n_cases: 6199
+    n_controls: 404535
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hallux_valgus
+    name: Hallux valgus (Bunion)
+    file: files/hallux_valgus.tsv.gz
+    type: binary
+    'n': 411183
+    n_cases: 7656
+    n_controls: 403527
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: hemorrhoids
+    name: Hemorrhoids
+    file: files/hemorrhoids.tsv.gz
+    type: binary
+    'n': 402932
+    n_cases: 26726
+    n_controls: 376206
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: inguinal_hernia
+    name: Inguinal hernia
+    file: files/inguinal_hernia.tsv.gz
+    type: binary
+    'n': 382422
+    n_cases: 18559
+    n_controls: 363863
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: internal_derangement_knee
+    name: Internal derangement of knee
+    file: files/internal_derangement_knee.tsv.gz
+    type: binary
+    'n': 415264
+    n_cases: 17832
+    n_controls: 397432
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: nasal_polyps
+    name: Nasal polyps
+    file: files/nasal_polyps.tsv.gz
+    type: binary
+    'n': 402423
+    n_cases: 3666
+    n_controls: 398757
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: retinal_detachment_defects
+    name: Retinal detachments and defects
+    file: files/retinal_detachment_defects.tsv.gz
+    type: binary
+    'n': 408324
+    n_cases: 3789
+    n_controls: 404535
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: syncope_and_collapse
+    name: Syncope and collapse
+    file: files/syncope_and_collapse.tsv.gz
+    type: binary
+    'n': 420531
+    n_cases: 11300
+    n_controls: 409231
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: type_2_diabetes
+    name: Type 2 diabetes
+    file: files/type_2_diabetes.tsv.gz
+    type: binary
+    'n': 418949
+    n_cases: 22768
+    n_controls: 396181
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: umbilical_hernia
+    name: Umbilical hernia
+    file: files/umbilical_hernia.tsv.gz
+    type: binary
+    'n': 368404
+    n_cases: 4541
+    n_controls: 363863
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+  - id: varicose_veins_lower_extremities
+    name: Varicose veins of lower extremity
+    file: files/varicose_veins_lower_extremities.tsv.gz
+    type: binary
+    'n': 389087
+    n_cases: 12881
+    n_controls: 376206
+    build: GRCh37
+    columns:
+      chr: chr
+      pos: pos
+      effect_allele: alt
+      other_allele: ref
+      eaf: af_controls_EUR
+      beta: beta_EUR
+      se: se_EUR
+    include: force_keep
+    min_info: 0.9
+selection:
+  min_neff: 5000.0
+  min_hm3_snps: 200000
+  duplicate_rg: 0.95
+  flag_h2_z: 4.0
+  flag_rg: 0.7
+  min_traits: 3
+variants:
+  min_p: 1.0e-05
+  clump_r2: 0.2
+  clump_kb: 250.0
+  min_variants: 500
+checks:
+  se_ratio: 10.0
+graph:
+  type: baselineLD
+  k: 5
+  file: ~
+fit:
+  flare_version: 4.0.0
+  K: 42
+  alpha: 1.0
+  lambda: 3.0
+  gamma: 5.0
+  extra_variance: true
+validation:
+  gene_sets:
+    - GO
+    - Reactome
+  screen_level: 0.001
+  top_loci: 100
+  max_q: 0.05
+answers: {}

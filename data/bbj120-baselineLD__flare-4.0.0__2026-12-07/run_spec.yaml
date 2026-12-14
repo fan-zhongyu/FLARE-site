@@ -1,0 +1,2645 @@
+spec_version: 1
+run:
+  name: bbj120
+  seed: 20261010
+panel:
+  ancestry: EAS
+  cohort: BBJ
+traits:
+  - id: BBJ_BW
+    name: Body weight (BW)
+    file: files/BBJ_BW.txt.gz
+    type: quantitative
+    'n': 165419
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Hei
+    name: Height (Height)
+    file: files/BBJ_Hei.txt.gz
+    type: quantitative
+    'n': 165056
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_BMI
+    name: Body mass index (BMI)
+    file: files/BBJ_BMI.txt.gz
+    type: quantitative
+    'n': 163835
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_WBC
+    name: White blood cell count (WBC)
+    file: files/BBJ_WBC.txt.gz
+    type: quantitative
+    'n': 154355
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_RBC
+    name: Red blood cell count (RBC)
+    file: files/BBJ_RBC.txt.gz
+    type: quantitative
+    'n': 153512
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Ht
+    name: Hematocrit (Ht)
+    file: files/BBJ_Ht.txt.gz
+    type: quantitative
+    'n': 153015
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Hb
+    name: Hemoglobin (Hb)
+    file: files/BBJ_Hb.txt.gz
+    type: quantitative
+    'n': 152447
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_ALT
+    name: Alanine aminotransferase (ALT)
+    file: files/BBJ_ALT.txt.gz
+    type: quantitative
+    'n': 150545
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_sCr
+    name: Serum creatinine (sCr)
+    file: files/BBJ_sCr.txt.gz
+    type: quantitative
+    'n': 150266
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_AST
+    name: Aspartate transaminase (AST)
+    file: files/BBJ_AST.txt.gz
+    type: quantitative
+    'n': 150068
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_BUN
+    name: Blood urea nitrogen (BUN)
+    file: files/BBJ_BUN.txt.gz
+    type: quantitative
+    'n': 148767
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_PLT
+    name: Platelet count (Plt)
+    file: files/BBJ_PLT.txt.gz
+    type: quantitative
+    'n': 148623
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_DBP
+    name: Diastolic blood pressure (DBP)
+    file: files/BBJ_DBP.txt.gz
+    type: quantitative
+    'n': 145515
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_SBP
+    name: Sytolic blood pressure (SBP)
+    file: files/BBJ_SBP.txt.gz
+    type: quantitative
+    'n': 145505
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_TC
+    name: Total cholesterol (TC)
+    file: files/BBJ_TC.txt.gz
+    type: quantitative
+    'n': 135808
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_MCHC
+    name: Mean corpuscular hemoglobin concentration (MCHC)
+    file: files/BBJ_MCHC.txt.gz
+    type: quantitative
+    'n': 135482
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_GGT
+    name: G-glutamyl transpeptidase (GGT)
+    file: files/BBJ_GGT.txt.gz
+    type: quantitative
+    'n': 133471
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Glucose
+    name: Glucose (BS)
+    file: files/BBJ_Glucose.txt.gz
+    type: quantitative
+    'n': 133336
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_TP
+    name: Total protein (TP)
+    file: files/BBJ_TP.txt.gz
+    type: quantitative
+    'n': 133321
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_MCV
+    name: Mean corpuscular volume (MCV)
+    file: files/BBJ_MCV.txt.gz
+    type: quantitative
+    'n': 129832
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_UA
+    name: Uric acids (UA)
+    file: files/BBJ_UA.txt.gz
+    type: quantitative
+    'n': 129405
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_MCH
+    name: Mean corpuscular hemoglobin (MCH)
+    file: files/BBJ_MCH.txt.gz
+    type: quantitative
+    'n': 128028
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_TBil
+    name: Total Bilirubin (TBil)
+    file: files/BBJ_TBil.txt.gz
+    type: quantitative
+    'n': 124341
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Alb
+    name: Albumin (Alb)
+    file: files/BBJ_Alb.txt.gz
+    type: quantitative
+    'n': 120539
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_ALP
+    name: Alkaline phosphatase (ALP)
+    file: files/BBJ_ALP.txt.gz
+    type: quantitative
+    'n': 118886
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_TG
+    name: Triglycerides (TG)
+    file: files/BBJ_TG.txt.gz
+    type: quantitative
+    'n': 111667
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_LYM
+    name: Lymphocyte count (Lym)
+    file: files/BBJ_LYM.txt.gz
+    type: quantitative
+    'n': 95717
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_MON
+    name: Monocyte count (Mono)
+    file: files/BBJ_MON.txt.gz
+    type: quantitative
+    'n': 95119
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_EOS
+    name: Eosinophil count (Eosino)
+    file: files/BBJ_EOS.txt.gz
+    type: quantitative
+    'n': 93063
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_BAS
+    name: Basophil count (Baso)
+    file: files/BBJ_BAS.txt.gz
+    type: quantitative
+    'n': 91908
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Ca
+    name: Calcium (Ca)
+    file: files/BBJ_Ca.txt.gz
+    type: quantitative
+    'n': 83980
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CRP
+    name: C-reactive protein (CRP)
+    file: files/BBJ_CRP.txt.gz
+    type: quantitative
+    'n': 83025
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_NEU
+    name: Neutrophil count (Neutro)
+    file: files/BBJ_NEU.txt.gz
+    type: quantitative
+    'n': 82810
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_HDLC
+    name: HDL-cholesterol (HDL-C)
+    file: files/BBJ_HDLC.txt.gz
+    type: quantitative
+    'n': 74970
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_LDLC
+    name: LDL-cholesterol (LDL-C)
+    file: files/BBJ_LDLC.txt.gz
+    type: quantitative
+    'n': 72866
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_HbA1c
+    name: HbA1c (HbA1c)
+    file: files/BBJ_HbA1c.txt.gz
+    type: quantitative
+    'n': 71221
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: BP
+      effect_allele: ALLELE1
+      other_allele: ALLELE0
+      eaf: A1FREQ
+      info: INFO
+      beta: BETA
+      se: SE
+      p: P_BOLT_LMM_INF
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_B01A
+    name: Antithrombotic agents
+    file: files/BBJ_B01A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 54220
+    n_controls: 124506
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_A02B
+    name: Drugs for peptic ulcer and gastro-esophageal reflux disease
+    file: files/BBJ_A02B.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 53363
+    n_controls: 125363
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C08
+    name: Calcium channel blockers
+    file: files/BBJ_C08.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 49327
+    n_controls: 129399
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C09
+    name: Agents acting on the renin-angiotensin system
+    file: files/BBJ_C09.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 45820
+    n_controls: 132906
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_T2D
+    name: Type 2 diabetes
+    file: files/BBJ_T2D.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 45383
+    n_controls: 132032
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_N02BA
+    name: Salicylic acid and derivatives
+    file: files/BBJ_N02BA.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 41461
+    n_controls: 137265
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Cat
+    name: Cataract
+    file: files/BBJ_Cat.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 38194
+    n_controls: 140532
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C10AA
+    name: HMG CoA reductase inhibitors
+    file: files/BBJ_C10AA.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 33295
+    n_controls: 145431
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_A10
+    name: Drugs used in diabetes
+    file: files/BBJ_A10.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 30515
+    n_controls: 148211
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_M01A
+    name: Anti-inflammatory and antirheumatic products, non-steroids
+    file: files/BBJ_M01A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 29694
+    n_controls: 149032
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_IS
+    name: Ischemic stroke
+    file: files/BBJ_IS.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 22664
+    n_controls: 152022
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C03
+    name: Diuretics
+    file: files/BBJ_C03.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 22356
+    n_controls: 156370
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C07
+    name: Beta blocking agents
+    file: files/BBJ_C07.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 20367
+    n_controls: 158359
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_SAP
+    name: Stable angina pectoris
+    file: files/BBJ_SAP.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 18833
+    n_controls: 146214
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Pol
+    name: Pollinosis
+    file: files/BBJ_Pol.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 18593
+    n_controls: 153666
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C01D
+    name: Vasodilators used in cardiac diseases
+    file: files/BBJ_C01D.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 17050
+    n_controls: 161676
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_MI
+    name: Myocardial infarction
+    file: files/BBJ_MI.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 14992
+    n_controls: 146214
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Ang
+    name: Angina pectoris
+    file: files/BBJ_Ang.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 14007
+    n_controls: 145158
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_R03BA
+    name: Glucocorticoids
+    file: files/BBJ_R03BA.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 13102
+    n_controls: 165624
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_As
+    name: Asthma
+    file: files/BBJ_As.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 13015
+    n_controls: 162933
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_UF
+    name: Uterine fibroid
+    file: files/BBJ_UF.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 14475
+    n_controls: 65733
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_GU
+    name: Gastric ulcer
+    file: files/BBJ_GU.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 12650
+    n_controls: 161227
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Uro
+    name: Urolithiasis
+    file: files/BBJ_Uro.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 11699
+    n_controls: 167027
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CHF
+    name: Chronic heart failure
+    file: files/BBJ_CHF.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 10540
+    n_controls: 168186
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_R06A
+    name: Antihistamines for systemic use
+    file: files/BBJ_R06A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 10163
+    n_controls: 168563
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Urt
+    name: Urticaria
+    file: files/BBJ_Urt.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 9893
+    n_controls: 162190
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_OP
+    name: Osteoporosis
+    file: files/BBJ_OP.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 9794
+    n_controls: 168932
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_PeD
+    name: Periodontal disease
+    file: files/BBJ_PeD.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 9560
+    n_controls: 169166
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CL
+    name: Cholelithiasis
+    file: files/BBJ_CL.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 9305
+    n_controls: 168253
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Gla
+    name: Glaucoma
+    file: files/BBJ_Gla.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 8448
+    n_controls: 168903
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CC
+    name: Colorectal cancer
+    file: files/BBJ_CC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 8305
+    n_controls: 159386
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_GC
+    name: Gastric cancer
+    file: files/BBJ_GC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 7921
+    n_controls: 159201
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_AR
+    name: Allergic rhinitis
+    file: files/BBJ_AR.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 7897
+    n_controls: 153666
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_PT
+    name: Pulmonary tuberculosis
+    file: files/BBJ_PT.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 7800
+    n_controls: 170871
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Pn
+    name: Pneumonia
+    file: files/BBJ_Pn.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 7423
+    n_controls: 171303
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CHC
+    name: Chronic hepatitis C
+    file: files/BBJ_CHC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 7110
+    n_controls: 169588
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_M05B
+    name: Drugs affecting bone structure and mineralization
+    file: files/BBJ_M05B.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 6143
+    n_controls: 172583
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_BC
+    name: Breast cancer
+    file: files/BBJ_BC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 6325
+    n_controls: 73225
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_S01E
+    name: Antiglaucoma preparations and miotics
+    file: files/BBJ_S01E.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 5911
+    n_controls: 172815
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_R03A
+    name: Adrenergics, inhalants
+    file: files/BBJ_R03A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 5880
+    n_controls: 172846
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_UAP
+    name: Unstable angina pectoris
+    file: files/BBJ_UAP.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 5891
+    n_controls: 146214
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_C02
+    name: Antihypertensives
+    file: files/BBJ_C02.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 5688
+    n_controls: 173038
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_PrC
+    name: Prostate cancer
+    file: files/BBJ_PrC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 5672
+    n_controls: 84660
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_RA
+    name: Rheumatoid arthritis
+    file: files/BBJ_RA.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 5348
+    n_controls: 173268
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CP
+    name: Colon polyp
+    file: files/BBJ_CP.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4768
+    n_controls: 166052
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_IDA
+    name: Iron deficiency anemia
+    file: files/BBJ_IDA.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4618
+    n_controls: 174057
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_ChS
+    name: Chronic sinusitis
+    file: files/BBJ_ChS.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4617
+    n_controls: 152226
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_LuC
+    name: Lung cancer
+    file: files/BBJ_LuC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4444
+    n_controls: 174282
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_N02BE
+    name: Anilides
+    file: files/BBJ_N02BE.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4421
+    n_controls: 174305
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_AD
+    name: Atopic dermatitis
+    file: files/BBJ_AD.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4296
+    n_controls: 163807
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_AF
+    name: Atrial flutter/fibrillation
+    file: files/BBJ_AF.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4150
+    n_controls: 155540
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_PAD
+    name: Peripheral arterial disease
+    file: files/BBJ_PAD.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4112
+    n_controls: 173601
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_COPD
+    name: Chronic obstructive pulmonary disease
+    file: files/BBJ_COPD.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 4017
+    n_controls: 162653
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_AC
+    name: Allergic conjunctivitis
+    file: files/BBJ_AC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3900
+    n_controls: 174719
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_FA
+    name: Food allergy
+    file: files/BBJ_FA.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3777
+    n_controls: 165939
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_N02A
+    name: Opioids
+    file: files/BBJ_N02A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3566
+    n_controls: 175160
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_L04
+    name: Immunosuppressants
+    file: files/BBJ_L04.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3483
+    n_controls: 175243
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_HL
+    name: Hearing loss, difficulty in hearing
+    file: files/BBJ_HL.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3400
+    n_controls: 175326
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_N06A
+    name: Antidepressants
+    file: files/BBJ_N06A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3288
+    n_controls: 175438
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CeAn
+    name: Cerebral aneurysm
+    file: files/BBJ_CeAn.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3132
+    n_controls: 152022
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_H03A
+    name: Thyroid preparations
+    file: files/BBJ_H03A.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 3103
+    n_controls: 175623
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_CF
+    name: Compression_ fracture
+    file: files/BBJ_CF.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 2856
+    n_controls: 175870
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_OvC
+    name: Ovarian cyst
+    file: files/BBJ_OvC.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 2896
+    n_controls: 79865
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_GD
+    name: Grave's disease
+    file: files/BBJ_GD.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 2809
+    n_controls: 172656
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: BBJ_Cir
+    name: Cirrhosis
+    file: files/BBJ_Cir.txt.gz
+    type: binary
+    'n': ~
+    n_cases: 2551
+    n_controls: 176175
+    build: GRCh37
+    columns:
+      snp: SNPID
+      chr: CHR
+      pos: POS
+      effect_allele: Allele2
+      other_allele: Allele1
+      eaf: AF_Allele2
+      info: imputationInfo
+      beta: BETA
+      se: SE
+      p: p.value
+      'n': 'N'
+    include: force_keep
+    min_info: 0.9
+  - id: K18_APTT
+    name: Activated partial thromboplastin time
+    file: files/K18_APTT.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_CK
+    name: Creatine kinase
+    file: files/K18_CK.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_Cl
+    name: Chloride
+    file: files/K18_Cl.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_EA
+    name: E/A ratio
+    file: files/K18_EA.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_EF
+    name: Ejection fraction
+    file: files/K18_EF.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_FS
+    name: Fractional shortening
+    file: files/K18_FS.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_Fbg
+    name: Fibrinogen
+    file: files/K18_Fbg.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_IVS
+    name: Interventricular septum thickness
+    file: files/K18_IVS.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_K
+    name: Potassium
+    file: files/K18_K.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_LDH
+    name: Lactate dehydrogenase
+    file: files/K18_LDH.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_LVDd
+    name: LV internal dimension in diastole
+    file: files/K18_LVDd.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_LVDs
+    name: LV internal dimension in systole
+    file: files/K18_LVDs.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_LVM
+    name: Left ventricular mass
+    file: files/K18_LVM.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_NAP
+    name: Non-albumin protein
+    file: files/K18_NAP.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_Na
+    name: Sodium
+    file: files/K18_Na.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_P
+    name: Phosphorus
+    file: files/K18_P.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_PT
+    name: Prothrombin time
+    file: files/K18_PT.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_PW
+    name: Posterior wall thickness
+    file: files/K18_PW.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+  - id: K18_ZTT
+    name: Zinc sulfate turbidity test
+    file: files/K18_ZTT.txt.gz
+    type: quantitative
+    'n': ~
+    n_cases: ~
+    n_controls: ~
+    build: GRCh37
+    columns:
+      snp: SNP
+      chr: CHR
+      pos: POS
+      effect_allele: ALT
+      other_allele: REF
+      eaf: Frq
+      info: Rsq
+      beta: BETA
+      se: SE
+      p: P
+      'n': 'N'
+    include: force_keep
+    min_info: 0.7
+selection:
+  min_neff: 5000.0
+  min_hm3_snps: 200000
+  duplicate_rg: 0.95
+  flag_h2_z: 4.0
+  flag_rg: 0.7
+  min_traits: 3
+variants:
+  min_p: 1.0e-05
+  clump_r2: 0.2
+  clump_kb: 250.0
+  min_variants: 500
+checks:
+  se_ratio: 10.0
+graph:
+  type: baselineLD
+  k: 5
+  file: ~
+fit:
+  flare_version: 4.0.0
+  K: auto
+  alpha: 1.0
+  lambda: 3.0
+  gamma: 5.0
+  extra_variance: true
+validation:
+  gene_sets:
+    - GO
+    - Reactome
+  screen_level: 0.001
+  top_loci: 100
+  max_q: 0.05
+answers: {}

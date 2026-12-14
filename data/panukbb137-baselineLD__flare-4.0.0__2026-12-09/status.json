@@ -1,0 +1,1443 @@
+{
+  "run": "panukbb137",
+  "verdict": "complete",
+  "failed_stage": null,
+  "converged": true,
+  "factors": {
+    "fitted": 42,
+    "passing_screen": 42
+  },
+  "stages": [
+    {
+      "stage": "intake",
+      "number": 1,
+      "status": "done",
+      "cached": true,
+      "seconds": 4577.8
+    },
+    {
+      "stage": "ldsc",
+      "number": 2,
+      "status": "done",
+      "cached": true,
+      "seconds": 7192.6
+    },
+    {
+      "stage": "select",
+      "number": 3,
+      "status": "done",
+      "cached": true,
+      "seconds": 0.3
+    },
+    {
+      "stage": "variants",
+      "number": 4,
+      "status": "done",
+      "cached": true,
+      "seconds": 264.8
+    },
+    {
+      "stage": "covariance",
+      "number": 5,
+      "status": "done",
+      "cached": true,
+      "seconds": 8648.7
+    },
+    {
+      "stage": "bundle",
+      "number": 6,
+      "status": "done",
+      "cached": true,
+      "seconds": 187
+    },
+    {
+      "stage": "graph",
+      "number": 7,
+      "status": "done",
+      "cached": true,
+      "seconds": 842.9
+    },
+    {
+      "stage": "fit",
+      "number": 8,
+      "status": "done",
+      "cached": false,
+      "seconds": 58541.7
+    },
+    {
+      "stage": "validate",
+      "number": 9,
+      "status": "done",
+      "cached": false,
+      "seconds": 158.7
+    },
+    {
+      "stage": "report",
+      "number": 10,
+      "status": "done",
+      "cached": false,
+      "seconds": 7.3
+    }
+  ],
+  "messages": [
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait alanine_aminotransferase has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "alanine_aminotransferase"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait albumin has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "albumin"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait alkaline_phosphatase has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "alkaline_phosphatase"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait aspartate_aminotransferase has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "aspartate_aminotransferase"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait c_reactive_protein has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "c_reactive_protein"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait calcium has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "calcium"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait creatinine has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "creatinine"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait cystatin_c has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "cystatin_c"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait gamma_glutamyltransferase has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "gamma_glutamyltransferase"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait glucose has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "glucose"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait glycated_haemoglobin_hba1c has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "glycated_haemoglobin_hba1c"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hdl_cholesterol has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hdl_cholesterol"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait igf1 has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "igf1"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait phosphate has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "phosphate"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait SHBG has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "SHBG"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait testosterone has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "testosterone"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait total_bilirubin has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "total_bilirubin"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait triglycerides has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "triglycerides"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait urea has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "urea"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait vitamin_d has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "vitamin_d"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait 3mm_cylindrical_power_R has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "3mm_cylindrical_power_R"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait 3mm_strong_meridian_angle_L has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "3mm_strong_meridian_angle_L"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait 6mm_asymmetry_angle_L has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "6mm_asymmetry_angle_L"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait 6mm_asymmetry_index_L has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "6mm_asymmetry_index_L"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait 6mm_strong_meridian_L has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "6mm_strong_meridian_L"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait age_at_first_intercourse has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "age_at_first_intercourse"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait ankle_spacing_width has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "ankle_spacing_width"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait belief_in_meaningful_life has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "belief_in_meaningful_life"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait birth_weight has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "birth_weight"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait body_size_age_10_comparative has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "body_size_age_10_comparative"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait chronotype has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "chronotype"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait corneal_resistance_factor_R has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "corneal_resistance_factor_R"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait DBP has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "DBP"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait difficulty_sleeping has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "difficulty_sleeping"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait direct_LDL has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "direct_LDL"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait eosinophil_count has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "eosinophil_count"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait FEV1 has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "FEV1"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait FEV1_FVC_ratio has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "FEV1_FVC_ratio"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait fluid_intelligence_score has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "fluid_intelligence_score"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait forced_vital_capacity has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "forced_vital_capacity"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait frequency_of_alcohol has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "frequency_of_alcohol"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait guilt_for_drinking has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "guilt_for_drinking"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hand_grip_strength_L has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hand_grip_strength_L"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait heel_bone_mineral_density has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "heel_bone_mineral_density"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait intra_ocular_pressure has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "intra_ocular_pressure"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait lymphocyte_count has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "lymphocyte_count"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait lymphocyte_percent has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "lymphocyte_percent"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait max_digits_remembered has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "max_digits_remembered"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait maximum_heart_rate has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "maximum_heart_rate"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mean_carotid_IMT has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mean_carotid_IMT"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mean_corpuscular_hemoglobin_conc has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mean_corpuscular_hemoglobin_conc"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mean_corpuscular_volume has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mean_corpuscular_volume"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mean_platelet_volume has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mean_platelet_volume"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait monocyte_count has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "monocyte_count"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait monocyte_percent has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "monocyte_percent"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait multisite_chronic_pain has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "multisite_chronic_pain"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait narcolepsy has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "narcolepsy"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait neuroticism_score has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "neuroticism_score"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait non-albumin_protein has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "non-albumin_protein"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait number_of_sexual_partners has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "number_of_sexual_partners"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait pairs_matching has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "pairs_matching"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait peak_expiratory_flow has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "peak_expiratory_flow"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait platelet_count has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "platelet_count"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait platelet_distribution_width has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "platelet_distribution_width"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait pulse_pressure has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "pulse_pressure"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait pulse_rate has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "pulse_rate"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait pulse_wave_reflection_index has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "pulse_wave_reflection_index"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait rbc_count has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "rbc_count"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait rbc_distribution_width has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "rbc_distribution_width"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait responsiveness_button_press has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "responsiveness_button_press"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait reticulocyte_count_high_light_scatter has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "reticulocyte_count_high_light_scatter"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait skin_color has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "skin_color"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait sleep_duration has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "sleep_duration"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait sodium_in_urine has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "sodium_in_urine"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait spherical_power_left has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "spherical_power_left"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait standing_height has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "standing_height"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait wbc_count has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "wbc_count"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait whole_body_fat_free_mass has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "whole_body_fat_free_mass"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait whole_body_fat_mass has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "whole_body_fat_mass"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait whole_body_impedance has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "whole_body_impedance"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait whr has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "whr"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait bleeding_gums has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "bleeding_gums"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait blonde_hair has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "blonde_hair"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait broken_or_fractured_bones has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "broken_or_fractured_bones"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait chest_pain_when_walking has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "chest_pain_when_walking"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait cough has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "cough"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait dentures has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "dentures"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait depressed_for_week has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "depressed_for_week"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait eczema_dermatitis has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "eczema_dermatitis"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait extreme_irritability has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "extreme_irritability"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait gout_SR has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "gout_SR"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hayfever_allergic_rhinitis has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hayfever_allergic_rhinitis"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait headache_pain has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "headache_pain"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait headaches_extended has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "headaches_extended"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hearing_difficulty has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hearing_difficulty"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hypothyroidism has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hypothyroidism"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait light_smoker has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "light_smoker"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait loose_teeth has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "loose_teeth"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mania_irritiability has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mania_irritiability"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mouth_ulcers has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mouth_ulcers"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait no_major_eye_problems has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "no_major_eye_problems"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait other_serious_medical_condition has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "other_serious_medical_condition"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait previous_alcohol_drinker has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "previous_alcohol_drinker"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait risk_taking has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "risk_taking"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait smoking_status has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "smoking_status"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait snoring has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "snoring"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait atrial_fibrillation has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "atrial_fibrillation"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait colon_rectum_anus_neoplasm_benign has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "colon_rectum_anus_neoplasm_benign"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait coxarthrosis has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "coxarthrosis"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait female_genital_prolapse has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "female_genital_prolapse"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait kidney_uretur_calculus has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "kidney_uretur_calculus"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait mononeuropathies_upper_limb has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "mononeuropathies_upper_limb"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait neoplasm_bronchus_lung_malignant has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "neoplasm_bronchus_lung_malignant"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait shoulder_lesions has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "shoulder_lesions"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait skin_neoplasm_malignant_other has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "skin_neoplasm_malignant_other"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait abdominal_hernia has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "abdominal_hernia"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait alcohol_related_disorders has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "alcohol_related_disorders"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait allgery_to_penicilin has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "allgery_to_penicilin"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait anxiety_disorders has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "anxiety_disorders"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait asthma has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "asthma"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait breast_cancer has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "breast_cancer"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait cateract has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "cateract"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait cholelithiasis has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "cholelithiasis"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait coronary_artherosclerosis has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "coronary_artherosclerosis"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait diverticulosis_diverticulitis has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "diverticulosis_diverticulitis"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait dupuytrens_disease has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "dupuytrens_disease"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait glaucoma has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "glaucoma"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hallux_valgus has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hallux_valgus"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait hemorrhoids has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "hemorrhoids"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait inguinal_hernia has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "inguinal_hernia"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait internal_derangement_knee has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "internal_derangement_knee"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait nasal_polyps has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "nasal_polyps"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait retinal_detachment_defects has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "retinal_detachment_defects"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait syncope_and_collapse has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "syncope_and_collapse"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait type_2_diabetes has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "type_2_diabetes"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait umbilical_hernia has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "umbilical_hernia"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "warning",
+      "code": "no_info_column",
+      "text": "Trait varicose_veins_lower_extremities has no imputation quality column; the filter on it was not applied.",
+      "data": {
+        "trait": "varicose_veins_lower_extremities"
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "intake_done",
+      "text": "137 of 137 files were read and harmonized.",
+      "data": {
+        "read": 137,
+        "dropped": 0
+      }
+    },
+    {
+      "stage": "ldsc",
+      "level": "info",
+      "code": "ldsc_done",
+      "text": "Heritability of 137 of 137 traits and 9316 pairs estimated.",
+      "data": {
+        "traits": 137,
+        "pairs": 9316
+      }
+    },
+    {
+      "stage": "select",
+      "level": "info",
+      "code": "traits_selected",
+      "text": "137 of 137 candidate traits selected, 13 of them flagged.",
+      "data": {
+        "candidates": 137,
+        "selected": 137,
+        "reasons": {
+          "forced_keep": 137
+        }
+      }
+    },
+    {
+      "stage": "variants",
+      "level": "info",
+      "code": "panel_chosen",
+      "text": "Panel of 45699 variants: 358015 candidates with P below 1e-05 in some trait, thinned at r2 0.2 within 250 kb.",
+      "data": {
+        "traits": 137,
+        "reference_variants": 1187345,
+        "in_every_trait": 1160388,
+        "candidates": 358015,
+        "not_in_genotypes": 0,
+        "variants": 45699,
+        "min_p": 0.00001,
+        "clump_r2": 0.2,
+        "clump_kb": 250
+      }
+    },
+    {
+      "stage": "covariance",
+      "level": "info",
+      "code": "covariance_done",
+      "text": "Sampling correlation of 137 traits estimated without the 45699 variants of the panel; the largest off-diagonal value is 1.15794.",
+      "data": {
+        "traits": 137,
+        "excluded_variants": 45699,
+        "largest_off_diagonal": 1.15794
+      }
+    },
+    {
+      "stage": "bundle",
+      "level": "info",
+      "code": "bundle_checked",
+      "text": "Bundle of 45699 variants and 137 traits passed its checks.",
+      "data": {
+        "variants": 45699,
+        "traits": 137
+      }
+    },
+    {
+      "stage": "graph",
+      "level": "info",
+      "code": "graph_built",
+      "text": "Graph (baselineLD): 45699 of 45699 variants named, 0 without edges, 175502 edges.",
+      "data": {
+        "coverage": 1,
+        "without_edges": 0,
+        "edges": 175502
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "fit_converged",
+      "text": "FLARE converged with K = 42 (fixed); stage 2 ended after 2 sweeps with optimality residual 2.94e-07.",
+      "data": {
+        "K": 42,
+        "sweeps": 2,
+        "u_residual": 2.94083e-7
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "extra_variance_estimated",
+      "text": "Extra variance per trait: the standard errors of 97 of 137 traits were multiplied by more than 1 (largest factor 2.83, trait total_bilirubin).",
+      "data": {
+        "traits_widened": 97,
+        "se_factor_max": 2.82947,
+        "trait": "total_bilirubin"
+      }
+    },
+    {
+      "stage": "validate",
+      "level": "info",
+      "code": "factors_screened",
+      "text": "42 of 42 factors passed the noise screen; 19 of them have an enriched gene set.",
+      "data": {
+        "fitted": 42,
+        "passing": 42,
+        "enriched": 19
+      }
+    },
+    {
+      "stage": "report",
+      "level": "info",
+      "code": "report_written",
+      "text": "Report bundle written with 11 tables.",
+      "data": {
+        "tables": 11
+      }
+    }
+  ],
+  "pipeline_version": "0.4.3",
+  "finished": "2026-12-09T07:15:30Z"
+}

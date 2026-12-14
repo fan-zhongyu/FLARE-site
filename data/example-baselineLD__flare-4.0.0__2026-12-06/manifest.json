@@ -1,0 +1,95 @@
+{
+  "manifest_version": 1,
+  "run": "B1",
+  "run_spec_sha256": "da2d15af883ef5db66b2d0c6c4db37917611eb9615ecf8572973f8ab80c84211",
+  "inputs": {
+    "reference:flare-reference-synthetic/test-1/baselineLD_features.tsv.gz": "7c196ee9cc1155f8f61f4d94397d5bf5e7f93ce76484eecc7d2f59e80750d4bc",
+    "reference:flare-reference-synthetic/test-1/gene_sets/GO.gmt": "2e610043661d55fba768e80e4f2b890cdaafc471c1dc8e6456851180ea55a7dd",
+    "reference:flare-reference-synthetic/test-1/gene_sets/Reactome.gmt": "4540fca1367558f912fc1498a71d8e73b412f3f751d0f016c0470a08e20764da",
+    "reference:flare-reference-synthetic/test-1/genes_tss.tsv": "6873517c005f37bef57f6ebe72f8e590e9f983890309a7ba179abef4812c0275",
+    "reference:flare-reference-synthetic/test-1/variants.tsv.gz": "481f688ab20b208ba75b57ac99ff56971fd5c931ee724ba06e76edc857cdd083",
+    "spec:../data/B1.rds": "f2a8d015b3f4439aae4c73337ec09094693b1766ea6f231542dee101dcbf59bb"
+  },
+  "software": {
+    "pipeline": "0.4.0",
+    "R": "4.5.2",
+    "FLARE": "4.0.0",
+    "packages": {
+      "Matrix": "1.7.4",
+      "glmnet": "4.1.10",
+      "corpcor": "1.6.10",
+      "Rcpp": "1.1.1",
+      "data.table": "1.17.8",
+      "digest": "0.6.39",
+      "jsonlite": "2.0.0",
+      "yaml": "2.3.12"
+    },
+    "container_image": null,
+    "linear_algebra_threads": 1
+  },
+  "changed_from_default": [],
+  "fit": {
+    "K": 3,
+    "K_source": "auto",
+    "rank": {
+      "threshold": 1301.05,
+      "level": 0.001,
+      "above_threshold": 3
+    },
+    "penalties_base": {
+      "alpha": 1,
+      "lambda": 3,
+      "gamma": 5
+    },
+    "penalties_used": {
+      "alpha": 6.25,
+      "lambda": 18.75,
+      "gamma": 31.25
+    },
+    "penalty_normalization": "fixed_prior",
+    "extra_variance": {
+      "asked": true,
+      "source": "estimated",
+      "traits_widened": 5,
+      "se_factor_median": 1,
+      "se_factor_max": 1.0391
+    },
+    "scale": "reference",
+    "b_ref": 0.00484,
+    "unit_source": "reference",
+    "units": {
+      "trait01": 0.826446,
+      "trait02": 0.839082,
+      "trait03": 1.05374,
+      "trait04": 1.23967,
+      "trait05": 0.834086,
+      "trait06": 1.66924,
+      "trait07": 2.06612,
+      "trait08": 1.23967,
+      "trait09": 2.47934,
+      "trait10": 4.13223,
+      "trait11": 3.09917,
+      "trait12": 1.07345
+    },
+    "graph": {
+      "in_graph": 960,
+      "without_edges": 40,
+      "edges": 3281,
+      "without_edges_rule": "ridge"
+    },
+    "flare_version": "4.0.0"
+  },
+  "tables": {
+    "tables/traits.tsv": "319e71551e048de5d3680ac77dda02cfa71656f691b331f0b5fa8a83b8f3593f",
+    "tables/trait_pairs.tsv": "1d83ebc63ad22d5dad4ebe472ff21132217aebbd0fb6104b0a1fe83d48883fb6",
+    "tables/variants.tsv": "2b18ba1c56bf81e5365026a9234cf5be153761d565ee1d91eb56f11c76e9cd24",
+    "tables/loadings.tsv": "f1361f8483c5dcff129b0719ba292836799c5b8c5faa3c2e3e0f13cf11689c5c",
+    "tables/scores.tsv.gz": "62edc95c6d462e7822c24a6db34a10f3da0e3bcd7baf5bacdffb402a170c1d5a",
+    "tables/factors.tsv": "9f51a9d2c91e0412ec2956fc5258866f8dd1c088b2f81fb70c23f09e98827202",
+    "tables/top_loci.tsv": "03000c22ae02d3a34405a889c806ecba8d63ae9ac6ceaf93b111155fcd32a3c6",
+    "tables/enrichment.tsv": "d67f1f282052c78722404c1c508af774c40f3a7f346b4d76426714b95ef951c5",
+    "tables/convergence.tsv": "24860c1ecf754a4717aad7a95d9e5779fbc3532a17a8276551687fbf8b5ee08f",
+    "tables/graph_check.json": "87d73d2c764435f8d6d069329dba54e8bc60d065d56921881ba1ad2fdb97ec17",
+    "tables/neighbours.tsv.gz": "b0cb1082d680b2bb9cd3653d02bc32f0d471d870baa15d37c0c97878f86f32bc"
+  }
+}

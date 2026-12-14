@@ -1,0 +1,1 @@
+[{"stage":"1","converged":true,"reason":"fixed_point","sweeps":18,"objective":6579.97,"u_steps":0,"u_stop":"lasso","u_residual":0.00000292955},{"stage":"2","converged":true,"reason":"fixed_point","sweeps":3,"objective":8166.78,"u_steps":11,"u_stop":"converged","u_residual":8.99249e-8}]

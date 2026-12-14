@@ -1,0 +1,475 @@
+{
+  "run": "bbj120",
+  "verdict": "complete",
+  "failed_stage": null,
+  "converged": true,
+  "factors": {
+    "fitted": 46,
+    "passing_screen": 44
+  },
+  "stages": [
+    {
+      "stage": "intake",
+      "number": 1,
+      "status": "done",
+      "cached": true,
+      "seconds": 36632.4
+    },
+    {
+      "stage": "ldsc",
+      "number": 2,
+      "status": "done",
+      "cached": true,
+      "seconds": 5164.9
+    },
+    {
+      "stage": "select",
+      "number": 3,
+      "status": "done",
+      "cached": true,
+      "seconds": 0.4
+    },
+    {
+      "stage": "variants",
+      "number": 4,
+      "status": "done",
+      "cached": true,
+      "seconds": 276.1
+    },
+    {
+      "stage": "covariance",
+      "number": 5,
+      "status": "done",
+      "cached": true,
+      "seconds": 5271.3
+    },
+    {
+      "stage": "bundle",
+      "number": 6,
+      "status": "done",
+      "cached": true,
+      "seconds": 190.2
+    },
+    {
+      "stage": "graph",
+      "number": 7,
+      "status": "done",
+      "cached": false,
+      "seconds": 21.1
+    },
+    {
+      "stage": "fit",
+      "number": 8,
+      "status": "done",
+      "cached": false,
+      "seconds": 3472.8
+    },
+    {
+      "stage": "validate",
+      "number": 9,
+      "status": "done",
+      "cached": false,
+      "seconds": 38.2
+    },
+    {
+      "stage": "report",
+      "number": 10,
+      "status": "done",
+      "cached": false,
+      "seconds": 1.6
+    }
+  ],
+  "messages": [
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_APTT: variants are kept above an imputation quality of 0.7 (traits[K18_APTT].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_APTT",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_CK: variants are kept above an imputation quality of 0.7 (traits[K18_CK].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_CK",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_Cl: variants are kept above an imputation quality of 0.7 (traits[K18_Cl].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_Cl",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_EA: variants are kept above an imputation quality of 0.7 (traits[K18_EA].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_EA",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_EF: variants are kept above an imputation quality of 0.7 (traits[K18_EF].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_EF",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_FS: variants are kept above an imputation quality of 0.7 (traits[K18_FS].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_FS",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_Fbg: variants are kept above an imputation quality of 0.7 (traits[K18_Fbg].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_Fbg",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_IVS: variants are kept above an imputation quality of 0.7 (traits[K18_IVS].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_IVS",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_K: variants are kept above an imputation quality of 0.7 (traits[K18_K].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_K",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_LDH: variants are kept above an imputation quality of 0.7 (traits[K18_LDH].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_LDH",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_LVDd: variants are kept above an imputation quality of 0.7 (traits[K18_LVDd].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_LVDd",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_LVDs: variants are kept above an imputation quality of 0.7 (traits[K18_LVDs].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_LVDs",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_LVM: variants are kept above an imputation quality of 0.7 (traits[K18_LVM].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_LVM",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_NAP: variants are kept above an imputation quality of 0.7 (traits[K18_NAP].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_NAP",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_Na: variants are kept above an imputation quality of 0.7 (traits[K18_Na].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_Na",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_P: variants are kept above an imputation quality of 0.7 (traits[K18_P].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_P",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_PT: variants are kept above an imputation quality of 0.7 (traits[K18_PT].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_PT",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_PW: variants are kept above an imputation quality of 0.7 (traits[K18_PW].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_PW",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "min_info_changed",
+      "text": "Trait K18_ZTT: variants are kept above an imputation quality of 0.7 (traits[K18_ZTT].min_info) in place of 0.9.",
+      "data": {
+        "trait": "K18_ZTT",
+        "min_info": 0.7
+      }
+    },
+    {
+      "stage": "intake",
+      "level": "info",
+      "code": "intake_done",
+      "text": "120 of 120 files were read and harmonized.",
+      "data": {
+        "read": 120,
+        "dropped": 0
+      }
+    },
+    {
+      "stage": "ldsc",
+      "level": "warning",
+      "code": "rg_not_estimated",
+      "text": "493 of 7140 genetic correlations could not be estimated or lie far outside [-1, 1]; their pairs are marked in pairs.tsv.",
+      "data": {
+        "pairs": 493,
+        "of": 7140
+      }
+    },
+    {
+      "stage": "ldsc",
+      "level": "info",
+      "code": "ldsc_done",
+      "text": "Heritability of 120 of 120 traits and 7140 pairs estimated.",
+      "data": {
+        "traits": 120,
+        "pairs": 7140
+      }
+    },
+    {
+      "stage": "select",
+      "level": "info",
+      "code": "traits_selected",
+      "text": "120 of 120 candidate traits selected, 103 of them flagged.",
+      "data": {
+        "candidates": 120,
+        "selected": 120,
+        "reasons": {
+          "forced_keep": 120
+        }
+      }
+    },
+    {
+      "stage": "select",
+      "level": "warning",
+      "code": "duplicate_kept",
+      "text": "These selected traits are at or above the duplicate threshold with another selected trait and are kept because the run specification forces one of them: BBJ_Ht, BBJ_Hb, BBJ_TC, BBJ_MCV, BBJ_MCH, BBJ_HDLC, BBJ_B01A, BBJ_A02B, BBJ_C08, BBJ_C09, BBJ_T2D, BBJ_N02BA, BBJ_A10, BBJ_M01A, BBJ_SAP, BBJ_Pol, BBJ_C01D, BBJ_MI, BBJ_Ang, BBJ_R03BA, BBJ_As, BBJ_GU, BBJ_Urt, BBJ_PeD, BBJ_CC, BBJ_AR, BBJ_Pn, BBJ_M05B, BBJ_S01E, BBJ_R03A, BBJ_UAP, BBJ_RA, BBJ_CP, BBJ_IDA, BBJ_ChS, BBJ_LuC, BBJ_N02BE, BBJ_PAD, BBJ_AC, BBJ_FA, BBJ_L04, BBJ_N06A, BBJ_H03A, BBJ_CF, BBJ_Cir, K18_APTT, K18_EF, K18_FS, K18_Fbg, K18_IVS, K18_LVDd, K18_LVDs, K18_NAP, K18_PW, K18_ZTT.",
+      "data": {
+        "traits": [
+          "BBJ_Ht",
+          "BBJ_Hb",
+          "BBJ_TC",
+          "BBJ_MCV",
+          "BBJ_MCH",
+          "BBJ_HDLC",
+          "BBJ_B01A",
+          "BBJ_A02B",
+          "BBJ_C08",
+          "BBJ_C09",
+          "BBJ_T2D",
+          "BBJ_N02BA",
+          "BBJ_A10",
+          "BBJ_M01A",
+          "BBJ_SAP",
+          "BBJ_Pol",
+          "BBJ_C01D",
+          "BBJ_MI",
+          "BBJ_Ang",
+          "BBJ_R03BA",
+          "BBJ_As",
+          "BBJ_GU",
+          "BBJ_Urt",
+          "BBJ_PeD",
+          "BBJ_CC",
+          "BBJ_AR",
+          "BBJ_Pn",
+          "BBJ_M05B",
+          "BBJ_S01E",
+          "BBJ_R03A",
+          "BBJ_UAP",
+          "BBJ_RA",
+          "BBJ_CP",
+          "BBJ_IDA",
+          "BBJ_ChS",
+          "BBJ_LuC",
+          "BBJ_N02BE",
+          "BBJ_PAD",
+          "BBJ_AC",
+          "BBJ_FA",
+          "BBJ_L04",
+          "BBJ_N06A",
+          "BBJ_H03A",
+          "BBJ_CF",
+          "BBJ_Cir",
+          "K18_APTT",
+          "K18_EF",
+          "K18_FS",
+          "K18_Fbg",
+          "K18_IVS",
+          "K18_LVDd",
+          "K18_LVDs",
+          "K18_NAP",
+          "K18_PW",
+          "K18_ZTT"
+        ]
+      }
+    },
+    {
+      "stage": "variants",
+      "level": "info",
+      "code": "panel_chosen",
+      "text": "Panel of 6751 variants: 58268 candidates with P below 1e-05 in some trait, thinned at r2 0.2 within 250 kb.",
+      "data": {
+        "traits": 120,
+        "reference_variants": 1071444,
+        "in_every_trait": 974313,
+        "candidates": 58268,
+        "not_in_genotypes": 0,
+        "variants": 6751,
+        "min_p": 0.00001,
+        "clump_r2": 0.2,
+        "clump_kb": 250
+      }
+    },
+    {
+      "stage": "covariance",
+      "level": "info",
+      "code": "covariance_done",
+      "text": "Sampling correlation of 120 traits estimated without the 6751 variants of the panel; the largest off-diagonal value is 1.02107.",
+      "data": {
+        "traits": 120,
+        "excluded_variants": 6751,
+        "largest_off_diagonal": 1.02107
+      }
+    },
+    {
+      "stage": "bundle",
+      "level": "info",
+      "code": "bundle_checked",
+      "text": "Bundle of 6751 variants and 120 traits passed its checks.",
+      "data": {
+        "variants": 6751,
+        "traits": 120
+      }
+    },
+    {
+      "stage": "graph",
+      "level": "info",
+      "code": "graph_built",
+      "text": "Graph (baselineLD): 6751 of 6751 variants named, 0 without edges, 25460 edges.",
+      "data": {
+        "coverage": 1,
+        "without_edges": 0,
+        "edges": 25460
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "fit_converged",
+      "text": "FLARE converged with K = 46 (auto); stage 2 ended after 3 sweeps with optimality residual 1.11e-06.",
+      "data": {
+        "K": 46,
+        "sweeps": 3,
+        "u_residual": 0.0000011146
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "extra_variance_estimated",
+      "text": "Extra variance per trait: the standard errors of 20 of 120 traits were multiplied by more than 1 (largest factor 1.27, trait BBJ_sCr).",
+      "data": {
+        "traits_widened": 20,
+        "se_factor_max": 1.27016,
+        "trait": "BBJ_sCr"
+      }
+    },
+    {
+      "stage": "validate",
+      "level": "info",
+      "code": "factors_screened",
+      "text": "44 of 46 factors passed the noise screen; 15 of them have an enriched gene set.",
+      "data": {
+        "fitted": 46,
+        "passing": 44,
+        "enriched": 15
+      }
+    },
+    {
+      "stage": "report",
+      "level": "info",
+      "code": "report_written",
+      "text": "Report bundle written with 11 tables.",
+      "data": {
+        "tables": 11
+      }
+    }
+  ],
+  "pipeline_version": "0.4.3",
+  "finished": "2026-12-07T19:15:09Z"
+}

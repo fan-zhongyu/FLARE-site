@@ -1,0 +1,296 @@
+{
+  "F1": {
+    "name": "Height and body size",
+    "text": "Standing height carries 68% of the squared loadings; whole body fat-free mass, forced vital capacity (FVC), ankle spacing width and hand grip strength follow with the same sign: taller people have more lean mass and larger lungs. The scores are spread over many loci; the top variants lie near FANCE, HMGA1, LCORL, ZBTB38 and DIS3L2. The one enriched gene set, cellular senescence (CDK6, HMGA1 and HMGA2 among its genes), gave the factor its automatic name. Its 8 shared genes lie in 7 places of the genome, and the three named here are better known for their links to height, so the automatic name says little about the factor.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F2": {
+    "name": "Body fat",
+    "text": "Whole body fat mass carries 35% of the squared loadings. Whole body fat-free mass, waist-to-hip ratio, C-reactive protein, triglycerides and alanine aminotransferase load with the same sign, SHBG and HDL cholesterol with the opposite sign: the profile that goes with more body fat. The top variants lie near MC4R, FTO and TMEM18. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F3": {
+    "name": "Monocytes",
+    "text": "Monocyte percentage and monocyte count load with the same sign and carry 100% of the squared loadings, to the nearest percent. The top variants lie near CYP8B1, IRF8, LPAR1, ITGA4 and IKZF1. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F4": {
+    "name": "White blood cell count",
+    "text": "White blood cell count, lymphocyte count and monocyte count load with the same sign and carry 89% of the squared loadings; platelet count and eosinophil count follow more weakly, and monocyte percentage has the opposite sign. The top variants lie near CSF3R, SH2B3, CDK6, PSMD3 and MPO. Two overlapping gene sets, cellular responses to stress and cellular responses to stimuli, are enriched just under the threshold (CDK6 and ATM among their genes); they say little about the factor.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F5": {
+    "name": "Red cell count and size",
+    "text": "Red blood cell count loads with one sign and mean corpuscular volume with the other, and the two carry 99% of the squared loadings: variants that make red cells larger go with fewer of them. The top variants lie near MYB, KIT, CITED2, HBZ and ABO. The 4 enriched gene sets include erythrocyte differentiation (IKZF1, KIT, KLF1, MYB, VEGFA and ZFPM1) and regulation of gene expression by hypoxia-inducible factor (CITED2, EPAS1 and VEGFA).",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F6": {
+    "name": "Skin and hair pigmentation",
+    "text": "Skin colour carries 93% of the squared loadings; blonde hair colour and other malignant neoplasms of skin (C44) load with the opposite sign, so lighter skin goes with blonde hair and with skin cancer. Two regions hold close to half of the squared scores: 28% lie at the end of chromosome 16 (89.2–90.2 Mb), listed under DPEP1, and 17% on chromosome 5 (33.4–34.4 Mb), listed under RXFP3. These are the regions of the pigmentation genes MC1R and SLC45A2. OCA2, IRF4 and a stretch of chromosome 20 (31.5–35.6 Mb, 11% of the squared scores) follow. One gene set is enriched, tyrosine metabolic process (FANCA, OCA2 and TYR); tyrosine is the starting material of melanin.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F7": {
+    "name": "Liver enzymes (aminotransferases)",
+    "text": "Aspartate aminotransferase, alanine aminotransferase and gamma glutamyltransferase load with the same sign and carry 96% of the squared loadings. The top variants lie near PNPLA3, ABCC2, ZNF827, SUGP1, SERPINA1 and HNF4A. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F8": {
+    "name": "Neuroticism and low mood",
+    "text": "Neuroticism score carries 44% of the squared loadings. Hearing difficulty with background noise, a period of extreme irritability, sleeplessness, depression for a whole week, multi-site chronic pain and headache load with the same sign, and the belief that one's own life is meaningful with the opposite sign. The scores are small and spread over the genome, with no leading locus (largest absolute score 0.054). No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F9": {
+    "name": "Platelet size and count",
+    "text": "Mean platelet volume and platelet distribution width load with one sign and platelet count with the other, and the three carry 100% of the squared loadings, to the nearest percent: variants that make platelets larger go with fewer of them. The top variants lie near CFAP251, F2R, TPM4, DNM3 and CD226. No gene set is enriched at q < 0.05; the first one listed, hemostasis, has q = 0.13.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F10": {
+    "name": "HbA1c",
+    "text": "Glycated haemoglobin (HbA1c) carries 82% of the squared loadings; glucose and type 2 diabetes load with the same sign, more weakly. The top variants mix two kinds of loci: genes of glucose control (G6PC2, GCK and TCF7L2) and HK1, the largest score, a gene of the red cell whose variants change HbA1c without changing blood glucose. Mean corpuscular haemoglobin concentration loads with the opposite sign. The 6 enriched gene sets are led by glucose homeostasis (G6PC2, GCK, HK1, MTNR1B, SLC30A8 and TCF7L2).",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F11": {
+    "name": "SHBG and testosterone",
+    "text": "SHBG carries 84% of the squared loadings and testosterone 13%, with the same sign. 31% of the squared scores lie in one region of chromosome 17 (6.9–7.9 Mb), listed under CHRNB1; this is where the gene that encodes SHBG lies. ZNF652, SERPINA1, REEP3 and GCKR follow. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F12": {
+    "name": "Kidney function (creatinine and cystatin C)",
+    "text": "Creatinine, cystatin C and urea load with the same sign and carry 93% of the squared loadings; sodium in urine has the opposite sign. The top variants lie near CST9, in the cluster of cystatin genes on chromosome 20, and near UMOD, SHROOM3, LRP2 and NRG4. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F13": {
+    "name": "Heel bone mineral density",
+    "text": "Heel bone mineral density carries 93% of the squared loadings; ankle spacing width and fractured or broken bones in the last 5 years load with the opposite sign. The top variants lie near WNT16, MBL2, RUNX2, ESR1, RSPO3 and GREM2. No gene set is enriched at q < 0.05; the first one listed, positive regulation of ossification, has q = 0.14.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F14": {
+    "name": "Lymphocyte share of white cells",
+    "text": "Lymphocyte percentage and lymphocyte count load with the same sign and carry 94% of the squared loadings; white blood cell count has the opposite sign, so the factor is about the share of lymphocytes among white cells and not about their total number (that is factor 4). The top variants lie near EPS15L1, CSF3R, MPO, KLF3 and CDK6. One gene set is enriched, cellular response to cytokine stimulus (CCR7, CSF3R, IL7, IL7R and TYK2 among its genes).",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F15": {
+    "name": "Airflow obstruction (FEV1/FVC)",
+    "text": "FEV1/FVC ratio carries 73% of the squared loadings; peak expiratory flow (PEF) and FEV1 (predicted percentage) load with the same sign and asthma with the opposite sign. The top variants lie near ADGRG6, ADRB2, HHIP, THSD4 and FAM13A. The 6 enriched gene sets include extracellular matrix organization and molecules associated with elastic fibres (BMP4, LTBP3, MFAP2 and TGFB2). The set with the smallest q-value, regulation of osteoblast differentiation (BMP4, PTCH1, SOX9, TWIST1 and TWIST2), gave the factor its automatic name; these are genes of tissue development in general.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F16": {
+    "name": "Body impedance and lean mass",
+    "text": "Impedance of whole body carries 65% of the squared loadings and whole body fat-free mass 20%, with opposite signs; hand grip strength and creatinine go with fat-free mass. Electrical impedance falls as lean tissue increases, so the factor reads as lean mass. The top variants lie near ADAMTS3, FANCE, FTO, MC4R and TMEM18. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F17": {
+    "name": "Triglycerides and HDL cholesterol",
+    "text": "Triglycerides and HDL cholesterol load with opposite signs and carry 88% of the squared loadings. Two loci hold 14% of the squared scores each: LPL on chromosome 8 (19.3–20.3 Mb) and the cluster around APOA5 on chromosome 11 (116.2–117.2 Mb). NLRC5 (next to CETP), APOB, TRIB1 and GCKR follow. The 28 enriched gene sets are led by acylglycerol homeostasis and triglyceride homeostasis (APOA1, APOA5, CETP, GCKR and MLXIPL) and by chylomicron remodeling (APOA1, APOA5, APOB and LPL).",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F18": {
+    "name": "Diastolic blood pressure",
+    "text": "Diastolic blood pressure carries 81% of the squared loadings and pulse pressure 13%, with the same sign. The top variants lie near NGF, SLC39A8, HOXA13, NT5C2, CLCN6, FGF5 and SH2B3. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F19": {
+    "name": "Heart rate",
+    "text": "Pulse rate carries 80% of the squared loadings; maximum heart rate during the fitness test loads with the same sign, pulse wave reflection index and pulse pressure with the opposite sign. The top variants lie near GJA1, TTN, PLN, MYH6, SCN5A and HCN4, genes of the heart muscle and of its electrical conduction. The 44 enriched gene sets say the same: adult heart development (HAND2, MYH6, MYH7 and NKX2-5), atrial cardiac muscle cell action potential (CACNA1C, GJA1, KCNJ5 and SCN5A) and regulation of heart rate by cardiac conduction are among them.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F20": {
+    "name": "Early sexual debut, smoking and risk taking",
+    "text": "Age at first sexual intercourse and never having smoked load with one sign; lifetime number of sexual partners and risk taking load with the other. These four traits carry 79% of the squared loadings. Light smoking goes with the second group and fluid intelligence score with the first. The scores are small and spread over the genome (largest absolute score 0.052); CADM2 and NCAM1 are among the top variants. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F21": {
+    "name": "Calcium and albumin",
+    "text": "Calcium carries 70% of the squared loadings and albumin 24%, with the same sign; part of the calcium in blood is bound to albumin, so the two move together. The largest score lies on chromosome 3 (121.5–122.5 Mb, 5% of the squared scores), listed under CSTA; this is the region of CASR, the calcium-sensing receptor. HPN, SERPINA1, HGFAC and GCKR follow. No gene set is enriched at q < 0.05; the first one listed, negative regulation of peptidase activity, has q = 0.061.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F22": {
+    "name": "Red cell distribution width",
+    "text": "Red blood cell distribution width carries 93% of the squared loadings; mean corpuscular haemoglobin concentration loads with the opposite sign. The top variants lie near SOX6, APOE, SLC12A2, KCTD17 (next to TMPRSS6, a gene of iron regulation), ABO and MYB. One gene set is enriched, chylomicron remodeling, and gave the factor its automatic name; it rests on 3 genes in 3 places (APOA5, APOE and LPL), too few to name the factor by.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F23": {
+    "name": "Cognitive test performance",
+    "text": "Fluid intelligence score and the maximum number of digits remembered load with one sign; the time to complete a round and the time to the first press of the snap-button, two measures in which a higher value means a slower response, load with the other. The four traits carry 74% of the squared loadings. The scores are small and spread over the genome (largest absolute score 0.065, at SLC39A8); POU3F3, CADM2 and GRIN2A are among the top variants. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F24": {
+    "name": "Non-albumin protein (globulins)",
+    "text": "Non-albumin protein carries 83% of the squared loadings; albumin loads with the opposite sign. Most of the non-albumin protein in blood is immunoglobulin, and the top variants lie near genes of B cells and antibody production: TNFRSF13B, IKZF3, IRF4, TRAF3, TNFAIP3 and CXCR5. The largest score, listed under DUSP12, lies on chromosome 1 (161.2–162.2 Mb, 6% of the squared scores), the region of the Fc gamma receptor genes. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F25": {
+    "name": "Hernias and diverticular disease",
+    "text": "Abdominal hernia, diverticulosis and diverticulitis, umbilical hernia, inguinal hernia, hemorrhoids and female genital prolapse load with the same sign and carry 77% of the squared loadings: conditions in which a wall of connective tissue gives way. The top variants lie near EFEMP1, TGFB2, ELN and WT1; the first three are genes of elastic fibres and connective tissue. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F26": {
+    "name": "Eye disease and eye pressure",
+    "text": "Glaucoma, cataract, intra-ocular pressure and retinal detachments load with the same sign; having none of the listed eye problems and spherical power load with the opposite sign (a lower spherical power means short sight). The six traits carry 96% of the squared loadings. The scores are small (largest absolute score 0.072); the top variants lie near TMCO1, NPC2, ARHGAP18, ABCA1, ANGPT1 and CAV1. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F27": {
+    "name": "LDL cholesterol",
+    "text": "LDL cholesterol carries 56% of the squared loadings; HDL cholesterol and triglycerides load with the same sign, vitamin D and type 2 diabetes with the opposite sign. The largest scores belong to APOE (12% of the squared scores lie around it on chromosome 19, 44.9–45.9 Mb) and PCSK9; SUGP1, APOB, ABCG8, PSRC1 and HNF4A follow. The 77 enriched gene sets are about cholesterol and lipoproteins, cholesterol homeostasis (ABCG8, APOB, APOE, CETP and LDLR among its genes) and plasma lipoprotein assembly, remodeling and clearance among them. The set listed first, acylglycerol homeostasis, gave the factor its automatic name, the same name that factors 17 and 37 carry.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F28": {
+    "name": "Lung volume (FVC and FEV1)",
+    "text": "Forced vital capacity (FVC) carries 56% of the squared loadings and FEV1 (predicted percentage) 32%, with the same sign, and peak expiratory flow follows. The FEV1/FVC ratio carries about 1%, so this is the size of the lungs and not obstruction (that is factor 15). The top variants lie near NPNT, PTCH1, ADGRG6, EFEMP1 and HTRA1. The 4 enriched gene sets rest on genes of elastic fibres: elastic fibre formation (EFEMP1, FBN2, LOXL1, MFAP2 and TGFB2), and eye morphogenesis (EFEMP1, FBN2, MFAP2 and SKI), which gave the factor its automatic name and shares three of its four genes with the first.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F29": {
+    "name": "Eosinophils, asthma and allergy",
+    "text": "Eosinophil count carries 51% of the squared loadings; asthma, nasal polyps, hay fever or allergic rhinitis and eczema load with the same sign. The top variants lie near GATA3, IL18R1, IL33, TSLP, RAD50 and RUNX1; IL18R1 lies in one cluster with IL1RL1, the receptor for the product of IL33, and RAD50 lies next to IL13. These are the genes of allergic inflammation. The 26 enriched gene sets say the same, led by cytokine signaling in the immune system (GATA3, IL13, IL1RL1 and IL33 among its genes) and signaling by interleukins.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F30": {
+    "name": "Chronic pain",
+    "text": "Multi-site chronic pain carries 32% of the squared loadings; long-lasting headaches, headache in the last month, shoulder lesions, internal derangement of the knee, asthma and other serious medical conditions load with the same sign. The scores are small and spread over the genome (largest absolute score 0.064, at SLC39A8). No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F31": {
+    "name": "Corneal shape and refraction",
+    "text": "The 6mm strong meridian of the cornea carries 75% of the squared loadings; spherical power, 3mm cylindrical power and the 6mm asymmetry index load with the opposite sign. The scores are small (largest absolute score 0.090); the top variants lie near ASB1, WNT7B, PDGFRA, PRSS56 and COL6A1. The 15 enriched gene sets are about collagen and the extracellular matrix, the material of the cornea: collagen biosynthesis and modifying enzymes (ADAMTS3, COL24A1, COL5A1, COL6A1, COL6A2 and COL8A1) and collagen formation are among them.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F32": {
+    "name": "Urea and urinary sodium",
+    "text": "Urea carries 64% of the squared loadings and sodium in urine 24%, with the same sign. The top variants lie near PTGER4, NRG4, SLC14A1 (a urea transporter), GIPR and GCKR. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F33": {
+    "name": "Phosphate",
+    "text": "Phosphate carries 43% of the squared loadings; mean corpuscular volume comes next with 9%, with the opposite sign. The top variants lie near C12orf4 (close to FGF23, the hormone that controls phosphate), ALPL, ENPP1 and CSTA (the region of the calcium-sensing receptor, see factor 21). 14% of the squared scores lie in a stretch of chromosome 8 (7.9–11.9 Mb). No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F34": {
+    "name": "GGT and C-reactive protein (HNF1A)",
+    "text": "Gamma glutamyltransferase carries 50% of the squared loadings and C-reactive protein 22%, with the same sign; aspartate aminotransferase loads with the opposite sign. 13% of the squared scores lie around HNF1A on chromosome 12 (120.9–121.9 Mb), a transcription factor of the liver. TOMM40, SLC39A8, ABO, CRP and PPP1R3B follow. No gene set is enriched at q < 0.05; the first one listed, acute-phase response, has q = 0.11.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F35": {
+    "name": "Coronary artery disease and atrial fibrillation",
+    "text": "Coronary atherosclerosis carries 31% of the squared loadings and atrial fibrillation and flutter 12%, with the same sign; type 2 diabetes, pulse pressure and syncope follow with that sign. The top variants lie near APOE, SLC22A1 (close to LPA), PCSK9, CDKN2B, PSRC1 and PITX2: lipid genes, the locus of coronary disease on chromosome 9 and the best-known locus of atrial fibrillation. The 16 enriched gene sets are lipid sets as in factor 27, led by cholesterol homeostasis (APOA5, APOB, APOE, CETP, LDLR and PCSK9).",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F36": {
+    "name": "Sleep duration and insomnia",
+    "text": "Sleep duration and sleeplessness load with opposite signs and carry 88% of the squared loadings: shorter sleep goes with insomnia. Snoring follows weakly, with the sign of sleeplessness. The scores are small and spread over the genome (largest absolute score 0.059); the top variants lie near MEIS1 and PAX8. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F37": {
+    "name": "IGF-1",
+    "text": "IGF-1 carries 44% of the squared loadings; C-reactive protein and aspartate aminotransferase load with the opposite sign. The top variants lie near IGF1 itself, IGFBP3, GCKR, HNF1A and APOE. Of the 7 enriched gene sets, the one that fits the leading trait concerns the transport and uptake of insulin-like growth factor by its binding proteins (IGF1, IGF2, IGFBP3 and PAPPA2 among its genes). The set listed first, acylglycerol homeostasis (APOA5, APOE, GCKR, HNF4A and MLXIPL), gave the factor its automatic name, although LDL cholesterol carries only about 1% of the squared loadings.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F38": {
+    "name": "Alcohol intake and vitamin D (mixed)",
+    "text": "A mixed factor without a leading trait. Frequency of drinking alcohol carries 18% of the squared loadings and vitamin D 9%, with the same sign; being a former drinker loads with the opposite sign, and many further traits carry a few percent each. The scores are small (largest absolute score 0.071). The top variants lie near CST9, SFN, APOE, BRAP, CYP2R1 and GC; the last two are genes of vitamin D metabolism. No gene set is enriched at q < 0.05. Read it with caution.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F39": {
+    "name": "Reaction time and grip strength (mixed)",
+    "text": "A mixed factor without a leading trait. The time to the first press of the snap-button carries 21% of the squared loadings and the time to complete a round 12%, with the same sign; hand grip strength, pulse pressure and peak expiratory flow load with the opposite sign, so slower responses go with a weaker grip. Its largest absolute score, 0.043, is the smallest among the factors. No gene set is enriched at q < 0.05. Read it with caution.",
+    "date": "2026-12-09",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-09"
+  },
+  "F40": {
+    "name": "Glucose and red cell traits (mixed)",
+    "text": "A mixed factor. Glucose carries 25% of the squared loadings and mean corpuscular haemoglobin concentration 21%, with the same sign; type 2 diabetes and pulse pressure follow with that sign, mean corpuscular volume with the opposite one. The top variants are loci of fasting glucose: G6PC2, GLP1R, TCF7L2, GCK and NKX6-3. Of the 3 enriched gene sets, regulation of insulin secretion (ADCY5, FOXA2, G6PC2, GCK, KCNJ11, SLC30A8 and TCF7L2) fits them. Read it next to factor 10, which holds HbA1c.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F41": {
+    "name": "Alkaline phosphatase and bilirubin (pair with factor 42)",
+    "text": "Read this factor together with factor 42. Alkaline phosphatase carries 59% of the squared loadings here and total bilirubin 14%; in factor 42 alkaline phosphatase has the opposite sign and total bilirubin the same sign. The scores of the two factors are correlated at r = 0.60, and 68% of the squared scores of this factor lie in the cluster of UGT1A genes on chromosome 2 (234.1–235.1 Mb), which holds the enzyme that conjugates bilirubin; SLCO1B1 follows. Adding the two factors leaves a bilirubin factor: total bilirubin carries 94% of its squared loadings and the UGT1A region 85% of its squared scores. Subtracting one from the other leaves an alkaline phosphatase factor: alkaline phosphatase carries 70% of its squared loadings and the UGT1A region 0% of its squared scores. So the pair does not say that the UGT1A variants change alkaline phosphatase. The 19 enriched gene sets (glucuronidation, drug ADME and others) describe the UGT1A cluster and the transporters SLCO1B1 and SLCO1B3.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  },
+  "F42": {
+    "name": "Alkaline phosphatase and bilirubin (pair with factor 41)",
+    "text": "Read this factor together with factor 41. Alkaline phosphatase carries 61% of the squared loadings here and total bilirubin 13%; in factor 41 alkaline phosphatase has the opposite sign and total bilirubin the same sign. The scores of the two factors are correlated at r = 0.60, and 69% of the squared scores of this factor lie in the cluster of UGT1A genes on chromosome 2 (234.1–235.1 Mb). The sum of the two factors is a bilirubin factor and their difference an alkaline phosphatase factor without the UGT1A region; the numbers are given under factor 41. The 21 enriched gene sets (glucuronidation, drug ADME and others) describe the UGT1A cluster and the transporters SLCO1B1 and SLCO1B3.",
+    "date": "2026-12-09",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-09"
+  }
+}

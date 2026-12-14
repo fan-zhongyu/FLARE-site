@@ -1,0 +1,3 @@
+stage	converged	reason	sweeps	objective	u_steps	u_stop	u_residual
+1	TRUE	fixed_point	86	5555.18	465	converged	6.8052e-07
+2	TRUE	fixed_point	3	9893.92	312	converged	1.53319e-06

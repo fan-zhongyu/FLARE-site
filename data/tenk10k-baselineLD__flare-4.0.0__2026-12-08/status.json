@@ -1,0 +1,113 @@
+{
+  "run": "tenk10k",
+  "verdict": "complete",
+  "failed_stage": null,
+  "converged": true,
+  "factors": {
+    "fitted": 26,
+    "passing_screen": 26
+  },
+  "stages": [
+    {
+      "stage": "bundle",
+      "number": 6,
+      "status": "done",
+      "cached": false,
+      "seconds": 1.2
+    },
+    {
+      "stage": "graph",
+      "number": 7,
+      "status": "done",
+      "cached": false,
+      "seconds": 2
+    },
+    {
+      "stage": "fit",
+      "number": 8,
+      "status": "done",
+      "cached": false,
+      "seconds": 851.8
+    },
+    {
+      "stage": "validate",
+      "number": 9,
+      "status": "done",
+      "cached": false,
+      "seconds": 22.1
+    },
+    {
+      "stage": "report",
+      "number": 10,
+      "status": "done",
+      "cached": false,
+      "seconds": 1.4
+    }
+  ],
+  "messages": [
+    {
+      "stage": "bundle",
+      "level": "info",
+      "code": "bundle_checked",
+      "text": "Bundle of 9370 variants and 28 traits passed its checks.",
+      "data": {
+        "variants": 9370,
+        "traits": 28
+      }
+    },
+    {
+      "stage": "graph",
+      "level": "info",
+      "code": "graph_built",
+      "text": "Graph (custom): 9370 of 9370 variants named, 1780 without edges, 29091 edges.",
+      "data": {
+        "coverage": 1,
+        "without_edges": 1780,
+        "edges": 29091
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "fit_converged",
+      "text": "FLARE converged with K = 26 (fixed); stage 2 ended after 3 sweeps with optimality residual 1.53e-06.",
+      "data": {
+        "K": 26,
+        "sweeps": 3,
+        "u_residual": 0.00000153319
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "warning",
+      "code": "extra_variance_not_identified",
+      "text": "The extra variance per trait could not be estimated: 26 factors on 28 traits leave nothing to tell it from the shared factors. The fit uses the sampling noise alone, so an effect of a variant on a single trait can pull a factor towards that trait.",
+      "data": {
+        "K": 26,
+        "traits": 28
+      }
+    },
+    {
+      "stage": "validate",
+      "level": "info",
+      "code": "factors_screened",
+      "text": "26 of 26 factors passed the noise screen; 3 of them have an enriched gene set.",
+      "data": {
+        "fitted": 26,
+        "passing": 26,
+        "enriched": 3
+      }
+    },
+    {
+      "stage": "report",
+      "level": "info",
+      "code": "report_written",
+      "text": "Report bundle written with 11 tables.",
+      "data": {
+        "tables": 11
+      }
+    }
+  ],
+  "pipeline_version": "0.4.3",
+  "finished": "2026-12-08T04:27:58Z"
+}

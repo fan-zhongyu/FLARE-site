@@ -1,0 +1,4 @@
+factor	n_traits	n_variants	top_traits	screen_statistic	screen_marginal	screen_threshold	pass_screen	verdict	gene_sets_tested	gene_sets_enriched	label	label_basis
+F1	7	665	trait05, trait07, trait06	16649.9	16649.9	1301.05	TRUE	pass	62	1	R-SIM-PLANTED-F2	enrichment: Reactome R-SIM-PLANTED-F2 (26 of 41 factor genes, q = 3.12945e-22)
+F2	5	655	trait09, trait10, trait12	14853	15082.2	1301.05	TRUE	pass	62	0	trait09, trait10, trait12	top_traits: no gene set is enriched at the threshold
+F3	4	677	trait01, trait02, trait03	12643.9	12814	1301.05	TRUE	pass	62	1	GO_SIM_PLANTED_F1	enrichment: GO GO_SIM_PLANTED_F1 (28 of 39 factor genes, q = 1.12748e-25)

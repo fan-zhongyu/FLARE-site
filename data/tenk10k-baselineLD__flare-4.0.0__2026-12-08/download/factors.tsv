@@ -1,0 +1,27 @@
+factor	n_traits	n_variants	top_traits	screen_statistic	screen_marginal	screen_threshold	pass_screen	verdict	gene_sets_tested	gene_sets_enriched	label	label_basis
+F1	28	9137	CD4_TCM, CD4_Naive, NK	4.41446e+06	4.41446e+06	10605.4	TRUE	pass	6127	0	CD4_TCM, CD4_Naive, NK	top_traits: no gene set is enriched at the threshold
+F2	27	7810	CD14_Mono, CD4_Naive, CD4_TCM	368248	731643	10605.4	TRUE	pass	6127	0	CD14_Mono, CD4_Naive, CD4_TCM	top_traits: no gene set is enriched at the threshold
+F3	26	7009	NK, CD8_TEM, CD4_Naive	246935	838760	10605.4	TRUE	pass	6127	0	NK, CD8_TEM, CD4_Naive	top_traits: no gene set is enriched at the threshold
+F4	18	7039	B_naive, B_memory, CD14_Mono	163872	521546	10605.4	TRUE	pass	6127	0	B_naive, B_memory, CD14_Mono	top_traits: no gene set is enriched at the threshold
+F5	11	6326	CD4_Naive, NK, CD4_TCM	90172.2	308875	10605.4	TRUE	pass	6127	0	CD4_Naive, NK, CD4_TCM	top_traits: no gene set is enriched at the threshold
+F6	13	5676	CD8_TEM, NK, CD4_TCM	41636.3	255777	10605.4	TRUE	pass	6127	0	CD8_TEM, NK, CD4_TCM	top_traits: no gene set is enriched at the threshold
+F7	6	5874	cDC2, CD14_Mono, cDC1	31250.2	114990	10605.4	TRUE	pass	6127	0	cDC2, CD14_Mono, cDC1	top_traits: no gene set is enriched at the threshold
+F8	6	6074	CD16_Mono, CD14_Mono, cDC1	61394.1	213162	10605.4	TRUE	pass	6127	0	CD16_Mono, CD14_Mono, cDC1	top_traits: no gene set is enriched at the threshold
+F9	9	5221	CD4_TEM, CD4_TCM, CD8_Naive	17338.3	139473	10605.4	TRUE	pass	6127	0	CD4_TEM, CD4_TCM, CD8_Naive	top_traits: no gene set is enriched at the threshold
+F10	5	5796	B_naive, B_memory, B_intermediate	51549.7	152188	10605.4	TRUE	pass	6127	0	B_naive, B_memory, B_intermediate	top_traits: no gene set is enriched at the threshold
+F11	1	4985	cDC1	15520.8	34872.6	10605.4	TRUE	pass	6127	0	cDC1	top_traits: no gene set is enriched at the threshold
+F12	4	6118	HSPC, ILC, CD4_Proliferating	18533.6	65524.5	10605.4	TRUE	pass	6127	0	HSPC, ILC, CD4_Proliferating	top_traits: no gene set is enriched at the threshold
+F13	4	5020	ASDC, cDC2, pDC	21165.3	41986.2	10605.4	TRUE	pass	6127	0	ASDC, cDC2, pDC	top_traits: no gene set is enriched at the threshold
+F14	3	5548	NK_Proliferating, CD4_Proliferating, CD8_Proliferating	20218.1	97258.7	10605.4	TRUE	pass	6127	17	Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444	enrichment: Reactome Unattached Kinetochores Signal Amplification Via A MAD2 Inhibitory Signal R-HSA-141444 (7 of 100 factor genes, q = 0.00043523)
+F15	8	5645	CD8_Naive, CD4_TEM, CD4_Naive	39742.6	91937.5	10605.4	TRUE	pass	6127	0	CD8_Naive, CD4_TEM, CD4_Naive	top_traits: no gene set is enriched at the threshold
+F16	10	5664	NK_CD56bright, ILC, gdT	50659	283199	10605.4	TRUE	pass	6127	0	NK_CD56bright, ILC, gdT	top_traits: no gene set is enriched at the threshold
+F17	8	5270	Treg, MAIT, ASDC	38727.1	75032.7	10605.4	TRUE	pass	6127	0	Treg, MAIT, ASDC	top_traits: no gene set is enriched at the threshold
+F18	2	4687	CD8_Proliferating, NK_Proliferating	11253.7	29631.8	10605.4	TRUE	pass	6127	0	CD8_Proliferating, NK_Proliferating	top_traits: no gene set is enriched at the threshold
+F19	3	5156	B_intermediate, B_memory, ILC	19890.8	56473.3	10605.4	TRUE	pass	6127	0	B_intermediate, B_memory, ILC	top_traits: no gene set is enriched at the threshold
+F20	6	5171	CD8_TCM, ASDC, ILC	23298	80994	10605.4	TRUE	pass	6127	0	CD8_TCM, ASDC, ILC	top_traits: no gene set is enriched at the threshold
+F21	10	5513	pDC, CD8_TCM, Plasmablast	35065.8	150125	10605.4	TRUE	pass	6127	0	pDC, CD8_TCM, Plasmablast	top_traits: no gene set is enriched at the threshold
+F22	6	5339	MAIT, Treg, CD4_TEM	29293.9	103811	10605.4	TRUE	pass	6127	0	MAIT, Treg, CD4_TEM	top_traits: no gene set is enriched at the threshold
+F23	3	5224	Plasmablast, NK_Proliferating, CD4_Proliferating	21109.9	57134.8	10605.4	TRUE	pass	6127	1	Synapse Organization (GO:0050808)	enrichment: GO Synapse Organization (GO:0050808) (6 of 100 factor genes, q = 0.0395831)
+F24	4	4363	dnT, CD4_Proliferating, NK_Proliferating	14108.8	72481.7	10605.4	TRUE	pass	6127	0	dnT, CD4_Proliferating, NK_Proliferating	top_traits: no gene set is enriched at the threshold
+F25	9	4334	CD4_CTL, CD4_Proliferating, CD8_TEM	12974.1	218637	10605.4	TRUE	pass	6127	5	Regulation Of Lymphocyte Activation (GO:0051249)	enrichment: GO Regulation Of Lymphocyte Activation (GO:0051249) (4 of 100 factor genes, q = 0.00506992)
+F26	5	4562	gdT, CD4_CTL, NK_CD56bright	13836.8	64177.1	10605.4	TRUE	pass	6127	0	gdT, CD4_CTL, NK_CD56bright	top_traits: no gene set is enriched at the threshold

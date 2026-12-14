@@ -1,0 +1,184 @@
+{
+  "F1": {
+    "name": "Shared by all cell types",
+    "text": "Every cell type of the panel loads on this factor with the same sign, and none carries more than 14% of the squared loadings: these are eQTLs that act in the same direction throughout blood. CD4 TCM, CD4 Naive, NK and CD8 TEM lead with 48% between them, but the shares follow how precisely each cell type is measured, so the order says which cell types are measured best, not where the effects are largest. 9,137 eQTLs carry a score. Among the genes with the largest scores are LERFS, SAXO2, TUBB8, ARL17B, UTS2 and MTUS1. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F2": {
+    "name": "Monocytes against CD4 T cells",
+    "text": "CD14 Mono and CD16 Mono load with one sign and CD4 Naive and CD4 TCM with the other; CD14 Mono, CD4 Naive and CD4 TCM carry 67% of the squared loadings. CD8 Naive, CD4 TEM and CD8 TCM side with the CD4 cells; cDC2 and the three B-cell types side, weakly, with the monocytes. Beside the shared factor 1, this is the contrast between the myeloid and the lymphoid side of blood: an eQTL with a large score here is stronger on one side than on the other, and need not point in opposite directions on the two. Among the genes with the largest scores are FMN1, FGL2, SLC26A5, ABO, PPFIBP2 and HLA-DMA. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F3": {
+    "name": "Cytotoxic lymphocytes (NK and CD8 TEM)",
+    "text": "NK and CD8 TEM carry 68% of the squared loadings with one sign, and MAIT, CD4 CTL and gdT follow with the same sign: the cell types that kill other cells. CD4 Naive loads weakly with the opposite sign. The factor holds eQTL effects that the cytotoxic lymphocytes share and the rest of blood does not. Among the genes with the largest scores are DEC1, BORCS5, TMEM163, AUTS2, LAIR1 and KIF13A. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F4": {
+    "name": "B cells against monocytes",
+    "text": "The three B-cell types (B naive, B memory and B intermediate) load with one sign and carry 74% of the squared loadings; CD14 Mono and CD16 Mono load with the other. The T and NK cell types carry almost nothing. The factor separates what eQTLs do in B cells from what they do in monocytes. Among the genes with the largest scores are MYO3B, AXIN2, MYO5B, CHI3L2, MYBL2 and PRKD1. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F5": {
+    "name": "CD4 naive T cells and NK cells against CD4 memory T cells",
+    "text": "CD4 Naive (47% of the squared loadings) and NK (26%) load with one sign, CD4 TCM and CD4 TEM with the other. Within the CD4 T cells this reads as naive against memory cells; why NK cells stand on the naive side is not clear from the tables. The scores correlate with those of the CD8 TCM factor (factor 20, 0.40) and of the CD8 Naive factor (factor 15, 0.34). Among the genes with the largest scores are HDGFL3, HHAT, ANXA5, CD101 and SMAD5. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F6": {
+    "name": "CD8 effector memory T cells against NK cells",
+    "text": "CD8 TEM carries 52% of the squared loadings with one sign and NK 34% with the other; CD4 TCM sides with NK. The two cytotoxic cell types stand together on factor 3; this factor holds what differs between them. An eQTL with a large score here is stronger in one of the two than in the other, and need not point in opposite directions. The scores are correlated with those of the gdT factor (factor 26, −0.48). Among the genes with the largest scores are CD3E, KLRC4, B4GALNT3, HLA-DMA, SH3TC1 and CD300A. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F7": {
+    "name": "cDC2 dendritic cells against CD14 monocytes",
+    "text": "cDC2 carries 81% of the squared loadings and CD14 Mono 19% with the opposite sign; no other cell type has a visible loading. The two are myeloid cells and stand together on factor 2; this factor holds the eQTL effects that set cDC2 apart from monocytes. Among the genes with the largest scores are ATP1A4, FAM3B, STEAP4, CLEC4C, FOLR3 and GPR27. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F8": {
+    "name": "CD16 monocytes",
+    "text": "CD16 Mono carries 97% of the squared loadings: the factor holds what eQTLs do in CD16 monocytes beyond the patterns they share with other cell types. CD14 Mono has a small loading of the opposite sign. Among the genes with the largest scores are CEACAM3, CLEC4F, PON2, BIRC7, GFI1B and KCNMA1. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F9": {
+    "name": "CD4 effector memory T cells",
+    "text": "CD4 TEM carries 63% of the squared loadings and CD8 Naive 12% with the same sign; CD4 TCM (22%) has the opposite sign. The main reading is the contrast between the two memory types of CD4 T cells, effector memory against central memory. Among the genes with the largest scores are PLEK, SLC7A5, ITM2C, SCD5, CST7 and CCL4. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F10": {
+    "name": "Naive B cells against memory B cells",
+    "text": "B naive carries 66% of the squared loadings with one sign; B memory (23%) and B intermediate (10%) have the other. The three B-cell types stand together on factor 4; this factor holds what changes between naive B cells and those that have met their antigen. Among the genes with the largest scores are HDGFL3, CD86, CCL4, TXLNB, DSP and RGS1. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F11": {
+    "name": "cDC1 dendritic cells (rare cell type, read with caution)",
+    "text": "cDC1 is the only cell type with a visible loading. It is one of the rarest cell types of the panel. The gene with by far the largest score is VCAN, followed among named genes by APOL4, S100A8, SCARB1 and MS4A6A. VCAN, S100A8 and MS4A6A are best known as genes of monocytes, so part of this factor may come from how a rare cell type is measured rather than from cDC1 itself. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F12": {
+    "name": "Blood stem and progenitor cells (HSPC)",
+    "text": "HSPC carries 99% of the squared loadings. Among the genes with the largest scores are CLC, SOX6, TOP2A, PPBP, HBA1 and ASPM: genes of the eosinophil and basophil line (CLC), of red cells (SOX6, HBA1), of platelets (PPBP) and of dividing cells (TOP2A, ASPM), which are the lines that stem and progenitor cells are on their way to. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F13": {
+    "name": "ASDC dendritic cells (rarest cell type, read with caution)",
+    "text": "ASDC carries 99% of the squared loadings. ASDC is the rarest cell type of the panel, measured in fewer than half of the donors, and the factor is best not read biologically. Among the genes with the largest scores are SLC39A8, S100A8, FGL2, KLRC4 and HLA-DMA, which also stand among the top genes of other factors. The scores correlate with those of the pDC factor (factor 21, 0.37). No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F14": {
+    "name": "Proliferating NK and CD4 T cells: cell-division genes",
+    "text": "NK Proliferating (66% of the squared loadings) and CD4 Proliferating (32%) load with the same sign. 17 gene sets are enriched, and they rest on one group of genes of cell division: the spindle checkpoint, the separation of sister chromatids, the cell cycle. Those genes, CENPF, CENPK, CENPP, ITGB3BP, MAD2L1, NUP107 and ZWINT among them, lie in different places of the genome, so the enrichment is not one locus counted several times. The two largest scores, however, belong to the immunoglobulin genes JCHAIN and IGKC, which dividing NK and T cells are not expected to make; they may come from antibody-producing cells, or their RNA, among the dividing cells.",
+    "date": "2026-12-08",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-10"
+  },
+  "F15": {
+    "name": "CD8 naive T cells",
+    "text": "CD8 Naive carries 89% of the squared loadings; CD4 TEM and CD4 Naive have small loadings of the opposite sign. The factor holds what eQTLs do in naive CD8 T cells beyond the patterns shared with other cell types. Among the genes with the largest scores are PCSK6, CD300A, DIXDC1, ANK3, CARS and SAMD3. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F16": {
+    "name": "NK CD56bright cells",
+    "text": "NK CD56bright carries 93% of the squared loadings; ILC and gdT follow with the same sign. The scores correlate with those of the factor of the cytotoxic lymphocytes (factor 3, 0.37). Among the genes with the largest scores are GPC6, KLRC4, TNFSF9, CD3E, KYNU and MITF. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F17": {
+    "name": "Regulatory T cells (Treg)",
+    "text": "Treg carries 93% of the squared loadings; MAIT has a small loading of the opposite sign. The factor holds what eQTLs do in regulatory T cells beyond the patterns shared with other cell types. Among the genes with the largest scores are BCAS1, CCDC50, CD101, DSCAML1, METTL27 and CXXC5. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F18": {
+    "name": "Proliferating CD8 T cells",
+    "text": "CD8 Proliferating is the only cell type with a visible loading; it is among the rarest cell types of the panel. The scores correlate with those of the factor of the other proliferating cells (factor 14, 0.34), and the two share genes of cell division among their top genes (DDX11, CENPK and ITGB3BP), but no gene set is enriched at q < 0.05: the nearest one, a kinetochore set, stays at q = 0.14. The two largest scores among named genes belong to EBF1 and COBLL1.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F19": {
+    "name": "Intermediate B cells against memory B cells",
+    "text": "B intermediate carries 76% of the squared loadings and B memory 24% with the opposite sign. With factors 4 and 10 this is the third factor of the B cells: factor 4 holds what the three B-cell types share, factor 10 sets the naive cells apart, and this one separates the intermediate from the memory cells. Among the genes with the largest scores are TESK2, PTCH1, CORO2B, RAB31, RGS16 and TOX2. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F20": {
+    "name": "CD8 central memory T cells (CD8 TCM)",
+    "text": "CD8 TCM carries 98% of the squared loadings. The scores correlate with those of factor 5 (0.40), on which CD4 Naive and NK stand against the memory cells of the CD4 line. Among the genes with the largest scores are CD300A, KLRD1, EDN3, CDO1, RBM47 and PLEK. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F21": {
+    "name": "Plasmacytoid dendritic cells (pDC)",
+    "text": "pDC carries 98% of the squared loadings. The scores correlate with those of the ASDC factor (factor 13, 0.37). Among the genes with the largest scores are PLEKHD1, ADGRL1, COL26A1, SNHG18, XCR1 and KLRC4. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F22": {
+    "name": "MAIT cells",
+    "text": "MAIT carries 91% of the squared loadings; Treg follows with the same sign (6%). Among the genes with the largest scores are TNFSF13B, CCNG2, SYNGR1, RGS6, PLPP2 and PCSK5. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F23": {
+    "name": "Plasmablasts",
+    "text": "Plasmablast is the only cell type with a visible loading. One gene set passes the threshold, Synapse Organization, through six genes that lie in six different places of the genome (PTPRD, PTPRF, NRCAM, PPFIBP2, F2R and UNC13B). A set named for nerve cells has no evident meaning in an antibody-producing cell, and it passes only narrowly, so it is reported here without a reading. Among the genes with the largest scores are TUBB6, MAGI2, PTPRD, LCN8 and SPACA3.",
+    "date": "2026-12-08",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-10"
+  },
+  "F24": {
+    "name": "Double-negative T cells (dnT)",
+    "text": "dnT carries 97% of the squared loadings; CD4 Proliferating has a small loading of the same sign. Among the genes with the largest scores are RAB31, SCGB3A1, HLA-DMA, SESTD1, EML6 and MYO15B. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  },
+  "F25": {
+    "name": "Cytotoxic CD4 T cells (CD4 CTL): receptors of killer cells",
+    "text": "CD4 CTL carries 98% of the squared loadings. 5 gene sets are enriched, about the activation of lymphocytes and the killing of target cells by NK cells; the genes behind them are receptors that cytotoxic lymphocytes carry on their surface, CD160, CRTAM, KLRC4, KLRD1 and LILRB1 among them. They lie in several places of the genome; only KLRC4 and KLRD1 are neighbours. This fits a CD4 T cell that has taken on the killing programme of CD8 T cells and NK cells. Among the genes with the largest scores are LZTS1, FCRL3, APBA2, RUNX2 and CD3E.",
+    "date": "2026-12-08",
+    "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
+    "reviewed": "2026-12-10"
+  },
+  "F26": {
+    "name": "Gamma-delta T cells (gdT)",
+    "text": "gdT is the only cell type with a visible loading. The scores are correlated with those of factor 6, the contrast between CD8 TEM and NK (−0.48). Among the genes with the largest scores are CD3E, KLRC4, TMEM163, GSDMA, RTKN2 and TYROBP. No gene set is enriched at q < 0.05.",
+    "date": "2026-12-08",
+    "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
+    "reviewed": "2026-12-10"
+  }
+}

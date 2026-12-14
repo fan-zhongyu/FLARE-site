@@ -1,0 +1,138 @@
+trait	name	type	n	n_cases	n_controls	neff	h2	h2_z	selected	reason_code	flags	median_se	fit_unit	extra_variance	se_factor
+alanine_aminotransferase	Alanine aminotransferase	quantitative	400822	NA	NA	400822	0.0929961	12.9954	TRUE	forced_keep		0.002824	0.583471	0	1
+albumin	Albumin	quantitative	367192	NA	NA	367192	0.0947495	12.9654	TRUE	forced_keep		0.003098	0.780003	0.484978	1.2186
+alkaline_phosphatase	Alkaline phosphatase	quantitative	400988	NA	NA	400988	0.248829	4.27211	TRUE	forced_keep		0.003202	1.4654	3.90638	2.21504
+aspartate_aminotransferase	Aspartate aminotransferase	quantitative	399482	NA	NA	399482	0.102817	10.8229	TRUE	forced_keep		0.002964	0.670233	0.197803	1.09444
+c_reactive_protein	C-reactive protein	quantitative	400094	NA	NA	400094	0.158996	5.23502	TRUE	forced_keep		0.003139	0.938559	1.09427	1.44716
+calcium	Calcium	quantitative	367050	NA	NA	367050	0.0900007	9.7743	TRUE	forced_keep		0.003109	0.711979	0.228523	1.10839
+creatinine	Creatinine	quantitative	400761	NA	NA	400761	0.158398	15.3098	TRUE	forced_keep		0.002537	0.611148	0.359387	1.16593
+cystatin_c	Cystatin C	quantitative	400940	NA	NA	400940	0.223737	3.5746	TRUE	forced_keep	weak_h2	0.00301	0.954846	1.35735	1.53537
+gamma_glutamyltransferase	Gamma glutamyltransferase	quantitative	400751	NA	NA	400751	0.167996	7.61829	TRUE	forced_keep		0.002973	0.799361	0.693506	1.30135
+glucose	Glucose	quantitative	366759	NA	NA	366759	0.0552522	6.463	TRUE	forced_keep		0.003015	0.679093	0.188434	1.09015
+glycated_haemoglobin_hba1c	Glycated haemoglobin (HbA1c)	quantitative	400825	NA	NA	400825	0.167443	10.527	TRUE	forced_keep		0.00303	0.626033	0	1
+hdl_cholesterol	HDL cholesterol	quantitative	367021	NA	NA	367021	0.223638	6.44716	TRUE	forced_keep		0.003152	1.05323	1.61555	1.61727
+igf1	IGF-1	quantitative	398797	NA	NA	398797	0.180094	12.4087	TRUE	forced_keep		0.003097	1.14473	2.20045	1.78898
+phosphate	Phosphate	quantitative	366484	NA	NA	366484	0.0826675	8.46486	TRUE	forced_keep		0.003052	0.844107	0.791911	1.33862
+SHBG	SHBG	quantitative	363650	NA	NA	363650	0.225824	2.96694	TRUE	forced_keep	weak_h2	0.002978	0.615289	0	1
+testosterone	Testosterone	quantitative	363203	NA	NA	363203	0.0599217	6.11455	TRUE	forced_keep		0.001695	0.389287	0.23564	1.11159
+total_bilirubin	Total bilirubin	quantitative	399286	NA	NA	399286	0.447589	1.16971	TRUE	forced_keep	weak_h2	0.003164	1.84968	7.00589	2.82947
+triglycerides	Triglycerides	quantitative	400639	NA	NA	400639	0.175663	5.92149	TRUE	forced_keep		0.003075	0.738429	0.350885	1.16228
+urea	Urea	quantitative	400687	NA	NA	400687	0.0851639	14.5694	TRUE	forced_keep		0.002871	0.659974	0.237878	1.1126
+vitamin_d	Vitamin D	quantitative	383324	NA	NA	383324	0.0785514	3.93091	TRUE	forced_keep	weak_h2	0.002989	0.835161	0.828856	1.35235
+3mm_cylindrical_power_R	3mm cylindrical power (right)	quantitative	85881	NA	NA	85881	0.0578407	8.37011	TRUE	forced_keep		0.006028	1.31614	0.116728	1.05675
+3mm_strong_meridian_angle_L	3mm strong meridian angle (left)	quantitative	85874	NA	NA	85874	0.0448016	7.38063	TRUE	forced_keep		0.005965	1.32333	0.152938	1.07375
+6mm_asymmetry_angle_L	6mm asymmetry angle (left)	quantitative	46255	NA	NA	46255	0.0374795	4.15053	TRUE	forced_keep		0.008276	1.80021	0.108393	1.0528
+6mm_asymmetry_index_L	6mm asymmetry index (left)	quantitative	46255	NA	NA	46255	0.0838231	7.61505	TRUE	forced_keep		0.008154	1.77687	0.112396	1.0547
+6mm_strong_meridian_L	6mm strong meridian (left)	quantitative	74603	NA	NA	74603	0.270998	12.6407	TRUE	forced_keep		0.006478	1.4342	0.148225	1.07155
+age_at_first_intercourse	Age first had sexual intercourse	quantitative	370065	NA	NA	370065	0.116949	24.6954	TRUE	forced_keep		0.003069	0.687404	0.175226	1.08408
+ankle_spacing_width	Ankle spacing width	quantitative	242926	NA	NA	242926	0.22696	18.1528	TRUE	forced_keep		0.003496	0.992556	0.888241	1.37413
+belief_in_meaningful_life	Belief that own life is meaningful	quantitative	133194	NA	NA	133194	0.0423236	9.73237	TRUE	forced_keep		0.004016	0.844733	0.0364364	1.01806
+birth_weight	Birth weight	quantitative	239716	NA	NA	239716	0.0754964	13.652	TRUE	forced_keep		0.003753	0.967977	0.558346	1.24834
+body_size_age_10_comparative	Comparative body size at age 10	quantitative	413370	NA	NA	413370	0.11512	16.2694	TRUE	forced_keep		0.001769	0.459719	0.582047	1.25779
+chronotype	Morning/evening person (chronotype)	quantitative	375390	NA	NA	375390	0.0912623	23.8305	TRUE	forced_keep		0.002891	0.8438	0.995599	1.41266
+corneal_resistance_factor_R	Corneal resistance factor (right)	quantitative	87199	NA	NA	87199	0.183213	12.6718	TRUE	forced_keep		0.006109	1.66638	0.743007	1.32023
+DBP	Diastolic blood pressure, combined automated + manual reading, adjusted by medication	quantitative	417003	NA	NA	417003	0.145655	21.0133	TRUE	forced_keep		0.00302	0.678995	0.184158	1.08819
+difficulty_sleeping	Sleeplessness / insomnia	quantitative	420013	NA	NA	420013	0.0514375	21.0056	TRUE	forced_keep		0.00187	0.386364	0	1
+direct_LDL	LDL direct, adjusted by medication	quantitative	398402	NA	NA	398402	0.194754	3.76623	TRUE	forced_keep	weak_h2	0.003127	1.20395	2.47258	1.86349
+eosinophil_count	Eosinophill count	quantitative	407265	NA	NA	407265	0.152917	11.5486	TRUE	forced_keep		0.003147	1.03634	1.54042	1.59387
+FEV1	Forced expiratory volume in 1-second (FEV1), predicted percentage	quantitative	137532	NA	NA	137532	0.155855	17.7525	TRUE	forced_keep		0.004523	0.934504	0	1
+FEV1_FVC_ratio	FEV1/FVC ratio	quantitative	316932	NA	NA	316932	0.171315	16.0633	TRUE	forced_keep		0.002927	0.604752	0	1
+fluid_intelligence_score	Fluid intelligence score	quantitative	135088	NA	NA	135088	0.16321	17.6856	TRUE	forced_keep		0.004846	1.01694	0.0315994	1.01568
+forced_vital_capacity	Forced vital capacity (FVC)	quantitative	383471	NA	NA	383471	0.166199	20.6395	TRUE	forced_keep		0.001947	0.402273	0	1
+frequency_of_alcohol	Frequency of drinking alcohol	quantitative	136187	NA	NA	136187	0.0618416	11.9943	TRUE	forced_keep		0.005993	1.26065	0.0365538	1.01811
+guilt_for_drinking	Frequency of feeling guilt or remorse after drinking alcohol in last year	quantitative	75091	NA	NA	75091	0.0317483	5.38112	TRUE	forced_keep		0.004293	0.897259	0.023304	1.01158
+hand_grip_strength_L	Hand grip strength (left)	quantitative	418776	NA	NA	418776	0.0925564	22.7668	TRUE	forced_keep		0.001789	0.443137	0.437296	1.19887
+heel_bone_mineral_density	Heel bone mineral density (BMD)	quantitative	242809	NA	NA	242809	0.245442	9.6259	TRUE	forced_keep		0.003859	0.797314	0	1
+intra_ocular_pressure	Intra-ocular pressure, corneal-compensated (left)	quantitative	87054	NA	NA	87054	0.0965358	12.2864	TRUE	forced_keep		0.005979	1.34483	0.185139	1.08864
+lymphocyte_count	Lymphocyte count	quantitative	407265	NA	NA	407265	0.144667	14.227	TRUE	forced_keep		0.003147	0.650207	0	1
+lymphocyte_percent	Lymphocyte percentage	quantitative	407282	NA	NA	407282	0.114849	13.8961	TRUE	forced_keep		0.003036	0.627273	0	1
+max_digits_remembered	Maximum digits remembered correctly	quantitative	43741	NA	NA	43741	0.0866954	7.24389	TRUE	forced_keep		0.00616	1.29488	0.035113	1.01741
+maximum_heart_rate	Maximum heart rate during fitness test	quantitative	61200	NA	NA	61200	0.039253	3.98452	TRUE	forced_keep	weak_h2	0.006784	1.40165	0	1
+mean_carotid_IMT	Mean carotid IMT (intima-medial thickness) at 210 degrees	quantitative	22559	NA	NA	22559	0.114235	5.41522	TRUE	forced_keep		0.01078	2.30437	0.0704254	1.03461
+mean_corpuscular_hemoglobin_conc	Mean corpuscular haemoglobin concentration	quantitative	408000	NA	NA	408000	0.0374947	7.97623	TRUE	forced_keep		0.002811	0.637984	0.206669	1.09848
+mean_corpuscular_volume	Mean corpuscular volume	quantitative	407993	NA	NA	407993	0.229929	8.6767	TRUE	forced_keep		0.003155	0.948331	1.11647	1.45481
+mean_platelet_volume	Mean platelet (thrombocyte) volume	quantitative	407987	NA	NA	407987	0.362122	8.39629	TRUE	forced_keep		0.003449	1.21872	1.9249	1.71024
+monocyte_count	Monocyte count	quantitative	407265	NA	NA	407265	0.167329	9.23657	TRUE	forced_keep	high_rg	0.003117	0.644008	0	1
+monocyte_percent	Monocyte percentage	quantitative	407270	NA	NA	407270	0.151411	8.22079	TRUE	forced_keep	high_rg	0.003087	0.63781	0	1
+multisite_chronic_pain	Multi-site chronic pain	quantitative	412985	NA	NA	412985	0.0603373	21.6829	TRUE	forced_keep		0.002136	0.441322	0	1
+narcolepsy	Daytime dozing / sleeping (narcolepsy)	quantitative	418874	NA	NA	418874	0.0373849	16.4787	TRUE	forced_keep		0.001296	0.310899	0.348093	1.16107
+neuroticism_score	Neuroticism score	quantitative	341239	NA	NA	341239	0.0830817	17.7811	TRUE	forced_keep		0.003135	0.647727	0	1
+non-albumin_protein	Non-albumin protein	quantitative	368642	NA	NA	368642	0.135185	9.89429	TRUE	forced_keep		0.003223	0.823946	0.530973	1.23732
+number_of_sexual_partners	Lifetime number of sexual partners	quantitative	345504	NA	NA	345504	0.0664964	22.1449	TRUE	forced_keep		0.002239	0.462603	0	1
+pairs_matching	Time to complete round	quantitative	413099	NA	NA	413099	0.0650768	20.1938	TRUE	forced_keep		0.002714	0.624457	0.240154	1.11362
+peak_expiratory_flow	Peak expiratory flow (PEF)	quantitative	383471	NA	NA	383471	0.0786493	18.7179	TRUE	forced_keep		0.002212	0.457025	0	1
+platelet_count	Platelet count	quantitative	407992	NA	NA	407992	0.236807	11.9504	TRUE	forced_keep		0.003261	0.974772	1.09313	1.44676
+platelet_distribution_width	Platelet distribution width	quantitative	407987	NA	NA	407987	0.200839	9.55105	TRUE	forced_keep		0.003236	1.1984	2.21275	1.79241
+pulse_pressure	Pulse pressure, combined automated + manual reading, adjusted by medication	quantitative	417001	NA	NA	417001	0.138256	22.493	TRUE	forced_keep		0.002759	0.792712	0.933829	1.39062
+pulse_rate	Pulse rate, automated reading	quantitative	396667	NA	NA	396667	0.112887	13.2824	TRUE	forced_keep		0.003107	0.641942	0	1
+pulse_wave_reflection_index	Pulse wave reflection index	quantitative	136938	NA	NA	136938	0.0336007	7.57649	TRUE	forced_keep		0.004551	0.940289	0	1
+rbc_count	Red blood cell (erythrocyte) count	quantitative	407995	NA	NA	407995	0.173902	10.8265	TRUE	forced_keep		0.002673	0.552273	0	1
+rbc_distribution_width	Red blood cell (erythrocyte) distribution width	quantitative	407993	NA	NA	407993	0.168665	10.9383	TRUE	forced_keep		0.003108	0.797433	0.542116	1.24182
+responsiveness_button_press	Duration to first press of snap-button in each round	quantitative	417435	NA	NA	417435	0.0633052	22.6323	TRUE	forced_keep		0.002675	0.65964	0.424484	1.19352
+reticulocyte_count_high_light_scatter	High light scatter reticulocyte count	quantitative	401345	NA	NA	401345	0.17798	11.0912	TRUE	forced_keep		0.003199	1.21944	2.40395	1.84498
+skin_color	Skin colour	quantitative	415018	NA	NA	415018	0.174708	3.01838	TRUE	forced_keep	weak_h2	0.001491	0.308058	0	1
+sleep_duration	Sleep duration	quantitative	418009	NA	NA	418009	0.0544586	18.4486	TRUE	forced_keep		0.002017	0.448985	0.160763	1.07739
+sodium_in_urine	Sodium in urine	quantitative	407610	NA	NA	407610	0.0545042	19.658	TRUE	forced_keep		0.002547	0.552812	0.10354	1.0505
+spherical_power_left	Spherical power (left)	quantitative	88456	NA	NA	88456	0.215397	14.9671	TRUE	forced_keep		0.006135	1.52841	0.453926	1.20579
+standing_height	Standing height	quantitative	419596	NA	NA	419596	0.466475	19.3391	TRUE	forced_keep		0.002429	0.50186	0	1
+wbc_count	White blood cell (leukocyte) count	quantitative	407990	NA	NA	407990	0.145711	14.0868	TRUE	forced_keep		0.002635	0.544421	0	1
+whole_body_fat_free_mass	Whole body fat-free mass	quantitative	413158	NA	NA	413158	0.248422	23.3213	TRUE	forced_keep		0.002034	0.420248	0	1
+whole_body_fat_mass	Whole body fat mass	quantitative	412524	NA	NA	412524	0.195283	27.5197	TRUE	forced_keep		0.003121	0.644835	0	1
+whole_body_impedance	Impedance of whole body	quantitative	413153	NA	NA	413153	0.209585	24.7256	TRUE	forced_keep		0.002425	0.501033	0	1
+whr	pheno 48 / pheno 49	quantitative	420531	NA	NA	420531	0.124655	24.0156	TRUE	forced_keep		0.00198	0.511827	0.565335	1.25113
+bleeding_gums	Mouth/teeth dental problems: Bleeding gums	binary	418978	54141	364837	94289.6	0.0366862	10.918	TRUE	forced_keep		0.008264	1.82633	0.144118	1.06963
+blonde_hair	Hair colour (natural, before greying): Blonde	binary	419469	47976	371493	84977.7	0.281909	4.39714	TRUE	forced_keep		0.01011	3.52872	1.85379	1.68932
+broken_or_fractured_bones	Fractured/broken bones in last 5 years	binary	418261	40420	377841	73027.8	0.038257	9.03992	TRUE	forced_keep		0.00926	1.98727	0.078907	1.0387
+chest_pain_when_walking	Chest pain or discomfort walking normally	binary	65277	11416	53861	18839	0.0961904	7.49539	TRUE	forced_keep		0.01834	3.78926	0	1
+cough	Cough on most days	binary	106241	14606	91635	25195.9	0.0755123	7.30187	TRUE	forced_keep		0.01569	3.27333	0.0195892	1.00975
+dentures	Mouth/teeth dental problems: Dentures	binary	418978	71479	347499	118569	0.0836191	16.1644	TRUE	forced_keep		0.008054	1.89134	0.291835	1.13659
+depressed_for_week	Ever depressed for a whole week	binary	135632	72832	62800	67445	0.0726256	10.395	TRUE	forced_keep		0.009754	2.03976	0.0244358	1.01214
+eczema_dermatitis	Non-cancer illness code, self-reported: eczema/dermatitis	binary	420473	10815	409658	21073.7	0.0388165	3.96271	TRUE	forced_keep	weak_h2	0.0172	3.71548	0.0931087	1.04552
+extreme_irritability	Ever had period extreme irritability	binary	132146	34439	97707	50927.5	0.0717045	10.899	TRUE	forced_keep		0.01122	2.31818	0	1
+gout_SR	Non-cancer illness code, self-reported: gout	binary	420473	5989	414484	11807.4	0.149025	4.06654	TRUE	forced_keep		0.02315	5.23853	0.199519	1.09523
+hayfever_allergic_rhinitis	Doctor diagnosed hayfever or allergic rhinitis	binary	106241	24013	82228	37171	0.094186	8.15461	TRUE	forced_keep		0.01314	2.79226	0.0578181	1.0285
+headache_pain	Pain type(s) experienced in last month: Headache	binary	419588	84036	335552	134410	0.0602086	13.7078	TRUE	forced_keep		0.007118	1.59694	0.179108	1.08587
+headaches_extended	Headaches for 3+ months	binary	82255	37549	44706	40816.1	0.053708	5.93638	TRUE	forced_keep		0.01245	2.57231	0	1
+hearing_difficulty	Hearing difficulty/problems with background noise	binary	412175	156336	255839	194077	0.0596333	18.6057	TRUE	forced_keep		0.005982	1.39504	0.273997	1.12871
+hypothyroidism	Non-cancer illness code, self-reported: hypothyroidism/myxoedema	binary	420473	20563	399910	39114.8	0.14845	8.93469	TRUE	forced_keep		0.01333	3.4678	0.585399	1.25913
+light_smoker	Light smokers, at least 100 smokes in lifetime	binary	111989	51160	60829	55577.1	0.074548	9.05761	TRUE	forced_keep		0.01072	2.25292	0.0346523	1.01718
+loose_teeth	Mouth/teeth dental problems: Loose teeth	binary	418978	16744	402234	32149.7	0.0462367	7.1699	TRUE	forced_keep		0.01409	2.98641	0.0523653	1.02585
+mania_irritiability	Manifestations of mania or irritability: I was more talkative than usual	binary	132146	6333	125813	12059	0.0787049	6.04199	TRUE	forced_keep		0.02249	4.66939	0.00979139	1.00488
+mouth_ulcers	Mouth/teeth dental problems: Mouth ulcers	binary	418978	43038	375940	77234.2	0.0631915	7.5897	TRUE	forced_keep		0.009193	2.18526	0.323681	1.15051
+no_major_eye_problems	Eye problems/disorders: None of the above	binary	135363	105233	30130	46846.9	0.0316122	5.09009	TRUE	forced_keep	high_rg	0.01188	2.45455	0	1
+other_serious_medical_condition	Other serious medical condition/disability diagnosed by doctor	binary	412744	84859	327885	134824	0.033822	12.7833	TRUE	forced_keep		0.006933	1.43244	0	1
+previous_alcohol_drinker	Alcohol drinker status: Previous	binary	419936	14616	405320	28214.6	0.0509756	8.21032	TRUE	forced_keep		0.01487	3.10856	0.0237316	1.0118
+risk_taking	Risk taking	binary	405831	104809	301022	155483	0.0713967	17.456	TRUE	forced_keep		0.006719	1.4798	0.136281	1.06596
+smoking_status	Smoking status: Never	binary	418817	227144	191673	207906	0.112694	24.4286	TRUE	forced_keep		0.006038	1.27886	0.0508702	1.02512
+snoring	Snoring	binary	391531	245268	146263	183248	0.0670607	18.2511	TRUE	forced_keep		0.006229	1.50025	0.358876	1.16571
+atrial_fibrillation	I48 Atrial fibrillation and flutter	binary	420531	19218	401313	36679.5	0.0927644	6.02228	TRUE	forced_keep		0.01357	3.07406	0.202145	1.09642
+colon_rectum_anus_neoplasm_benign	D12 Benign neoplasm of colon, rectum, anus and anal canal	binary	420531	16552	403979	31801	0.0490853	7.65272	TRUE	forced_keep		0.01413	3.11442	0.138051	1.06679
+coxarthrosis	M16 Coxarthrosis [arthrosis of hip]	binary	420531	14999	405532	28928.1	0.0800238	7.74819	TRUE	forced_keep		0.01493	3.38706	0.205638	1.09802
+female_genital_prolapse	N81 Female genital prolapse	binary	420531	13114	407417	25410.1	0.0585914	6.90744	TRUE	forced_keep		0.016	3.46828	0.100727	1.04916
+kidney_uretur_calculus	N20 Calculus of kidney and ureter	binary	420531	5530	415001	10914.6	0.0898074	6.96027	TRUE	forced_keep		0.02374	5.12568	0.0920237	1.045
+mononeuropathies_upper_limb	G56 Mononeuropathies of upper limb	binary	420531	12232	408299	23752.4	0.094923	10.3605	TRUE	forced_keep		0.01632	3.54876	0.107655	1.05245
+neoplasm_bronchus_lung_malignant	C34 Malignant neoplasm of bronchus and lung	binary	420531	3048	417483	6051.82	0.0497173	3.1549	TRUE	forced_keep	weak_h2	0.03198	6.65561	0.0146352	1.00729
+shoulder_lesions	M75 Shoulder lesions	binary	420531	10863	409668	21164.8	0.065713	8.50282	TRUE	forced_keep		0.01703	3.5522	0.0191917	1.00955
+skin_neoplasm_malignant_other	C44 Other malignant neoplasms of skin	binary	420531	14388	406143	27791.5	0.0825946	6.96019	TRUE	forced_keep		0.01522	3.52878	0.259244	1.12216
+abdominal_hernia	Abdominal hernia	binary	420531	56668	363863	98063.6	0.0457929	10.4857	TRUE	forced_keep		0.008238	1.70207	0	1
+alcohol_related_disorders	Alcohol-related disorders	binary	408116	16070	392046	30874.5	0.0506336	8.83332	TRUE	forced_keep		0.01434	2.96281	0	1
+allgery_to_penicilin	Allergy/adverse effect of penicillin	binary	403260	20021	383239	38054	0.0369547	6.99927	TRUE	forced_keep		0.01281	2.64669	0	1
+anxiety_disorders	Anxiety disorders	binary	380379	10449	369930	20323.9	0.0511016	7.10577	TRUE	forced_keep		0.01741	3.59711	0	1
+asthma	Asthma	binary	410825	31169	379656	57608.5	0.0886263	10.9949	TRUE	forced_keep		0.01082	2.23554	0	1
+breast_cancer	Breast cancer	binary	412286	13491	398795	26099.1	0.0599271	6.07856	TRUE	forced_keep		0.01577	3.57944	0.206863	1.09857
+cateract	Cataract	binary	420531	27820	392711	51959.2	0.0397788	7.75616	TRUE	forced_keep	high_rg	0.0113	2.37375	0.0337259	1.01672
+cholelithiasis	Cholelithiasis	binary	416820	17278	399542	33123.6	0.0663688	6.55446	TRUE	forced_keep		0.01385	3.04807	0.134597	1.06517
+coronary_artherosclerosis	Coronary atherosclerosis	binary	405940	23888	382052	44964.6	0.101549	9.9484	TRUE	forced_keep		0.01248	2.68	0.080268	1.03936
+diverticulosis_diverticulitis	Diverticulosis and diverticulitis	binary	365929	35659	330270	64368.2	0.095766	13.7983	TRUE	forced_keep		0.01029	2.30924	0.179777	1.08618
+dupuytrens_disease	Contracture of palmar fascia [Dupuytren's disease]	binary	391155	4233	386922	8374.38	0.21317	6.13864	TRUE	forced_keep		0.02755	6.53658	0.318708	1.14835
+glaucoma	Glaucoma	binary	410734	6199	404535	12210.9	0.0879471	6.36426	TRUE	forced_keep		0.0227	4.69008	0	1
+hallux_valgus	Hallux valgus (Bunion)	binary	411183	7656	403527	15026.9	0.0813271	6.51439	TRUE	forced_keep		0.02055	4.50476	0.125671	1.06098
+hemorrhoids	Hemorrhoids	binary	402932	26726	376206	49906.6	0.0441366	8.44475	TRUE	forced_keep		0.01121	2.39654	0.0706537	1.03472
+inguinal_hernia	Inguinal hernia	binary	382422	18559	363863	35316.7	0.0814765	8.01007	TRUE	forced_keep		0.01384	3.04839	0.136474	1.06606
+internal_derangement_knee	Internal derangement of knee	binary	415264	17832	397432	34132.5	0.0581681	8.73929	TRUE	forced_keep		0.01356	2.89871	0.0704868	1.03464
+nasal_polyps	Nasal polyps	binary	402423	3666	398757	7265.21	0.0939317	4.57394	TRUE	forced_keep		0.02921	6.04403	0.00295455	1.00148
+retinal_detachment_defects	Retinal detachments and defects	binary	408324	3789	404535	7507.68	0.0870383	5.27508	TRUE	forced_keep		0.02876	5.94215	0	1
+syncope_and_collapse	Syncope and collapse	binary	420531	11300	409231	21992.7	0.0421716	5.8577	TRUE	forced_keep		0.01673	3.49933	0.0248684	1.01236
+type_2_diabetes	Type 2 diabetes	binary	418949	22768	396181	43061.3	0.130198	14.4687	TRUE	forced_keep		0.01272	2.6281	0	1
+umbilical_hernia	Umbilical hernia	binary	368404	4541	363863	8970.05	0.0824347	5.26277	TRUE	forced_keep		0.02617	5.40702	0	1
+varicose_veins_lower_extremities	Varicose veins of lower extremity	binary	389087	12881	376206	24909.1	0.121129	11.2195	TRUE	forced_keep		0.0161	3.77815	0.290019	1.13579

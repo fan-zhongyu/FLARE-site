@@ -1,0 +1,120 @@
+{
+  "manifest_version": 1,
+  "run": "tenk10k",
+  "run_spec_sha256": "fa4e878d8f53e66edca5c9908477ced1d7fba2497edfb13c2a1bb2ca419c9b3c",
+  "inputs": {
+    "reference:1000G-Phase3-EUR/1/gene_sets/GO.gmt": "4be7e1b5ed62ab3a8a4837743fa8c9520fc572c5d28dcad8478ed136189908b9",
+    "reference:1000G-Phase3-EUR/1/gene_sets/Reactome.gmt": "cfe1adc75aa3137ba74c1b35a3098e88ea1708b204e5edfd788092b7ef5c08f8",
+    "reference:1000G-Phase3-EUR/1/genes_tss.tsv": "4daa29d06e417e2c31bcd7172eb8d244477c90d6e6b914711a942692a462818c",
+    "reference:1000G-Phase3-EUR/1/variants.tsv.gz": "fab1f162dce9efa3b4d06af754d7e7ea2d1697975825f274353b4050cb88fb32",
+    "spec:tenk10k_bundle.rds": "d36b32eb1aff02d8e6e790c224099cf2f5f620d8674a005ef4d35da670d075fd",
+    "spec:tenk10k_graph.rds": "f215d15fe1559c01b7cb797d945893473e468bc1876653dad64a77d17c504a66"
+  },
+  "software": {
+    "pipeline": "0.4.3",
+    "R": "4.5.2",
+    "FLARE": "4.0.0",
+    "packages": {
+      "Matrix": "1.7.4",
+      "glmnet": "4.1.10",
+      "corpcor": "1.6.10",
+      "Rcpp": "1.1.1",
+      "data.table": "1.17.8",
+      "digest": "0.6.39",
+      "jsonlite": "2.0.0",
+      "yaml": "2.3.12"
+    },
+    "container_image": null,
+    "linear_algebra_threads": 1
+  },
+  "changed_from_default": {
+    "graph.type": {
+      "value": "custom",
+      "default": "baselineLD"
+    },
+    "graph.file": {
+      "value": "tenk10k_graph.rds",
+      "default": null
+    },
+    "fit.K": {
+      "value": 26,
+      "default": "auto"
+    }
+  },
+  "fit": {
+    "K": 26,
+    "K_source": "fixed",
+    "rank": null,
+    "penalties_base": {
+      "alpha": 1,
+      "lambda": 3,
+      "gamma": 5
+    },
+    "penalties_used": {
+      "alpha": 0.285867,
+      "lambda": 0.8576,
+      "gamma": 1.42933
+    },
+    "penalty_normalization": "fixed_prior",
+    "extra_variance": {
+      "asked": true,
+      "source": "not identified",
+      "traits_widened": 0,
+      "se_factor_median": 1,
+      "se_factor_max": 1
+    },
+    "scale": "reference",
+    "b_ref": 0.00484,
+    "unit_source": "mask",
+    "units": {
+      "ASDC": 26.3799,
+      "B_intermediate": 4.26068,
+      "B_memory": 4.35503,
+      "B_naive": 3.06014,
+      "CD14_Mono": 3.6587,
+      "CD16_Mono": 4.25103,
+      "CD4_CTL": 4.96568,
+      "CD4_Naive": 2.31011,
+      "CD4_Proliferating": 17.6055,
+      "CD4_TCM": 2.19939,
+      "CD4_TEM": 3.77648,
+      "CD8_Naive": 3.67028,
+      "CD8_Proliferating": 20.1773,
+      "CD8_TCM": 4.01349,
+      "CD8_TEM": 2.40335,
+      "HSPC": 13.8404,
+      "ILC": 20.4474,
+      "MAIT": 4.7907,
+      "NK": 2.23965,
+      "NK_CD56bright": 6.00707,
+      "NK_Proliferating": 10.0242,
+      "Plasmablast": 13.066,
+      "Treg": 4.63308,
+      "cDC1": 19.5709,
+      "cDC2": 6.15688,
+      "dnT": 12.607,
+      "gdT": 4.83907,
+      "pDC": 11.0861
+    },
+    "graph": {
+      "in_graph": 9370,
+      "without_edges": 1780,
+      "edges": 29091,
+      "without_edges_rule": "ridge"
+    },
+    "flare_version": "4.0.0"
+  },
+  "tables": {
+    "tables/traits.tsv": "67ee0e99fe73676e003944779a49cf932d26f9b98dee71b09699ca9ec0eee98a",
+    "tables/trait_pairs.tsv": "852b9c1ec2be9830bfaecf06ca038d8ec3a1796c46ced325fcb4830f77aa27fe",
+    "tables/variants.tsv": "a45b364b89082eddf8f287fd74caf602823e7e3b1ebe27b48bd4b2db99deee34",
+    "tables/loadings.tsv": "33f727347dfd838c691130af95c172f39ca645f63df6edbc155084b8de38b1f4",
+    "tables/scores.tsv.gz": "e754f7026304fe2fd9d609b528e7dd7c4be39847ac770a99f6abf7d844679fa6",
+    "tables/factors.tsv": "9507c68d60c07124dcfe51b14dab97c0faf43603c0df65ff290e71ea5136f88d",
+    "tables/top_loci.tsv": "1e8fd55c45ec715d4259c05e4b3032125cf2173b444fa33b91ccedb7ee81faca",
+    "tables/enrichment.tsv": "98132ad8ead9ce215eea0fc86dc856f25e8d310071d6e1a4027536d764d188c1",
+    "tables/convergence.tsv": "cc1fd4500b2f60f76b874e101e62387c52dfc0b29be8671d0b51adfeb8d56564",
+    "tables/graph_check.json": "eaf3b1a34ed5f9129ebac4b1ffd2c67718e6ffcf58b77457f0a6c7b21fa21190",
+    "tables/neighbours.tsv.gz": "4c074c4e9ebb4f40826da66add0f4f435cbf05c27505b88adae2e8319b926665"
+  }
+}

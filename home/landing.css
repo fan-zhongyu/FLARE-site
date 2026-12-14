@@ -1,0 +1,265 @@
+/* The home page. Everything is prefixed fxl- and lives under .fxl or
+   body.fxl-page, so that no other page of the site is touched. The typeface
+   is the site's own (Inter; its @font-face rules are in styles.css). */
+
+body.fxl-page { background: #05070c; }
+
+.fxl {
+  --fxl-ground: #05070c;
+  --fxl-panel: #0b0f17;
+  --fxl-ink: #f5f7fb;
+  --fxl-soft: #93a0b4;
+  --fxl-line: rgba(255, 255, 255, 0.12);
+  --fxl-hot: #ff7a1a;
+  --fxl-hot-light: #ffc247;
+  --fxl-mint: #35d6b5;
+  --fxl-flare: linear-gradient(92deg, #ffd88a 0%, #ff8a1f 52%, #ff4d2e 100%);
+  color: var(--fxl-ink);
+  background: var(--fxl-ground);
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+.fxl *, .fxl *::before, .fxl *::after { box-sizing: border-box; }
+.fxl a { color: inherit; text-decoration: none; }
+.fxl h1, .fxl h2, .fxl h3 { color: var(--fxl-ink); border: 0; padding: 0; margin: 0; }
+.fxl p { margin: 0; }
+
+/* ---- the opening --------------------------------------------------------------- */
+
+.fxl-hero {
+  position: relative; min-height: 100vh; min-height: 100svh;
+  display: flex; align-items: center; overflow: hidden; isolation: isolate;
+}
+.fxl-ambient { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+.fxl-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(180deg, rgba(5, 7, 12, 0.45) 0%, rgba(5, 7, 12, 0) 24%, rgba(5, 7, 12, 0) 66%, #05070c 100%),
+    linear-gradient(90deg, rgba(5, 7, 12, 0.94) 0%, rgba(5, 7, 12, 0.8) 40%, rgba(5, 7, 12, 0.1) 86%),
+    radial-gradient(60% 70% at 12% 30%, rgba(255, 110, 30, 0.22), rgba(255, 110, 30, 0) 70%);
+}
+.fxl-hero-inner { width: 100%; max-width: 1280px; margin: 0 auto; padding: 7rem 2rem 6rem; }
+.fxl-kicker {
+  font-size: 0.82rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--fxl-hot-light);
+}
+.fxl h1.fxl-title {
+  font-size: clamp(5.2rem, 19vw, 15.5rem); font-weight: 800; line-height: 0.88; letter-spacing: -0.02em;
+  margin: 0.12em 0 0.14em -0.04em;
+  background: var(--fxl-flare); -webkit-background-clip: text; background-clip: text; color: transparent;
+  width: fit-content; padding-right: 0.06em;
+}
+.fxl-tagline { font-size: clamp(1.35rem, 2.9vw, 2.5rem); font-weight: 600; line-height: 1.2; letter-spacing: -0.015em; max-width: 22em; }
+.fxl-tagline span { color: var(--fxl-soft); font-weight: 400; display: block; font-size: 0.66em; margin-top: 0.35em; letter-spacing: 0; }
+.fxl-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.4rem; }
+.fxl a.fxl-btn, .fxl a.fxl-btn.fx-button {
+  display: inline-flex; align-items: center; gap: 0.5em; font: inherit; font-weight: 600; font-size: 1rem;
+  padding: 0.8rem 1.4rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.04); color: var(--fxl-ink); cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.fxl a.fxl-btn:hover, .fxl a.fxl-btn.fx-button:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.55); color: var(--fxl-ink); transform: translateY(-1px); }
+.fxl a.fxl-btn.fxl-btn-main { background: var(--fxl-flare); border-color: transparent; color: #1a0d04; }
+.fxl a.fxl-btn.fxl-btn-main:hover { color: #1a0d04; filter: brightness(1.08); }
+.fxl a.fxl-btn.fxl-btn-quiet, .fxl a.fxl-btn.fxl-btn-quiet.fx-button { border-color: transparent; background: none; color: var(--fxl-soft); padding-left: 0.4rem; }
+.fxl a.fxl-btn.fxl-btn-quiet:hover { color: var(--fxl-ink); background: none; }
+.fxl-btn-quiet::after { content: "\2192"; }
+.fxl-down {
+  position: absolute; left: 50%; bottom: 1.6rem; transform: translateX(-50%);
+  font-size: 0.74rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--fxl-soft);
+  display: flex; flex-direction: column; align-items: center; gap: 0.6rem;
+}
+.fxl-down::after { content: ""; width: 1px; height: 2.4rem; background: linear-gradient(180deg, var(--fxl-soft), rgba(147, 160, 180, 0)); animation: fxl-drop 2.2s ease-in-out infinite; transform-origin: top; }
+@keyframes fxl-drop { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); } 100% { transform: scaleY(1); opacity: 0; } }
+
+/* ---- sections ------------------------------------------------------------------ */
+
+.fxl-section { max-width: 1280px; margin: 0 auto; padding: 5.5rem 2rem; }
+.fxl-head { max-width: 62rem; margin-bottom: 2.6rem; }
+.fxl-over { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--fxl-hot); margin-bottom: 0.9rem; }
+.fxl h2 { font-size: clamp(2rem, 4.6vw, 3.5rem); font-weight: 700; line-height: 1.06; letter-spacing: -0.025em; }
+.fxl-head p:not(.fxl-over) { color: var(--fxl-soft); font-size: 1.15rem; margin-top: 1.1rem; max-width: 46rem; }
+
+.fxl-js .fxl-reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.fxl-js .fxl-reveal.fxl-in, .fxl-still .fxl-reveal { opacity: 1; transform: none; }
+.fxl-still .fxl-reveal { transition: none; }
+
+/* ---- the film -------------------------------------------------------------------- */
+
+.fxl-player {
+  border-radius: 22px; overflow: hidden; background: var(--fxl-ground);
+  border: 1px solid var(--fxl-line);
+  box-shadow: 0 50px 140px -30px rgba(255, 110, 30, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.03);
+}
+.fxl-player canvas { display: block; width: 100%; aspect-ratio: 16 / 9; cursor: pointer; background: var(--fxl-ground); }
+/* On a narrow screen the film is shown in its square format. */
+@media (max-width: 640px) { .fxl-player canvas { aspect-ratio: 1 / 1; } }
+.fxl-controls { display: flex; align-items: center; gap: 1rem; padding: 0.85rem 1.1rem 0.5rem; }
+.fxl-play {
+  flex: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; border: 1px solid var(--fxl-line);
+  background: rgba(255, 255, 255, 0.06); cursor: pointer; position: relative;
+}
+.fxl-play:hover { background: rgba(255, 255, 255, 0.14); }
+.fxl-play::before, .fxl-play::after { content: ""; position: absolute; top: 50%; width: 4px; height: 13px; margin-top: -6.5px; background: var(--fxl-ink); border-radius: 1px; }
+.fxl-play::before { left: calc(50% - 6px); }
+.fxl-play::after { left: calc(50% + 2px); }
+.fxl-play.fxl-paused::before { left: calc(50% - 4px); width: 0; height: 0; margin-top: -7px; background: none; border-radius: 0; border-left: 12px solid var(--fxl-ink); border-top: 7px solid transparent; border-bottom: 7px solid transparent; }
+.fxl-play.fxl-paused::after { display: none; }
+.fxl-progress { flex: 1; height: 1.4rem; display: flex; align-items: center; cursor: pointer; position: relative; }
+.fxl-progress::before { content: ""; position: absolute; left: 0; right: 0; height: 3px; border-radius: 2px; background: rgba(255, 255, 255, 0.14); }
+.fxl-progress > div { position: relative; height: 3px; border-radius: 2px; background: var(--fxl-flare); width: 0; }
+.fxl-clock { flex: none; font-size: 0.8rem; font-variant-numeric: tabular-nums; color: var(--fxl-soft); min-width: 5.4em; text-align: right; }
+.fxl-chips { display: flex; gap: 0.4rem; padding: 0.2rem 1.1rem 1rem; overflow-x: auto; scrollbar-width: none; }
+.fxl-chips::-webkit-scrollbar { display: none; }
+.fxl-chip {
+  flex: none; font: inherit; font-size: 0.82rem; color: var(--fxl-soft); cursor: pointer;
+  padding: 0.3rem 0.8rem; border-radius: 999px; border: 1px solid transparent; background: rgba(255, 255, 255, 0.05);
+}
+.fxl-chip:hover { color: var(--fxl-ink); }
+.fxl-chip.fxl-chip-on { color: #1a0d04; background: var(--fxl-hot-light); }
+.fxl-note { color: var(--fxl-soft); font-size: 0.92rem; margin-top: 1.5rem; max-width: 52rem; }
+
+/* ---- numbers ---------------------------------------------------------------------- */
+
+.fxl-numbers { display: grid; grid-template-columns: repeat(6, auto); justify-content: space-between; gap: 1.8rem 2rem; padding-top: 1rem; padding-bottom: 3rem; }
+.fxl-number b {
+  display: block; font-size: clamp(2.1rem, 3.9vw, 3.4rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1;
+  font-variant-numeric: tabular-nums;
+  background: var(--fxl-flare); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content;
+}
+.fxl-number.fxl-other b { background: linear-gradient(92deg, #a8f0df, var(--fxl-mint)); -webkit-background-clip: text; background-clip: text; }
+.fxl-number span { display: block; color: var(--fxl-soft); font-size: 0.92rem; margin-top: 0.5rem; line-height: 1.35; max-width: 11em; }
+
+/* ---- how it works ---------------------------------------------------------------- */
+
+.fxl-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; counter-reset: fxl-step; }
+.fxl-steps li {
+  counter-increment: fxl-step; padding: 1.8rem 1.6rem 1.9rem; border-radius: 18px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015)); border: 1px solid var(--fxl-line);
+}
+.fxl-steps li::before {
+  content: "0" counter(fxl-step); display: block; font-weight: 700; font-size: 0.85rem; font-variant-numeric: tabular-nums;
+  color: var(--fxl-hot); letter-spacing: 0.1em; margin-bottom: 1.4rem;
+}
+.fxl h3 { font-size: 1.35rem; font-weight: 650; letter-spacing: -0.01em; line-height: 1.25; }
+.fxl-steps p, .fxl-card p { color: var(--fxl-soft); margin-top: 0.7rem; font-size: 1rem; }
+
+/* ---- the three entries ------------------------------------------------------------ */
+
+.fxl-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.fxl a.fxl-card {
+  display: flex; flex-direction: column; border-radius: 18px; overflow: hidden; background: var(--fxl-panel);
+  border: 1px solid var(--fxl-line); transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.fxl a.fxl-card:hover { transform: translateY(-4px); border-color: rgba(255, 138, 31, 0.6); box-shadow: 0 30px 80px -30px rgba(255, 110, 30, 0.35); }
+.fxl-card-picture { aspect-ratio: 16 / 10; background: #070a10; border-bottom: 1px solid var(--fxl-line); display: grid; place-items: center; }
+.fxl-card-picture canvas { width: 100%; height: 100%; display: block; }
+.fxl-card-text { padding: 1.5rem 1.6rem 1.7rem; display: flex; flex-direction: column; flex: 1; }
+.fxl-card-go { margin-top: auto; padding-top: 1.3rem; color: var(--fxl-hot-light); font-weight: 600; font-size: 0.95rem; }
+.fxl-card-go::after { content: " \2192"; }
+.fxl-pipe { list-style: none; margin: 0; padding: 0 1.4rem; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; align-items: center; }
+.fxl-pipe li { font: 0.8rem ui-monospace, "SF Mono", Menlo, Consolas, monospace; color: var(--fxl-ink); padding: 0.35rem 0.75rem; border-radius: 8px; border: 1px solid var(--fxl-line); background: rgba(255, 255, 255, 0.04); }
+.fxl-pipe li:last-child { border-color: rgba(255, 138, 31, 0.7); color: var(--fxl-hot-light); }
+.fxl-pipe li:not(:last-child) { position: relative; margin-right: 1.2rem; }
+.fxl-pipe li:not(:last-child)::after { content: "\2192"; position: absolute; right: -1.35rem; top: 50%; transform: translateY(-50%); color: var(--fxl-soft); }
+
+/* ---- the last block ---------------------------------------------------------------- */
+
+.fxl-close { padding-bottom: 7rem; }
+.fxl-status {
+  border-radius: 18px; border: 1px solid var(--fxl-line); background: rgba(255, 255, 255, 0.03);
+  padding: 1.6rem 1.8rem; max-width: 60rem; color: var(--fxl-soft);
+}
+.fxl-status strong { color: var(--fxl-ink); }
+.fxl-status a, .fxl-small a, .fxl-note a { color: var(--fxl-hot-light); }
+.fxl-status a:hover, .fxl-small a:hover, .fxl-note a:hover { text-decoration: underline; }
+.fxl-small { color: var(--fxl-soft); font-size: 0.95rem; margin-top: 1.8rem; max-width: 60rem; }
+
+/* ---- the gallery of factors ----
+   One card per factor, made by js/landing.js: a small picture of the scores
+   along the genome, the number, the name and three leading traits. Eight
+   cards are shown (six where the screen holds three columns or two, four
+   where it holds one) until the reader asks for all of them. */
+.fxl-factors { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.fxl-factors:not(.fxl-all) .fxl-factor:nth-child(n+9) { display: none; }
+.fxl a.fxl-factor {
+  display: flex; flex-direction: column; min-width: 0; padding-bottom: 1.15rem; border-radius: 16px; overflow: hidden;
+  background: var(--fxl-panel); border: 1px solid var(--fxl-line); color: var(--fxl-ink); text-decoration: none;
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.fxl a.fxl-factor:hover { transform: translateY(-3px); border-color: rgba(255, 138, 31, 0.6); box-shadow: 0 24px 60px -30px rgba(255, 110, 30, 0.35); }
+.fxl a.fxl-factor:focus-visible, .fxl-more:focus-visible { outline: 2px solid var(--fxl-hot); outline-offset: 3px; }
+.fxl-factor canvas { display: block; width: 100%; aspect-ratio: 16 / 6; background: #070a10; border-bottom: 1px solid var(--fxl-line); }
+.fxl-factor-no { margin: 0.95rem 1.1rem 0; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--fxl-hot); }
+.fxl-factor strong { margin: 0.3rem 1.1rem 0; font-size: 1.05rem; font-weight: 650; line-height: 1.3; letter-spacing: -0.01em; min-height: 2.6em; }
+.fxl-factor-traits { list-style: none; margin: 0.7rem 1.1rem 0; padding: 0; display: grid; gap: 0.4rem; }
+.fxl-factor-traits li { display: grid; grid-template-columns: 2.4rem minmax(0, 1fr); align-items: center; gap: 0.6rem; font-size: 0.82rem; line-height: 1.3; color: var(--fxl-soft); }
+.fxl-factor-traits i { display: block; height: 5px; border-radius: 3px; }    /* its width is the share of the factor's largest loading */
+.fxl-factor-traits .fxl-pos i { background: #ec781c; }
+.fxl-factor-traits .fxl-neg i { background: #3d94ee; }
+.fxl-factor-traits span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fxl-factors-more { margin-top: 2rem; text-align: center; }
+.fxl-more {
+  font: inherit; font-weight: 600; font-size: 0.95rem; color: var(--fxl-ink); cursor: pointer;
+  background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.28); border-radius: 999px; padding: 0.7rem 1.5rem;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+.fxl-more:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.55); }
+
+@media (max-width: 1100px) {
+  .fxl-factors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fxl-factors:not(.fxl-all) .fxl-factor:nth-child(n+7) { display: none; }
+}
+@media (max-width: 980px) {
+  .fxl-numbers { grid-template-columns: repeat(3, auto); }
+  .fxl-steps, .fxl-cards { grid-template-columns: 1fr; }
+}
+@media (max-width: 720px) {
+  .fxl-factors { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; }
+  .fxl-factor-no, .fxl-factor strong, .fxl-factor-traits { margin-left: 0.8rem; margin-right: 0.8rem; }
+  .fxl-factor strong { font-size: 0.98rem; }
+}
+@media (max-width: 520px) {
+  .fxl-factors { grid-template-columns: minmax(0, 1fr); }
+  .fxl-factors:not(.fxl-all) .fxl-factor:nth-child(n+5) { display: none; }
+  .fxl-factor strong { min-height: 0; font-size: 1.05rem; }
+  .fxl-factor canvas { aspect-ratio: 16 / 5; }
+}
+@media (max-width: 560px) {
+  .fxl-section { padding: 3.5rem 1.2rem; }
+  .fxl-hero-inner { padding: 5.5rem 1.2rem 5rem; }
+  .fxl-numbers { grid-template-columns: repeat(2, auto); }
+  .fxl-clock { display: none; }
+}
+/* Without scripts, or when the data of the film cannot be read, the page keeps
+   its text and leaves out the pictures that would stay empty. */
+body:not(.fxl-js) #film, .fxl-nodata #film,
+body:not(.fxl-js) .fxl-down, .fxl-nodata .fxl-down,
+body:not(.fxl-js) .fxl-card-picture, .fxl-nodata .fxl-card-picture,
+body:not(.fxl-js) #factors, .fxl-nodata #factors, .fxl-nogallery #factors { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fxl-js .fxl-reveal { opacity: 1; transform: none; transition: none; }
+  .fxl-down::after { animation: none; }
+  .fxl a.fxl-btn, .fxl a.fxl-card, .fxl a.fxl-factor, .fxl-more { transition: none; }
+}
+
+/* The film alone, filling the window (?solo=1). */
+canvas.fxl-solo { position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: contain; z-index: 9999; background: #05070c; }
+
+/* ---- the page chrome around it ------------------------------------------------------- */
+
+/* The navigation bar is dark on every page (styles.css). What is the home
+   page's own: the page fills the window from edge to edge, and the bar lies
+   over its opening picture. */
+
+/* The published site (Quarto). */
+body.fxl-page #quarto-content, body.fxl-page #quarto-content main.content { padding: 0; margin: 0; max-width: none; }
+body.fxl-page #title-block-header { display: none; }
+
+/* The local preview (pandoc). */
+body.fxl-page .pv-header { position: fixed; top: 0; left: 0; right: 0; }
+body.fxl-page .pv-main { max-width: none; padding: 0; }
+body.fxl-page .pv-footer { max-width: none; text-align: center; background: #05070c; }

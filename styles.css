@@ -1,0 +1,445 @@
+/* Styles of the FLARE site. The site is dark throughout, like its home page.
+
+   Three layers, in this order:
+     1. the colours, once, as custom properties;
+     2. the pages around the site's own parts: text, headings, tables and code
+        of the seven inner pages, and the navigation bar of the published site;
+     3. the site's own parts (explorer, report viewer, projection), whose class
+        names all begin with fx-.
+
+   The home page has its own sheet, home/landing.css, and its own class prefix
+   fxl-. Rules of layer 2 are written for body:not(.fxl-page) so that they
+   leave it alone. Quarto's theme gets the same colours as Sass variables in
+   theme.scss: a colour changed here is changed there too. */
+
+/* The typeface of the whole site is Inter (SIL Open Font License 1.1; the
+   licence lies next to the files). The two files are part of the site, one
+   for upright and one for italic, each holding every weight, so no page
+   fetches a typeface from another website. A browser that cannot use them
+   falls back on the typefaces named after Inter. */
+@font-face {
+  font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("home/fonts/InterVariable.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Inter"; font-style: italic; font-weight: 100 900; font-display: swap;
+  src: url("home/fonts/InterVariable-Italic.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;                      /* native controls follow */
+  scrollbar-color: #2a3342 transparent;    /* and so do scroll bars, also those inside a page */
+  --fx-ground: #05070c;                    /* the page */
+  --fx-panel: #0b0f17;                     /* cards, tables, code */
+  --fx-raised: #111723;                    /* form controls */
+  --fx-ink: #f5f7fb;                       /* headings and numbers */
+  --fx-text: #c9d1dd;                      /* running text */
+  --fx-soft: #93a0b4;                      /* labels and notes */
+  --fx-faint: #5d6878;                     /* switched off, or not to be read */
+  --fx-line: rgba(255, 255, 255, 0.12);
+  --fx-line-soft: rgba(255, 255, 255, 0.07);
+  --fx-hot: #ff7a1a;
+  --fx-accent: #ffc247;                    /* links */
+  --fx-mint: #35d6b5;                      /* went well */
+  --fx-warn: #ffb547;                      /* needs a look */
+  --fx-pos: #ec781c;                       /* positive loadings and scores */
+  --fx-neg: #3d94ee;                       /* negative loadings and scores */
+  --fx-flare: linear-gradient(92deg, #ffd88a 0%, #ff8a1f 52%, #ff4d2e 100%);
+  --fx-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif;
+  --fx-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+/* ==== the pages ================================================================== */
+
+body { background: var(--fx-ground); color: var(--fx-text); font-family: var(--fx-sans); -webkit-font-smoothing: antialiased; }
+
+/* A faint glow at the top of every inner page, the colour of the home page. */
+body:not(.fxl-page)::before {
+  content: ""; position: fixed; top: 0; left: 0; right: 0; height: 30rem; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(52% 100% at 14% 0%, rgba(255, 110, 30, 0.15), rgba(255, 110, 30, 0) 72%),
+    radial-gradient(40% 80% at 88% 0%, rgba(61, 148, 238, 0.09), rgba(61, 148, 238, 0) 72%);
+}
+
+/* The scope below is wrapped in :where() so that it adds no weight: a rule of
+   one of the site's own parts (.fx-main h2, .fx-step h2) still wins over it. */
+
+:where(body:not(.fxl-page) main) h1 {
+  font-size: clamp(2.2rem, 5vw, 3.1rem); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em;
+  color: var(--fx-ink); margin: 0 0 1.2rem;
+}
+body:not(.fxl-page) main h1.title::after {
+  content: ""; display: block; width: 3.2rem; height: 4px; border-radius: 2px; margin-top: 1.2rem;
+  background: var(--fx-flare);
+}
+:where(body:not(.fxl-page) main) h2 {
+  font-size: 1.65rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; color: var(--fx-ink);
+  margin: 3rem 0 1rem; padding: 2.2rem 0 0; border: 0; border-top: 1px solid var(--fx-line);
+}
+:where(body:not(.fxl-page) main) h3 {
+  font-size: 1.2rem; font-weight: 650; line-height: 1.3; color: var(--fx-ink); margin: 2.2rem 0 0.6rem; border: 0;
+}
+:where(body:not(.fxl-page) main) h4 {
+  font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fx-soft);
+  margin: 1.8rem 0 0.5rem;
+}
+:where(body:not(.fxl-page) main) :is(p, li) { line-height: 1.65; }
+:where(body:not(.fxl-page) main) li { margin: 0.3rem 0; }
+:where(body:not(.fxl-page) main) li::marker { color: var(--fx-hot); font-variant-numeric: tabular-nums; }
+:where(body:not(.fxl-page) main) strong { color: var(--fx-ink); font-weight: 650; }
+:where(body:not(.fxl-page) main) hr { border: 0; border-top: 1px solid var(--fx-line); opacity: 1; margin: 2.5rem 0; }
+
+/* A page that opens with a section needs no second line under its title. */
+body:not(.fxl-page) main > #title-block-header + section > h2:first-child,
+body:not(.fxl-page) main > h1.title + h2 { border-top: 0; padding-top: 0; margin-top: 2.2rem; }
+
+/* The paragraph under the page title says what the page is for. */
+body:not(.fxl-page) main > #title-block-header + p,
+body:not(.fxl-page) main > h1.title + p,
+body:not(.fxl-page) main > p.subtitle + p { font-size: 1.16rem; line-height: 1.6; color: #aeb8c6; max-width: 54rem; }
+body:not(.fxl-page) main > p { max-width: 62rem; }
+
+:where(body:not(.fxl-page) main) a {
+  color: var(--fx-accent); text-decoration: underline; text-decoration-thickness: 1px;
+  text-decoration-color: rgba(255, 194, 71, 0.4); text-underline-offset: 0.18em;
+}
+:where(body:not(.fxl-page) main) a:hover { color: #ffe2a8; text-decoration-color: currentColor; }
+body:not(.fxl-page) main h2 a.anchorjs-link, body:not(.fxl-page) main h3 a.anchorjs-link { color: var(--fx-faint); text-decoration: none; }
+
+:where(body:not(.fxl-page)) :is(a, button, select, input, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--fx-accent); outline-offset: 2px; border-radius: 4px;
+}
+
+/* ---- tables written in the text of a page ------------------------------------------ */
+
+:where(body:not(.fxl-page) main) table:not([class*="fx-"]) {
+  width: 100%; border-collapse: separate; border-spacing: 0; margin: 1.4rem 0 1.9rem; font-size: 0.93rem;
+  background: var(--fx-panel); border: 1px solid var(--fx-line); border-radius: 14px; overflow: hidden;
+  color: var(--fx-text);
+}
+:where(body:not(.fxl-page) main) table:not([class*="fx-"]) :is(th, td) {
+  padding: 0.72rem 1rem; text-align: left; vertical-align: top; background: none; box-shadow: none;
+  border: 0; border-bottom: 1px solid var(--fx-line-soft); color: inherit;
+}
+:where(body:not(.fxl-page) main) table:not([class*="fx-"]) thead :is(th, td) {
+  font-size: 0.74rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fx-soft);
+  background: rgba(255, 255, 255, 0.03); border-bottom: 1px solid var(--fx-line); vertical-align: bottom;
+}
+:where(body:not(.fxl-page) main) table:not([class*="fx-"]) tbody tr:last-child :is(th, td) { border-bottom: 0; }
+:where(body:not(.fxl-page) main) table:not([class*="fx-"]) tbody td:first-child { color: var(--fx-ink); }
+@media (max-width: 720px) {
+  /* A table wider than a phone scrolls sideways inside its own frame. */
+  :where(body:not(.fxl-page) main) table:not([class*="fx-"]) { display: block; overflow-x: auto; }
+  :where(body:not(.fxl-page) main) table:not([class*="fx-"]) :is(th, td) { min-width: 9rem; }
+}
+
+/* ---- code ------------------------------------------------------------------------------ */
+
+:where(body:not(.fxl-page) main) :is(code, pre, kbd) { font-family: var(--fx-mono); }
+:where(body:not(.fxl-page) main) pre {
+  background: var(--fx-panel); border: 1px solid var(--fx-line); border-radius: 12px; padding: 0.9rem 1.1rem;
+  font-size: 0.86rem; line-height: 1.55; color: #e6ebf2; overflow-x: auto; margin: 1rem 0 1.3rem;
+}
+:where(body:not(.fxl-page) main) :not(pre) > code {
+  background: rgba(255, 255, 255, 0.07); color: #ffd9a3; padding: 0.12em 0.4em; border-radius: 6px; font-size: 0.88em;
+}
+/* Quarto wraps a block of highlighted code in a box of its own: there the
+   frame goes on the box and the block inside it is left bare. */
+body:not(.fxl-page) main div.sourceCode {
+  background: var(--fx-panel); border: 1px solid var(--fx-line); border-radius: 12px; margin: 1rem 0 1.3rem; overflow: hidden;
+}
+body:not(.fxl-page) main div.sourceCode pre {
+  margin: 0; border: 0; border-radius: 0; background: none; padding: 0.9rem 1.1rem; font-size: 0.86rem; line-height: 1.55;
+}
+body:not(.fxl-page) main pre code { background: none; color: inherit; padding: 0; font-size: inherit; }
+
+/* ---- the navigation bar of the published site (Quarto) ---------------------------------- */
+
+#quarto-header .navbar {
+  background: rgba(5, 7, 12, 0.78) !important; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+#quarto-header .navbar .navbar-title {
+  font-weight: 800; letter-spacing: -0.01em;
+  background: var(--fx-flare); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+#quarto-header .navbar .nav-link { color: #b8c2d0 !important; position: relative; }
+#quarto-header .navbar .nav-link:hover, #quarto-header .navbar .nav-link.active { color: #ffffff !important; }
+@media (min-width: 992px) {
+  #quarto-header .navbar .nav-link.active::after {
+    content: ""; position: absolute; left: 0.5rem; right: 0.5rem; bottom: 0.1rem; height: 2px; border-radius: 1px;
+    background: var(--fx-flare);
+  }
+}
+#quarto-header .navbar .navbar-toggler { border-color: rgba(255, 255, 255, 0.2); }
+#quarto-header .navbar-collapse.show, #quarto-header .navbar-collapse.collapsing { padding-bottom: 0.6rem; }
+/* On a narrow screen the bar opens into a menu that lies over the page: there
+   it must not let the page show through. */
+@media (max-width: 991.98px) {
+  #quarto-header .navbar { background: #05070c !important; }
+}
+/* The search box of the theme: a dark veil over the page while it is open,
+   and the chosen result marked without drowning its text. */
+.aa-DetachedOverlay { background-color: rgba(2, 3, 6, 0.72) !important; }
+.aa-DetachedContainer { background: var(--fx-panel) !important; box-shadow: 0 0 0 1px var(--fx-line), 0 30px 80px -20px #000 !important; border-radius: 14px; }
+.aa-DetachedOverlay li.aa-Item[aria-selected=true] .search-item,
+#quarto-search-results li.aa-Item[aria-selected=true] .search-item { background-color: rgba(255, 138, 31, 0.16) !important; }
+.aa-DetachedOverlay li.aa-Item[aria-selected=true] .search-item *,
+#quarto-search-results li.aa-Item[aria-selected=true] .search-item * { color: var(--fx-ink) !important; background-color: transparent !important; }
+.aa-DetachedOverlay mark.search-match, #quarto-search-results mark.search-match,
+.aa-DetachedOverlay li.aa-Item[aria-selected=true] .search-item mark.search-match,
+#quarto-search-results li.aa-Item[aria-selected=true] .search-item mark.search-match {
+  background: rgba(255, 194, 71, 0.25) !important; color: #ffe2a8 !important;
+}
+body:not(.fxl-page) main.content { padding-top: 2.6rem; padding-bottom: 5rem; }
+.nav-footer { background: var(--fx-ground); color: var(--fx-soft); border-top: 1px solid rgba(255, 255, 255, 0.08); }
+
+/* ==== the site's own parts ========================================================= */
+
+/* ---- the explorer: left column and tabs ------------------------------------ */
+
+.fx-root { margin-top: 1.6rem; color: var(--fx-text); }
+
+.fx-explorer {
+  display: grid;
+  grid-template-columns: minmax(270px, 340px) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+.fx-explorer.fx-single { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 900px) {
+  .fx-explorer { grid-template-columns: minmax(0, 1fr); }
+}
+
+.fx-side {
+  font-size: 0.92rem; min-width: 0; background: var(--fx-panel); border: 1px solid var(--fx-line);
+  border-radius: 18px; padding: 1.15rem 1.15rem 1.3rem;
+}
+.fx-main { min-width: 0; }
+.fx-main h2 { font-size: 1.45rem; margin: 1.5rem 0 0.7rem; border: 0; padding: 0; }
+.fx-main h3 { font-size: 1.08rem; margin: 1.7rem 0 0.5rem; }
+
+.fx-selectors { display: grid; gap: 0.7rem; }
+.fx-field { display: grid; gap: 0.28rem; }
+.fx-field > span {
+  font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--fx-soft);
+}
+.fx-field > strong { color: var(--fx-ink); }
+.fx-field.fx-inline { display: inline-grid; margin-bottom: 0.4rem; }
+.fx-select {
+  width: 100%; max-width: 100%; padding: 0.5rem 0.6rem; font: inherit;
+  border: 1px solid var(--fx-line); border-radius: 10px; background: var(--fx-raised); color: var(--fx-ink);
+}
+.fx-select:hover { border-color: rgba(255, 255, 255, 0.3); }
+
+/* Three numbers side by side. The columns take their width from what is in
+   them, so that a count of a million variants gets the room it needs. */
+.fx-cards { display: grid; grid-template-columns: repeat(3, auto); gap: 0.5rem; margin: 1.1rem 0 0.7rem; }
+.fx-card { background: rgba(255, 255, 255, 0.035); border: 1px solid var(--fx-line); border-radius: 12px; padding: 0.6rem 0.65rem; min-width: 0; }
+.fx-card-value {
+  font-size: 1.4rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
+  width: fit-content; background: var(--fx-flare); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.fx-card-label { font-size: 0.78rem; color: var(--fx-text); margin-top: 0.1rem; }
+.fx-card-note { font-size: 0.72rem; color: var(--fx-soft); margin-top: 0.2rem; line-height: 1.35; }
+
+.fx-reliability {
+  display: block; width: 100%; text-align: left; font: inherit; font-size: 0.82rem; line-height: 1.45;
+  padding: 0.5rem 0.7rem; border: 1px solid rgba(53, 214, 181, 0.38); border-radius: 10px;
+  background: rgba(53, 214, 181, 0.08); color: #8fe9d5; cursor: pointer;
+}
+.fx-reliability:hover { background: rgba(53, 214, 181, 0.14); }
+.fx-reliability.fx-bad { border-color: rgba(255, 181, 71, 0.5); background: rgba(255, 181, 71, 0.09); color: #ffd699; }
+.fx-side-title { font-size: 0.92rem; font-weight: 650; color: var(--fx-ink); margin: 1.3rem 0 0.35rem; }
+
+/* ---- tabs ---------------------------------------------------------------------- */
+
+.fx-tabs { display: flex; gap: 0.15rem; border-bottom: 1px solid var(--fx-line); overflow-x: auto; scrollbar-width: none; }
+.fx-tabs::-webkit-scrollbar { display: none; }
+.fx-tab {
+  flex: none; position: relative; font: inherit; font-weight: 500; padding: 0.6rem 0.95rem; border: 0;
+  border-radius: 8px 8px 0 0; background: none; color: var(--fx-soft); cursor: pointer; white-space: nowrap;
+}
+.fx-tab:hover { color: var(--fx-ink); background: rgba(255, 255, 255, 0.04); }
+.fx-tab.fx-tab-on { color: var(--fx-ink); font-weight: 650; }
+.fx-tab.fx-tab-on::after {
+  content: ""; position: absolute; left: 0.7rem; right: 0.7rem; bottom: 0; height: 2px; border-radius: 1px;
+  background: var(--fx-flare);
+}
+.fx-panel { padding-top: 0.4rem; }
+
+/* ---- tables -------------------------------------------------------------------- */
+
+.fx-table-wrap { overflow-x: auto; }
+.fx-table { border-collapse: collapse; width: 100%; font-size: 0.88rem; color: var(--fx-text); }
+.fx-table th, .fx-table td { padding: 0.42rem 0.6rem; border-bottom: 1px solid var(--fx-line-soft); text-align: left; vertical-align: top; }
+.fx-table th {
+  font-weight: 600; font-size: 0.78rem; color: var(--fx-soft); border-bottom: 1px solid var(--fx-line);
+  vertical-align: bottom; line-height: 1.3;
+}
+.fx-table th.fx-num { white-space: normal; }
+.fx-table tr:hover td { background: rgba(255, 255, 255, 0.03); }
+.fx-table .fx-num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fx-table.fx-compact { font-size: 0.82rem; }
+.fx-table.fx-compact th, .fx-table.fx-compact td { padding: 0.28rem 0.42rem; }
+.fx-table.fx-compact th { font-size: 0.74rem; }
+.fx-table tr.fx-hit td { background: rgba(255, 194, 71, 0.13); }
+.fx-table tr.fx-dim td { color: var(--fx-faint); }
+
+.fx-kv { border-collapse: collapse; font-size: 0.9rem; margin: 0.3rem 0 0.6rem; }
+.fx-kv th { text-align: left; font-weight: 400; color: var(--fx-soft); padding: 0.22rem 1.2rem 0.22rem 0; vertical-align: top; white-space: nowrap; }
+.fx-kv td { padding: 0.22rem 0; color: var(--fx-ink); }
+@media (max-width: 560px) { .fx-kv th { white-space: normal; } }
+
+/* A name in a table that opens something: quiet until the pointer is on it,
+   so that a table of forty names is not forty bright links. */
+.fx-link {
+  font: inherit; color: #e6ebf2; background: none; border: 0; padding: 0; cursor: pointer; text-align: left;
+  text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: rgba(255, 194, 71, 0.45);
+  text-underline-offset: 0.18em;
+}
+.fx-link:hover { color: var(--fx-accent); text-decoration-color: currentColor; }
+
+/* ---- charts ---------------------------------------------------------------------- */
+
+.fx-scroll { overflow-x: auto; }
+.fx-chart { max-width: none; display: block; font-size: 12px; }
+.fx-chart text { fill: var(--fx-text); }
+.fx-chart .fx-bar-value { fill: var(--fx-soft); font-variant-numeric: tabular-nums; }
+.fx-chart .fx-heat-label { font-size: 11px; }
+.fx-chart .fx-axis { stroke: rgba(255, 255, 255, 0.3); stroke-width: 1; }
+.fx-chart rect.fx-pos { fill: var(--fx-pos); }
+.fx-chart rect.fx-neg { fill: var(--fx-neg); }
+/* The heat map: the script gives every cell its sign as a class and its
+   strength as an opacity; the two colours and the ground are set here. */
+.fx-chart .fx-heat-ground { fill: var(--fx-panel); stroke: var(--fx-line); }
+.fx-chart .fx-click { cursor: pointer; }
+.fx-chart .fx-click:hover text, .fx-chart .fx-click:focus text { fill: var(--fx-accent); text-decoration: underline; }
+.fx-chart a, .fx-chart a:hover { text-decoration: none; }
+.fx-legend { font-size: 0.82rem; color: var(--fx-soft); margin-top: 0.5rem; }
+.fx-swatch { display: inline-block; width: 0.8em; height: 0.8em; border-radius: 2px; vertical-align: baseline; }
+.fx-swatch.fx-pos { background: var(--fx-pos); }
+.fx-swatch.fx-neg { background: var(--fx-neg); margin-left: 0; }
+
+/* ---- notes and messages ------------------------------------------------------------ */
+
+.fx-note { font-size: 0.85rem; color: var(--fx-soft); }
+.fx-empty { font-size: 0.9rem; color: var(--fx-soft); font-style: italic; }
+.fx-warning {
+  border: 1px solid rgba(255, 181, 71, 0.5); background: rgba(255, 181, 71, 0.09); color: #ffdfa6;
+  border-radius: 10px; padding: 0.65rem 0.9rem;
+}
+.fx-warning strong { color: #fff0cf; }
+.fx-banner {
+  border: 1px dashed rgba(255, 255, 255, 0.32); background: rgba(255, 255, 255, 0.04); color: var(--fx-text);
+  border-radius: 10px; padding: 0.45rem 0.9rem; font-size: 0.9rem;
+}
+.fx-explanation {
+  border-left: 3px solid var(--fx-hot); background: linear-gradient(90deg, rgba(255, 122, 26, 0.08), rgba(255, 122, 26, 0) 70%);
+  border-radius: 0 10px 10px 0; padding: 0.5rem 0 0.5rem 1rem; margin: 0.9rem 0;
+}
+.fx-explanation p:last-child { margin-bottom: 0; }
+.fx-notes { font-size: 0.85rem; color: var(--fx-soft); }
+.fx-more { margin: 0.5rem 0; }
+.fx-more > summary { cursor: pointer; color: var(--fx-accent); font-size: 0.88rem; }
+.fx-pre {
+  background: var(--fx-panel); border: 1px solid var(--fx-line); border-radius: 12px; color: #e6ebf2;
+  padding: 0.8rem 1rem; font-family: var(--fx-mono); font-size: 0.82rem; overflow-x: auto; white-space: pre;
+}
+.fx-downloads { columns: 2; font-size: 0.9rem; padding-left: 1.2rem; }
+@media (max-width: 560px) { .fx-downloads { columns: 1; } }
+
+.fx-search { display: flex; gap: 0.45rem; max-width: 28rem; margin: 0.5rem 0 0.9rem; }
+.fx-search input {
+  flex: 1; min-width: 0; font: inherit; padding: 0.5rem 0.75rem; border: 1px solid var(--fx-line); border-radius: 10px;
+  background: var(--fx-raised); color: var(--fx-ink);
+}
+.fx-search input::placeholder { color: var(--fx-faint); }
+.fx-search input:hover { border-color: rgba(255, 255, 255, 0.3); }
+.fx-search button, .fx-button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.4em; font: inherit; font-weight: 600;
+  font-size: 0.95rem; line-height: 1.3; padding: 0.55rem 1.15rem; border: 1px solid transparent; border-radius: 999px;
+  background: var(--fx-flare); color: #1a0d04; cursor: pointer; text-decoration: none;
+  transition: filter 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+.fx-search button:hover, .fx-button:hover { filter: brightness(1.08); color: #1a0d04; }
+a.fx-button:link, a.fx-button:visited, a.fx-button:hover { color: #1a0d04; text-decoration: none; }
+.fx-button:disabled, .fx-search button:disabled { opacity: 0.45; cursor: not-allowed; filter: none; }
+
+/* ---- the report viewer's opening box ------------------------------------------------- */
+
+.fx-drop {
+  border: 1.5px dashed rgba(255, 255, 255, 0.28); border-radius: 18px; padding: 2rem 1.4rem; text-align: center;
+  background: var(--fx-panel); transition: border-color 0.2s ease, background 0.2s ease;
+}
+.fx-drop.fx-drop-on { border-color: var(--fx-hot); background: rgba(255, 122, 26, 0.09); }
+.fx-drop p { margin: 0.4rem 0; }
+.fx-open-buttons { display: flex; flex-wrap: wrap; gap: 0.55rem; justify-content: center; }
+/* Of the ways to open a report the first is the main one; the others are quiet. */
+.fx-drop .fx-open-buttons .fx-button ~ .fx-button { background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.28); color: var(--fx-ink); }
+.fx-drop .fx-open-buttons .fx-button ~ .fx-button:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.55); filter: none; }
+.fx-report { margin-top: 1.4rem; }
+
+/* ---- pieces of the text pages --------------------------------------------------------- */
+
+.fx-status {
+  border: 1px solid var(--fx-line); border-left: 3px solid var(--fx-warn); background: rgba(255, 255, 255, 0.03);
+  border-radius: 4px 16px 16px 4px; padding: 1.1rem 1.4rem; margin: 1rem 0 1.5rem; color: var(--fx-text);
+}
+.fx-status p:first-child { margin-top: 0; }
+.fx-status p:last-child { margin-bottom: 0; }
+.fx-chat-entry { margin-left: auto; padding: 0.3rem 0.9rem; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; }
+
+/* ---- the projection page ---------------------------------------------------------------- */
+
+.fx-step { border-top: 1px solid var(--fx-line); padding: 0.5rem 0 1rem; }
+.fx-step h2 { font-size: 1.2rem; margin: 0.8rem 0 0.7rem; border: 0; padding: 0; }
+.fx-step.fx-step-idle h2 { color: var(--fx-faint); margin-bottom: 0.2rem; }
+.fx-step-n {
+  display: inline-block; width: 1.7rem; height: 1.7rem; line-height: 1.7rem; margin-right: 0.5rem;
+  border-radius: 50%; background: var(--fx-flare); color: #1a0d04; text-align: center; font-size: 0.88rem; font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.fx-step-idle .fx-step-n { background: #1c2330; color: var(--fx-faint); }
+.fx-step-summary { font-size: 0.85rem; font-weight: 400; letter-spacing: 0; color: var(--fx-soft); margin-left: 0.5rem; }
+.fx-open-buttons.fx-left { justify-content: flex-start; }
+.fx-button.fx-quiet { background: rgba(255, 255, 255, 0.04); border-color: rgba(255, 255, 255, 0.28); color: var(--fx-ink); }
+.fx-button.fx-quiet:hover { background: rgba(255, 255, 255, 0.1); border-color: rgba(255, 255, 255, 0.55); color: var(--fx-ink); filter: none; }
+a.fx-button.fx-quiet:link, a.fx-button.fx-quiet:visited, a.fx-button.fx-quiet:hover { color: var(--fx-ink); }
+.fx-button.fx-chosen { box-shadow: 0 0 0 2px var(--fx-ground), 0 0 0 4px var(--fx-accent); }
+.fx-columns th { font-weight: 600; color: var(--fx-ink); padding-right: 1rem; }
+.fx-columns td { padding: 0.18rem 0.8rem 0.18rem 0; }
+.fx-columns .fx-select { min-width: 14rem; }
+.fx-columns tr.fx-hit th, .fx-columns tr.fx-hit td { background: rgba(255, 194, 71, 0.13); }
+.fx-checks th { color: var(--fx-ink); font-weight: 600; }
+.fx-checks td { padding: 0.28rem 0.8rem 0.28rem 0; vertical-align: top; }
+.fx-flag {
+  display: inline-block; min-width: 4.6rem; text-align: center; font-size: 0.74rem; font-weight: 600; padding: 0.08rem 0.5rem;
+  border-radius: 999px; border: 1px solid rgba(53, 214, 181, 0.4); background: rgba(53, 214, 181, 0.1); color: #8fe9d5;
+}
+.fx-flag-ask, .fx-flag-stop { border-color: rgba(255, 181, 71, 0.5); background: rgba(255, 181, 71, 0.1); color: #ffd699; }
+.fx-flag-wait { border-color: var(--fx-line); background: rgba(255, 255, 255, 0.04); color: var(--fx-soft); }
+.fx-question { border-left: 3px solid var(--fx-line); padding: 0.1rem 0 0.1rem 0.9rem; margin: 0.8rem 0; }
+.fx-question.fx-open-question { border-left-color: var(--fx-warn); }
+.fx-question p { margin: 0.3rem 0; }
+.fx-meter { height: 0.5rem; max-width: 30rem; background: rgba(255, 255, 255, 0.08); border-radius: 999px; overflow: hidden; }
+.fx-meter-fill { height: 100%; background: var(--fx-flare); width: 0; border-radius: 999px; }
+.fx-verdict { border-left: 3px solid var(--fx-line); padding: 0.3rem 0 0.3rem 0.9rem; margin: 0.8rem 0; }
+.fx-verdict.fx-verdict-yes { border-left-color: var(--fx-mint); }
+.fx-verdict.fx-verdict-no { border-left-color: var(--fx-warn); }
+.fx-chart .fx-whisker { stroke: var(--fx-ink); stroke-width: 1.5; }
+/* Loadings that are shown but cannot be told apart from noise. */
+.fx-chart.fx-muted rect.fx-pos, .fx-chart.fx-muted rect.fx-neg { fill: #5d6878; }
+.fx-chart.fx-muted .fx-whisker { stroke: #7d8898; }
+.fx-chart.fx-muted text { fill: #7d8898; }
+.fx-chart a.fx-click:hover text { fill: var(--fx-accent); text-decoration: underline; }
+.fx-table.fx-narrow { width: auto; min-width: 20rem; }
+.fx-table td.fx-nowrap { white-space: nowrap; }
+@media (max-width: 560px) {
+  .fx-table.fx-narrow { min-width: 0; width: 100%; }
+  .fx-columns .fx-select { min-width: 9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fx-button, .fx-search button, .fx-drop { transition: none; }
+}

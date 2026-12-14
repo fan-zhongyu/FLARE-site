@@ -1,0 +1,42 @@
+{
+  "type": "baselineLD",
+  "source": {
+    "name": "flare-reference-synthetic",
+    "version": "test-1",
+    "ancestry": "EUR",
+    "file": "baselineLD_features.tsv.gz",
+    "sha256": "7c196ee9cc1155f8f61f4d94397d5bf5e7f93ce76484eecc7d2f59e80750d4bc"
+  },
+  "k": 5,
+  "features": 12,
+  "variants": 1000,
+  "in_graph": 960,
+  "coverage": 0.96,
+  "without_edges": 40,
+  "edges": 3281,
+  "neighbours": {
+    "min": 0,
+    "q25": 5,
+    "median": 6,
+    "q75": 8,
+    "max": 17
+  },
+  "neighbour_counts": {
+    "0": 40,
+    "5": 289,
+    "6": 229,
+    "7": 155,
+    "8": 110,
+    "9": 85,
+    "10": 49,
+    "11": 18,
+    "12": 13,
+    "13": 4,
+    "14": 6,
+    "16": 1,
+    "17": 1
+  },
+  "weight_range": [0.781441, 0.999595],
+  "without_edges_rule": "ridge",
+  "notes": ["40 of 1000 variants are not named in the graph and enter without edges."]
+}

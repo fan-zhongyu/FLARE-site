@@ -1,0 +1,13 @@
+trait	name	type	n	n_cases	n_controls	neff	h2	h2_z	selected	reason_code	flags	median_se	fit_unit	extra_variance	se_factor
+trait01	Simulated trait 01	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.004	0.826446	0	1
+trait02	Simulated trait 02	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.004	0.839082	0.030813	1.01529
+trait03	Simulated trait 03	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.005	1.05374	0.0404456	1.02002
+trait04	Simulated trait 04	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.006	1.23967	0	1
+trait05	Simulated trait 05	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.004	0.834086	0.0185739	1.00924
+trait06	Simulated trait 06	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.008	1.66924	0.019875	1.00989
+trait07	Simulated trait 07	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.01	2.06612	0	1
+trait08	Simulated trait 08	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.006	1.23967	0	1
+trait09	Simulated trait 09	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.012	2.47934	0	1
+trait10	Simulated trait 10	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.02	4.13223	0	1
+trait11	Simulated trait 11	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.015	3.09917	0	1
+trait12	Simulated trait 12	quantitative	50000	NA	NA	NA	NA	NA	TRUE	bundle_entry		0.005	1.07345	0.079736	1.0391

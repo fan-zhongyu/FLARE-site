@@ -1,0 +1,47 @@
+factor	n_traits	n_variants	top_traits	screen_statistic	screen_marginal	screen_threshold	pass_screen	verdict	gene_sets_tested	gene_sets_enriched	label	label_basis
+F1	57	5821	BBJ_MCV, BBJ_MCH, BBJ_RBC	80253.4	80253.8	8811.35	TRUE	pass	5037	0	BBJ_MCV, BBJ_MCH, BBJ_RBC	top_traits: no gene set is enriched at the threshold
+F2	68	6089	BBJ_Hei, BBJ_BW, BBJ_BMI	103796	103796	8811.35	TRUE	pass	5037	0	BBJ_Hei, BBJ_BW, BBJ_BMI	top_traits: no gene set is enriched at the threshold
+F3	73	5317	BBJ_MI, BBJ_SAP, BBJ_C01D	35431	36174.9	8811.35	TRUE	pass	5037	18	Chylomicron Remodeling R-HSA-8963901	enrichment: Reactome Chylomicron Remodeling R-HSA-8963901 (5 of 78 factor genes, q = 0.000279871)
+F4	42	5022	BBJ_GGT, BBJ_CRP, BBJ_UA	32422.3	32792.2	8811.35	TRUE	pass	5037	6	Regulation Of Ribonuclease Activity (GO:0060700)	enrichment: GO Regulation Of Ribonuclease Activity (GO:0060700) (4 of 66 factor genes, q = 0.000908464)
+F5	28	4609	BBJ_NEU, BBJ_WBC, BBJ_LYM	18208.3	19795	8811.35	TRUE	pass	5037	0	BBJ_NEU, BBJ_WBC, BBJ_LYM	top_traits: no gene set is enriched at the threshold
+F6	61	5300	BBJ_T2D, BBJ_A10, BBJ_HbA1c	37036.4	37123.2	8811.35	TRUE	pass	5037	0	BBJ_T2D, BBJ_A10, BBJ_HbA1c	top_traits: no gene set is enriched at the threshold
+F7	49	4867	BBJ_Ht, BBJ_Hb, BBJ_RBC	24170.1	25547.2	8811.35	TRUE	pass	5037	0	BBJ_Ht, BBJ_Hb, BBJ_RBC	top_traits: no gene set is enriched at the threshold
+F8	46	5062	BBJ_LDLC, BBJ_TC, BBJ_C10AA	25720.9	28936	8811.35	TRUE	pass	5037	30	Triglyceride Homeostasis (GO:0070328)	enrichment: GO Triglyceride Homeostasis (GO:0070328) (7 of 68 factor genes, q = 2.92843e-05)
+F9	53	5033	BBJ_TG, BBJ_HDLC, BBJ_LDLC	31051.5	32105.6	8811.35	TRUE	pass	5037	55	Acylglycerol Homeostasis (GO:0055090)	enrichment: GO Acylglycerol Homeostasis (GO:0055090) (10 of 49 factor genes, q = 1.69437e-13)
+F10	62	5244	BBJ_BMI, BBJ_BW, BBJ_ALT	33045.7	36018.6	8811.35	TRUE	pass	5037	0	BBJ_BMI, BBJ_BW, BBJ_ALT	top_traits: no gene set is enriched at the threshold
+F11	45	5043	BBJ_ALP, BBJ_AST, K18_P	36602.8	36706.4	8811.35	TRUE	pass	5037	0	BBJ_ALP, BBJ_AST, K18_P	top_traits: no gene set is enriched at the threshold
+F12	33	4868	K18_NAP, BBJ_TP, K18_ZTT	24259.8	24555.4	8811.35	TRUE	pass	5037	0	K18_NAP, BBJ_TP, K18_ZTT	top_traits: no gene set is enriched at the threshold
+F13	54	5197	BBJ_SBP, BBJ_DBP, BBJ_C08	28042.6	29877.2	8811.35	TRUE	pass	5037	0	BBJ_SBP, BBJ_DBP, BBJ_C08	top_traits: no gene set is enriched at the threshold
+F14	39	4933	K18_LVDd, BBJ_TBil, K18_LVM	18210	18987.1	8811.35	TRUE	pass	5037	9	Drug ADME R-HSA-9748784	enrichment: Reactome Drug ADME R-HSA-9748784 (8 of 61 factor genes, q = 9.43332e-06)
+F15	46	5176	BBJ_UA, BBJ_sCr, K18_Na	36115.2	36142.7	8811.35	TRUE	pass	5037	1	Organic Substance Transport (GO:0071702)	enrichment: GO Organic Substance Transport (GO:0071702) (8 of 67 factor genes, q = 0.0264365)
+F16	22	4866	K18_LVDd, K18_LVM, BBJ_TBil	26028.9	17911.2	8811.35	TRUE	pass	5037	14	Glucuronidation R-HSA-156588	enrichment: Reactome Glucuronidation R-HSA-156588 (5 of 61 factor genes, q = 0.000150151)
+F17	35	4391	BBJ_Pol, BBJ_AR, BBJ_As	13161.8	13104.8	8811.35	TRUE	pass	5037	6	Signaling By Interleukins R-HSA-449147	enrichment: Reactome Signaling By Interleukins R-HSA-449147 (14 of 88 factor genes, q = 0.0021222)
+F18	57	5412	BBJ_PLT, BBJ_Ca, BBJ_WBC	40526.3	40970	8811.35	TRUE	pass	5037	4	Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231	enrichment: Reactome Factors Involved In Megakaryocyte Development And Platelet Production R-HSA-983231 (8 of 78 factor genes, q = 0.00319436)
+F19	42	5163	BBJ_HDLC, BBJ_TC, BBJ_LDLC	33570.9	33641.4	8811.35	TRUE	pass	5037	41	Plasma Lipoprotein Assembly, Remodeling, And Clearance R-HSA-174824	enrichment: Reactome Plasma Lipoprotein Assembly, Remodeling, And Clearance R-HSA-174824 (11 of 44 factor genes, q = 6.75519e-11)
+F20	24	4692	BBJ_EOS, BBJ_MON, BBJ_BAS	15675.4	15730.1	8811.35	TRUE	pass	5037	8	Cytokine Signaling In Immune System R-HSA-1280215	enrichment: Reactome Cytokine Signaling In Immune System R-HSA-1280215 (17 of 76 factor genes, q = 0.000156382)
+F21	29	4699	K18_CK, K18_LDH, BBJ_AST	15921.2	17215.6	8811.35	TRUE	pass	5037	0	K18_CK, K18_LDH, BBJ_AST	top_traits: no gene set is enriched at the threshold
+F22	25	3637	K18_EF, K18_FS, K18_LVDs	9802.72	10231.8	8811.35	TRUE	pass	5037	0	K18_EF, K18_FS, K18_LVDs	top_traits: no gene set is enriched at the threshold
+F23	29	4205	BBJ_RA, BBJ_L04, BBJ_M05B	11673.1	12084.3	8811.35	TRUE	pass	5037	0	BBJ_RA, BBJ_L04, BBJ_M05B	top_traits: no gene set is enriched at the threshold
+F24	33	5332	BBJ_MCHC, BBJ_MCV, BBJ_MCH	27041.6	26718.8	8811.35	TRUE	pass	5037	0	BBJ_MCHC, BBJ_MCV, BBJ_MCH	top_traits: no gene set is enriched at the threshold
+F25	40	5144	BBJ_Alb, BBJ_TP, BBJ_Ca	21427.6	21589.3	8811.35	TRUE	pass	5037	0	BBJ_Alb, BBJ_TP, BBJ_Ca	top_traits: no gene set is enriched at the threshold
+F26	28	4224	BBJ_BUN, BBJ_sCr, BBJ_Ca	14239.3	15767.5	8811.35	TRUE	pass	5037	0	BBJ_BUN, BBJ_sCr, BBJ_Ca	top_traits: no gene set is enriched at the threshold
+F27	48	4597	BBJ_A02B, BBJ_M01A, BBJ_N02A	13660.8	15336.9	8811.35	TRUE	pass	5037	0	BBJ_A02B, BBJ_M01A, BBJ_N02A	top_traits: no gene set is enriched at the threshold
+F28	9	4084	K18_PT, K18_Na, BBJ_Cir	10328.6	10546.4	8811.35	TRUE	pass	5037	2	Formation Of Fibrin Clot (Clotting Cascade) R-HSA-140877	enrichment: Reactome Formation Of Fibrin Clot (Clotting Cascade) R-HSA-140877 (6 of 71 factor genes, q = 0.000382473)
+F29	26	4200	K18_Cl, K18_Na, BBJ_sCr	12073.6	13160.6	8811.35	TRUE	pass	5037	0	K18_Cl, K18_Na, BBJ_sCr	top_traits: no gene set is enriched at the threshold
+F30	12	3898	BBJ_Gla, BBJ_S01E, BBJ_Cat	10138.1	10489.5	8811.35	TRUE	pass	5037	0	BBJ_Gla, BBJ_S01E, BBJ_Cat	top_traits: no gene set is enriched at the threshold
+F31	28	4357	BBJ_COPD, BBJ_As, BBJ_R03A	11842.8	12310.7	8811.35	TRUE	pass	5037	0	BBJ_COPD, BBJ_As, BBJ_R03A	top_traits: no gene set is enriched at the threshold
+F32	20	4307	BBJ_AF, BBJ_CHF, BBJ_C07	12199.3	13478.9	8811.35	TRUE	pass	5037	0	BBJ_AF, BBJ_CHF, BBJ_C07	top_traits: no gene set is enriched at the threshold
+F33	22	4168	BBJ_PrC, BBJ_GC, BBJ_M05B	12669.9	12912.1	8811.35	TRUE	pass	5037	0	BBJ_PrC, BBJ_GC, BBJ_M05B	top_traits: no gene set is enriched at the threshold
+F34	29	4329	BBJ_AD, BBJ_R03BA, BBJ_L04	11184.2	11814.3	8811.35	TRUE	pass	5037	0	BBJ_AD, BBJ_R03BA, BBJ_L04	top_traits: no gene set is enriched at the threshold
+F35	32	4634	BBJ_IS, BBJ_B01A, BBJ_N02BA	13470.8	15499.8	8811.35	TRUE	pass	5037	0	BBJ_IS, BBJ_B01A, BBJ_N02BA	top_traits: no gene set is enriched at the threshold
+F36	17	4217	BBJ_GD, BBJ_H03A, BBJ_RA	10791.9	10956.1	8811.35	TRUE	pass	5037	3	Cytokine Signaling In Immune System R-HSA-1280215	enrichment: Reactome Cytokine Signaling In Immune System R-HSA-1280215 (16 of 87 factor genes, q = 0.00608725)
+F37	19	4106	BBJ_Uro, BBJ_BUN, K18_P	10700	10751	8811.35	TRUE	pass	5037	0	BBJ_Uro, BBJ_BUN, K18_P	top_traits: no gene set is enriched at the threshold
+F38	18	4121	BBJ_UF, BBJ_IDA, BBJ_OvC	10749.7	10786.4	8811.35	TRUE	pass	5037	3	GPCR Ligand Binding R-HSA-500792	enrichment: Reactome GPCR Ligand Binding R-HSA-500792 (13 of 86 factor genes, q = 0.00104046)
+F39	11	4206	BBJ_CC, BBJ_CP, BBJ_GC	11350.8	11228.6	8811.35	TRUE	pass	5037	0	BBJ_CC, BBJ_CP, BBJ_GC	top_traits: no gene set is enriched at the threshold
+F40	35	4368	BBJ_AST, BBJ_ALT, BBJ_Cir	17787.9	16352	8811.35	TRUE	pass	5037	0	BBJ_AST, BBJ_ALT, BBJ_Cir	top_traits: no gene set is enriched at the threshold
+F41	28	5088	BBJ_LYM, BBJ_WBC, BBJ_MON	20667.1	21083.5	8811.35	TRUE	pass	5037	0	BBJ_LYM, BBJ_WBC, BBJ_MON	top_traits: no gene set is enriched at the threshold
+F42	13	3720	BBJ_BC, BBJ_OP, BBJ_CeAn	8741.1	8902.07	8811.35	FALSE	fail_screen	0	0	BBJ_BC, BBJ_OP, BBJ_CeAn	top_traits: the factor did not pass the noise screen
+F43	22	4415	BBJ_BAS, BBJ_MON, BBJ_PeD	14159.2	13862	8811.35	TRUE	pass	5037	3	Transcriptional Regulation Of Granulopoiesis R-HSA-9616222	enrichment: Reactome Transcriptional Regulation Of Granulopoiesis R-HSA-9616222 (6 of 62 factor genes, q = 0.000391072)
+F44	14	4410	K18_K, K18_Na, BBJ_sCr	12211.5	12704.2	8811.35	TRUE	pass	5037	0	K18_K, K18_Na, BBJ_sCr	top_traits: no gene set is enriched at the threshold
+F45	23	4224	BBJ_Urt, BBJ_FA, BBJ_GU	10296.4	10631.2	8811.35	TRUE	pass	5037	0	BBJ_Urt, BBJ_FA, BBJ_GU	top_traits: no gene set is enriched at the threshold
+F46	13	3334	K18_APTT, K18_Fbg, BBJ_GU	8637.39	8685.04	8811.35	FALSE	fail_screen	0	0	K18_APTT, K18_Fbg, BBJ_GU	top_traits: the factor did not pass the noise screen

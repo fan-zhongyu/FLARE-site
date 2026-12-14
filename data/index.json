@@ -1,0 +1,104 @@
+{
+  "index_version": 1,
+  "panels": [
+    {
+      "id": "panukbb137",
+      "name": "Pan-UKBB, 137 traits",
+      "kind": "gwas"
+    },
+    {
+      "id": "bbj120",
+      "name": "BioBank Japan, 120 traits",
+      "kind": "gwas"
+    },
+    {
+      "id": "tenk10k",
+      "name": "TenK10K single-cell eQTL, 28 cell types",
+      "kind": "eqtl"
+    },
+    {
+      "id": "example",
+      "name": "Simulated example",
+      "kind": "gwas",
+      "example": true
+    }
+  ],
+  "graphs": [
+    {
+      "id": "baselineLD",
+      "name": "baselineLD annotations"
+    },
+    {
+      "id": "text_embedding",
+      "name": "Text-embedding graph"
+    }
+  ],
+  "fits": [
+    {
+      "id": "example-baselineLD",
+      "panel": "example",
+      "graph": "baselineLD",
+      "dir": "example-baselineLD__flare-4.0.0__2026-12-06",
+      "current": true,
+      "flare_version": "4.0.0",
+      "pipeline_version": "0.4.0",
+      "date": "2026-12-06",
+      "run": "B1",
+      "traits": 12,
+      "factors": 3,
+      "factors_passing_screen": 3,
+      "variants": 1000,
+      "projection": true,
+      "ancestry": "EUR"
+    },
+    {
+      "id": "bbj120-baselineLD",
+      "panel": "bbj120",
+      "graph": "baselineLD",
+      "dir": "bbj120-baselineLD__flare-4.0.0__2026-12-07",
+      "current": true,
+      "flare_version": "4.0.0",
+      "pipeline_version": "0.4.3",
+      "date": "2026-12-07",
+      "run": "bbj120",
+      "traits": 120,
+      "factors": 46,
+      "factors_passing_screen": 44,
+      "variants": 6751,
+      "projection": true,
+      "ancestry": "EAS"
+    },
+    {
+      "id": "tenk10k-baselineLD",
+      "panel": "tenk10k",
+      "graph": "baselineLD",
+      "dir": "tenk10k-baselineLD__flare-4.0.0__2026-12-08",
+      "current": true,
+      "flare_version": "4.0.0",
+      "pipeline_version": "0.4.3",
+      "date": "2026-12-08",
+      "run": "tenk10k",
+      "traits": 28,
+      "factors": 26,
+      "factors_passing_screen": 26,
+      "variants": 9370
+    },
+    {
+      "id": "panukbb137-baselineLD",
+      "panel": "panukbb137",
+      "graph": "baselineLD",
+      "dir": "panukbb137-baselineLD__flare-4.0.0__2026-12-09",
+      "current": true,
+      "flare_version": "4.0.0",
+      "pipeline_version": "0.4.3",
+      "date": "2026-12-09",
+      "run": "panukbb137",
+      "traits": 137,
+      "factors": 42,
+      "factors_passing_screen": 42,
+      "variants": 45699,
+      "projection": true,
+      "ancestry": "EUR"
+    }
+  ]
+}

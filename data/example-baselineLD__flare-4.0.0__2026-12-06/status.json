@@ -1,0 +1,121 @@
+{
+  "run": "B1",
+  "verdict": "complete",
+  "failed_stage": null,
+  "converged": true,
+  "factors": {
+    "fitted": 3,
+    "passing_screen": 3
+  },
+  "stages": [
+    {
+      "stage": "bundle",
+      "number": 6,
+      "status": "done",
+      "cached": false,
+      "seconds": 0.4
+    },
+    {
+      "stage": "graph",
+      "number": 7,
+      "status": "done",
+      "cached": false,
+      "seconds": 1.4
+    },
+    {
+      "stage": "fit",
+      "number": 8,
+      "status": "done",
+      "cached": false,
+      "seconds": 6.3
+    },
+    {
+      "stage": "validate",
+      "number": 9,
+      "status": "done",
+      "cached": false,
+      "seconds": 0.6
+    },
+    {
+      "stage": "report",
+      "number": 10,
+      "status": "done",
+      "cached": false,
+      "seconds": 0.3
+    }
+  ],
+  "messages": [
+    {
+      "stage": "bundle",
+      "level": "info",
+      "code": "bundle_checked",
+      "text": "Bundle of 1000 variants and 12 traits passed its checks.",
+      "data": {
+        "variants": 1000,
+        "traits": 12
+      }
+    },
+    {
+      "stage": "graph",
+      "level": "info",
+      "code": "graph_note",
+      "text": "40 of 1000 variants are not named in the graph and enter without edges.",
+      "data": {}
+    },
+    {
+      "stage": "graph",
+      "level": "info",
+      "code": "graph_built",
+      "text": "Graph (baselineLD): 960 of 1000 variants named, 40 without edges, 3281 edges.",
+      "data": {
+        "coverage": 0.96,
+        "without_edges": 40,
+        "edges": 3281
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "fit_converged",
+      "text": "FLARE converged with K = 3 (auto); stage 2 ended after 3 sweeps with optimality residual 8.99e-08.",
+      "data": {
+        "K": 3,
+        "sweeps": 3,
+        "u_residual": 8.99249e-8
+      }
+    },
+    {
+      "stage": "fit",
+      "level": "info",
+      "code": "extra_variance_estimated",
+      "text": "Extra variance per trait: the standard errors of 5 of 12 traits were multiplied by more than 1 (largest factor 1.04, trait trait12).",
+      "data": {
+        "traits_widened": 5,
+        "se_factor_max": 1.0391,
+        "trait": "trait12"
+      }
+    },
+    {
+      "stage": "validate",
+      "level": "info",
+      "code": "factors_screened",
+      "text": "3 of 3 factors passed the noise screen; 2 of them have an enriched gene set.",
+      "data": {
+        "fitted": 3,
+        "passing": 3,
+        "enriched": 2
+      }
+    },
+    {
+      "stage": "report",
+      "level": "info",
+      "code": "report_written",
+      "text": "Report bundle written with 11 tables.",
+      "data": {
+        "tables": 11
+      }
+    }
+  ],
+  "pipeline_version": "0.4.0",
+  "finished": "2026-12-06T16:47:11Z"
+}

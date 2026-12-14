@@ -1,0 +1,29 @@
+spec_version: 1
+run:
+  name: B1
+  seed: 20261203
+panel:
+  ancestry: EUR
+  cohort: simulated
+bundle: ../data/B1.rds
+checks:
+  se_ratio: 10.0
+graph:
+  type: baselineLD
+  k: 5
+  file: ~
+fit:
+  flare_version: 4.0.0
+  K: auto
+  alpha: 1.0
+  lambda: 3.0
+  gamma: 5.0
+  extra_variance: true
+validation:
+  gene_sets:
+    - GO
+    - Reactome
+  screen_level: 0.001
+  top_loci: 100
+  max_q: 0.05
+answers: {}
