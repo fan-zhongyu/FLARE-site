@@ -1,10 +1,10 @@
 {
   "F1": {
-    "name": "Shared by all cell types",
-    "text": "Every cell type of the panel loads on this factor with the same sign, and none carries more than 14% of the squared loadings: these are eQTLs that act in the same direction throughout blood. CD4 TCM, CD4 Naive, NK and CD8 TEM lead with 48% between them, but the shares follow how precisely each cell type is measured, so the order says which cell types are measured best, not where the effects are largest. 9,137 eQTLs carry a score. Among the genes with the largest scores are LERFS, SAXO2, TUBB8, ARL17B, UTS2 and MTUS1. No gene set is enriched at q < 0.05.",
+    "name": "Shared eQTL component across cell types",
+    "text": "All 28 cell types have loadings of the same sign, consistent with a shared component of eQTL effects across immune cell types. The overall effect of an individual eQTL can still differ in direction across cell types. CD4 TCM, CD4 Naive, NK and CD8 TEM together account for 48%. The relative sizes of the loadings closely track measurement precision across cell types. 9,137 eQTLs carry a score. Among the genes with the largest scores are LERFS, SAXO2, TUBB8, ARL17B, UTS2 and MTUS1. No gene set is enriched at q < 0.05.",
     "date": "2026-12-08",
     "basis": "the loadings and the largest scores of this fit (no gene set is enriched for this factor)",
-    "reviewed": "2026-12-10"
+    "reviewed": "2026-12-16"
   },
   "F2": {
     "name": "Monocytes against CD4 T cells",
@@ -168,11 +168,11 @@
     "reviewed": "2026-12-10"
   },
   "F25": {
-    "name": "Cytotoxic CD4 T cells (CD4 CTL): receptors of killer cells",
-    "text": "CD4 CTL carries 98% of the squared loadings. 5 gene sets are enriched, about the activation of lymphocytes and the killing of target cells by NK cells; the genes behind them are receptors that cytotoxic lymphocytes carry on their surface, CD160, CRTAM, KLRC4, KLRD1 and LILRB1 among them. They lie in several places of the genome; only KLRC4 and KLRD1 are neighbours. This fits a CD4 T cell that has taken on the killing programme of CD8 T cells and NK cells. Among the genes with the largest scores are LZTS1, FCRL3, APBA2, RUNX2 and CD3E.",
+    "name": "Cytotoxic CD4 T cells (CD4 CTL)",
+    "text": "CD4 CTL accounts for 98% of the squared loadings. Five gene sets are enriched, including regulation of lymphocyte activation and regulation of natural killer cell-mediated cytotoxicity. The latter includes CD160, CRTAM, KLRC4, KLRD1 and LILRB1. These genes are distributed across several genomic regions, with KLRC4 and KLRD1 adjacent to each other. The enrichment is consistent with cytotoxic functions shared by CD4 CTLs, cytotoxic CD8 T cells and NK cells. Among the genes with the largest scores are LZTS1, FCRL3, APBA2, RUNX2 and CD3E.",
     "date": "2026-12-08",
     "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
-    "reviewed": "2026-12-10"
+    "reviewed": "2026-12-16"
   },
   "F26": {
     "name": "Gamma-delta T cells (gdT)",

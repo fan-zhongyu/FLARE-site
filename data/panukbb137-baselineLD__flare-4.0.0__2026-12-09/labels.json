@@ -274,10 +274,10 @@
   },
   "F40": {
     "name": "Glucose and red cell traits (mixed)",
-    "text": "A mixed factor. Glucose carries 25% of the squared loadings and mean corpuscular haemoglobin concentration 21%, with the same sign; type 2 diabetes and pulse pressure follow with that sign, mean corpuscular volume with the opposite one. The top variants are loci of fasting glucose: G6PC2, GLP1R, TCF7L2, GCK and NKX6-3. Of the 3 enriched gene sets, regulation of insulin secretion (ADCY5, FOXA2, G6PC2, GCK, KCNJ11, SLC30A8 and TCF7L2) fits them. Read it next to factor 10, which holds HbA1c.",
+    "text": "A mixed factor. Glucose carries 25% of the squared loadings and mean corpuscular haemoglobin concentration 21%, with the same sign; type 2 diabetes and pulse pressure follow with that sign, mean corpuscular volume with the opposite one. Several of the leading variants lie near genes involved in glucose regulation, including G6PC2, GLP1R, TCF7L2 and GCK. One variant labelled NKX6-3, rs4737009, lies within ANK1 and has previously been associated with HbA1c through a likely non-glycaemic pathway. Of the 3 enriched gene sets, regulation of insulin secretion (ADCY5, FOXA2, G6PC2, GCK, KCNJ11, SLC30A8 and TCF7L2) fits them. Read it next to factor 10, which holds HbA1c.",
     "date": "2026-12-09",
     "basis": "the loadings, the largest scores and the enriched gene sets of this fit",
-    "reviewed": "2026-12-09"
+    "reviewed": "2026-12-16"
   },
   "F41": {
     "name": "Alkaline phosphatase and bilirubin (pair with factor 42)",
