@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../home/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -43,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2e3e6ab8a21ea7f6f625fd6ec16c7f88.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0c374b8295d5843bd52363a9cb257626.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1fe210f9563a7e2f28127eab3d3a369e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-183a2e4824bc03bec2565cf8a805ad1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -96,36 +97,24 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../atlas/index.html"> 
 <span class="menu-text">Atlas</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../viewer/index.html"> 
-<span class="menu-text">Open a report</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../project/index.html"> 
 <span class="menu-text">Project a trait</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../run/index.html"> 
-<span class="menu-text">Run FLARE</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../graphs/index.html"> 
-<span class="menu-text">Graphs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="../help/index.html" aria-current="page"> 
-<span class="menu-text">Reading results</span></a>
+    <a class="nav-link" href="../viewer/index.html"> 
+<span class="menu-text">Report viewer</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../about/index.html"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about/index.html#how-to-cite"> 
+<span class="menu-text">Cite</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -170,7 +159,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>Loadings</strong>: one number per trait and factor. The traits with a non-zero loading on a factor are the traits that the factor connects.</li>
 <li><strong>Scores</strong>: one number per variant and factor. The variants with a non-zero score on a factor are the variants that carry it.</li>
 </ul>
-<p>Most loadings and scores are exactly zero. That is what makes a factor readable: a few traits, and the variants behind them.</p>
+<p>The proportion of zero entries varies by panel. In BioBank Japan, 71% of trait loadings and 30% of variant scores are exactly zero across the 44 factors that passed the noise screen.</p>
 <p><strong>Signs.</strong> The sign of a factor is arbitrary: changing the sign of all its loadings and all its scores gives the same fit. Read signs within a factor. Traits whose loadings have the same sign move together along that factor, and traits with opposite signs move against each other.</p>
 <p><strong>Numbering.</strong> Factors are numbered within one fit. Factor 3 of one fit has nothing to do with factor 3 of another.</p>
 <p>For an eQTL panel the rows are eQTLs and the columns are cell types. The pages are the same with those words.</p>
@@ -227,9 +216,9 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="factor">Factor</h2>
 <p><strong>Label and its basis.</strong> The basis says what the label rests on. The pipeline labels every factor by itself: with an enriched gene set, giving the numbers behind it, or, where no gene set is enriched, with the three strongest traits standing in for a name. Where a reviewer has named the factor, that name is the label; the label of the pipeline is then listed under it as the <em>automatic label</em>, with its basis.</p>
 <p><strong>Explanation.</strong> Some factors of the atlas carry a short written explanation and a name. Both are part of the data of the fit: they were written in advance and reviewed before they were published, and nothing is generated when a page is opened. The line under the explanation says when it was written, what it was written from and when it was reviewed. Numbers, gene names and gene-set names in an explanation were compared with the tables of the fit before the review. What an explanation says beyond the tables, for example what a gene is known for, is background that the reviewer accepted; the fit does not show it. A factor without an enriched gene set can have an explanation too. It then rests on the loadings and the largest scores only, and the line under it says so. Factors that did not pass the noise screen have none.</p>
-<p><strong>Noise screen.</strong> A factorisation with <em>K</em> factors returns <em>K</em> factors whether or not the data contain that many signals; fitted to pure noise it still returns sparse, plausible-looking factors. The screen asks, for every factor, whether the data carry more energy along the factor’s loading direction than noise could. The page shows the statistic and the threshold. A factor below the threshold is listed as <em>not passed</em>. It stays in the tables, greyed out, and should not be interpreted. The level of the screen is in the run specification (<code>screen_level</code>; 0.001 by default). The screen bounds the chance of keeping any factor when there is no signal at all; it is not a test of each factor given that the others are real.</p>
+<p><span id="noise-screen"><strong>Noise screen.</strong></span> A factorisation with <em>K</em> factors returns <em>K</em> factors whether or not the data contain that many signals; fitted to pure noise it still returns sparse, plausible-looking factors. The screen asks, for every factor, whether the data carry more energy along the factor’s loading direction than noise could. The page shows the statistic and the threshold. A factor below the threshold is listed as <em>not passed</em>. It stays in the tables, greyed out, and should not be interpreted. The level of the screen is in the run specification (<code>screen_level</code>; 0.001 by default). The screen bounds the chance of keeping any factor when there is no signal at all; it is not a test of each factor given that the others are real.</p>
 <p><strong>Loadings.</strong> One bar per trait with a non-zero loading, strongest first.</p>
-<p><em>The scale of the loadings.</em> A fit works with every trait divided by its fit unit, a number proportional to the trait’s median standard error. On that scale the loadings of different traits can be compared, and it is the scale of every loading on these pages. The file <code>loadings.tsv</code> holds the same loadings in the units of each trait; the fit unit of each trait is in <code>traits.tsv</code> (column <code>fit_unit</code>). Hover over a bar to see both numbers.</p>
+<p><span id="fit-scale"><em>The scale of the loadings.</em></span> A fit works with every trait divided by its fit unit, a number proportional to the trait’s median standard error. On that scale the loadings of different traits can be compared, and it is the scale of every loading on these pages. The file <code>loadings.tsv</code> holds the same loadings in the units of each trait; the fit unit of each trait is in <code>traits.tsv</code> (column <code>fit_unit</code>). Hover over a bar to see both numbers.</p>
 <p><strong>Top loci.</strong> The variants with the largest absolute scores on the factor, up to the number set in the run specification (<code>top_loci</code>; 100 by default). <em>Nearest gene</em> is the protein-coding gene with the nearest transcription start site on the same chromosome. It is a label for orientation, not a claim that the variant acts through that gene. In an eQTL panel every row is the eQTL of one gene; the column is then called <em>Gene</em> and holds that gene, whichever gene lies closest to the variant.</p>
 <p><strong>Gene-set enrichment.</strong> The factor is represented by the nearest genes of its top loci. Each gene set is tested with a one-sided hypergeometric test against the nearest genes of all variants of the panel. The q-values are Benjamini-Hochberg within the factor, over all tested sets of all collections. A set is tested when at least three of its genes are among the panel’s nearest genes. For an eQTL panel the genes are those of the rows: the genes of the factor’s top eQTLs, tested against the genes of all rows of the panel. Sets that share no gene with the factor are tested and counted, and are left out of the table. Enriched sets (q below the threshold of the run, <code>max_q</code>; 0.05 by default) are highlighted. When none is enriched, the strongest few are listed for reference and the page says so. Factors that did not pass the noise screen are not tested.</p>
 </section>
@@ -784,6 +773,19 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>FLARE</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="../help/index.html">Reading results</a> · <a href="../graphs/index.html">Graphs</a> · <a href="../run/index.html">Run FLARE</a> · <a href="../about/index.html#privacy">Privacy</a> · <a href="../about/index.html#contact">Contact</a></p>
+</div>
+  </div>
+</footer>
 
 
 

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>About – FLARE</title>
+<title>Methods and data – FLARE</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../home/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -43,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2e3e6ab8a21ea7f6f625fd6ec16c7f88.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0c374b8295d5843bd52363a9cb257626.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1fe210f9563a7e2f28127eab3d3a369e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-183a2e4824bc03bec2565cf8a805ad1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -96,36 +97,24 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../atlas/index.html"> 
 <span class="menu-text">Atlas</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../viewer/index.html"> 
-<span class="menu-text">Open a report</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../project/index.html"> 
 <span class="menu-text">Project a trait</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../run/index.html"> 
-<span class="menu-text">Run FLARE</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../graphs/index.html"> 
-<span class="menu-text">Graphs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../help/index.html"> 
-<span class="menu-text">Reading results</span></a>
+    <a class="nav-link" href="../viewer/index.html"> 
+<span class="menu-text">Report viewer</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../about/index.html" aria-current="page"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about/index.html#how-to-cite"> 
+<span class="menu-text">Cite</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -145,7 +134,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">About</h1>
+<h1 class="title">Methods and data</h1>
 </div>
 
 
@@ -165,11 +154,42 @@ ul.task-list li input[type="checkbox"] {
 <section id="method" class="level2">
 <h2 class="anchored" data-anchor-id="method">Method</h2>
 <p>FLARE factorises a matrix of GWAS effect estimates, variants by traits, into sparse variant scores and sparse trait loadings. The loss weights every estimate by its standard error and removes the correlation between traits that is caused by overlapping samples. A graph built from functional annotations encourages variants with similar annotation profiles to share factors.</p>
-<p>The number of factors is chosen from the data: the count of directions that can be told apart from noise with the available sample size. It is best read as an upper limit on the resolution the data support, not as a number of biologically distinct processes.</p>
+<p>The number of factors (<em>K</em>) can be estimated from the data or specified in advance. After fitting, a <a href="../help/index.html#noise-screen">noise screen</a> identifies factors to retain for interpretation. Several factors can reflect the same biological process.</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Panel</th>
+<th>Choice of <em>K</em></th>
+<th style="text-align: right;">Fitted</th>
+<th style="text-align: right;">Passed the noise screen</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="../atlas/index.html?fit=bbj120-baselineLD&amp;tab=run">BioBank Japan</a></td>
+<td>Estimated</td>
+<td style="text-align: right;">46</td>
+<td style="text-align: right;">44</td>
+</tr>
+<tr class="even">
+<td><a href="../atlas/index.html?fit=panukbb137-baselineLD&amp;tab=run">Pan-UK Biobank</a></td>
+<td>Fixed</td>
+<td style="text-align: right;">42</td>
+<td style="text-align: right;">42</td>
+</tr>
+<tr class="odd">
+<td><a href="../atlas/index.html?fit=tenk10k-baselineLD&amp;tab=run">TenK10K</a></td>
+<td>Fixed</td>
+<td style="text-align: right;">26</td>
+<td style="text-align: right;">26</td>
+</tr>
+</tbody>
+</table>
+<p>The initial estimate of <em>K</em> for Pan-UK Biobank was 90. That fit exceeded the pipeline’s design matrix size limit. The atlas presents a separate fit with <em>K</em> fixed at 42. See <a href="../graphs/index.html">annotation graphs</a> and the <a href="../run/index.html">pipeline documentation</a> for details of the fitting procedure.</p>
 </section>
 <section id="versions" class="level2">
 <h2 class="anchored" data-anchor-id="versions">Versions</h2>
-<p>Every fit records the versions it was made with. In the atlas and in the report viewer they are in the run record of the fit: the FLARE package, the pipeline and R. A fit in the atlas is never overwritten; when a panel is fitted again, the new fit is added and becomes the one shown.</p>
+<p>The atlas uses FLARE 4.0.0. Each panel links to a run record with the fit date, package versions and run specification. Previously published fits remain available when a panel is refitted.</p>
 </section>
 <section id="data" class="level2">
 <h2 class="anchored" data-anchor-id="data">Data in the atlas</h2>
@@ -208,7 +228,10 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="how-to-cite" class="level2">
 <h2 class="anchored" data-anchor-id="how-to-cite">How to cite</h2>
-<p>The paper describing FLARE is in preparation, and its citation will be added here. Until then, cite the address of this site together with the fit you used: the panel, the version of FLARE and the date of the fit, all shown in its run record. For the data behind a panel, cite the references in the table above.</p>
+<p>The FLARE methods paper is in preparation. For now, cite this site and identify the panel, annotation graph, software version and fit date. Cite the corresponding data publications in the <a href="#data">source table</a>.</p>
+<blockquote class="blockquote">
+<p>FLARE genetic factor atlas. BioBank Japan, 120 traits, baselineLD graph. FLARE 4.0.0, fit of 7 December 2026. <a href="../atlas/index.html?fit=bbj120-baselineLD&amp;tab=run">Run record</a>.</p>
+</blockquote>
 </section>
 <section id="contact" class="level2">
 <h2 class="anchored" data-anchor-id="contact">Contact</h2>
@@ -730,6 +753,19 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>FLARE</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="../help/index.html">Reading results</a> · <a href="../graphs/index.html">Graphs</a> · <a href="../run/index.html">Run FLARE</a> · <a href="../about/index.html#privacy">Privacy</a> · <a href="../about/index.html#contact">Contact</a></p>
+</div>
+  </div>
+</footer>
 
 
 

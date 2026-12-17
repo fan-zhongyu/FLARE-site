@@ -90,7 +90,7 @@ export function searchVariants(variants, query, limit = 25) {
 // of a factor. The pages draw and rank loadings on that scale too, so that
 // two traits can be compared. A report that does not record the unit of
 // every trait is shown as written.
-function shownLoadings(model) {
+export function shownLoadings(model) {
   const units = model.loadings.rows.map((id) => {
     const trait = model.traitById.get(id);
     return trait && typeof trait.fit_unit === "number" && trait.fit_unit > 0 ? trait.fit_unit : null;

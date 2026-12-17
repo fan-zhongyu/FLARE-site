@@ -36,6 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../home/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -43,10 +44,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2e3e6ab8a21ea7f6f625fd6ec16c7f88.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0c374b8295d5843bd52363a9cb257626.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1fe210f9563a7e2f28127eab3d3a369e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-183a2e4824bc03bec2565cf8a805ad1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -96,36 +97,24 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../atlas/index.html"> 
 <span class="menu-text">Atlas</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../viewer/index.html"> 
-<span class="menu-text">Open a report</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../project/index.html" aria-current="page"> 
 <span class="menu-text">Project a trait</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../run/index.html"> 
-<span class="menu-text">Run FLARE</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../graphs/index.html"> 
-<span class="menu-text">Graphs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../help/index.html"> 
-<span class="menu-text">Reading results</span></a>
+    <a class="nav-link" href="../viewer/index.html"> 
+<span class="menu-text">Report viewer</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../about/index.html"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about/index.html#how-to-cite"> 
+<span class="menu-text">Cite</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -162,8 +151,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Projection answers one question: given the factors of an atlas fit, where does a trait that was not in the panel fall? The scores of the fit stay as they are and one set of loadings is solved for your trait, with the penalty its loadings would have had in the fit. Your file is read in your browser and is not uploaded. <a href="../help/index.html#a-projected-trait">How to read the result</a>.</p>
-<p>The page computes what <code>flare_project()</code> of the R package computes (FLARE 4.0.0, the version that made the fits of the atlas) and is tested against it. Before projecting, it estimates the extra variance of your trait, as a fit does for its own traits, and widens the standard errors accordingly.</p>
+<p>Estimate loadings for a new trait using an existing set of variant scores. Your summary statistics stay in this browser. <a href="../help/index.html#a-projected-trait">Interpreting a projection</a></p>
 <div id="flare-project" class="fx-root">
   <noscript><p class="fx-warning">The projection is computed in your browser and needs JavaScript.</p></noscript>
 </div>
@@ -173,8 +161,11 @@ ul.task-list li input[type="checkbox"] {
     { dataBase: "../data/", atlasUrl: "../atlas/index.html", exampleTrait: "../data/example/new_trait.tsv.gz" });
 </script>
 <script type="module" src="../js/page.js"></script>
-<section id="what-the-page-does-with-your-file" class="level2">
-<h2 class="anchored" data-anchor-id="what-the-page-does-with-your-file">What the page does with your file</h2>
+<section id="projection-method" class="level2">
+<h2 class="anchored" data-anchor-id="projection-method">Projection method</h2>
+<p>The calculation is tested against <code>flare_project()</code> in FLARE 4.0.0. It keeps the fitted variant scores fixed and applies the same loading penalty used for the original traits. It first estimates the extra variance of the new trait and adjusts the standard errors accordingly.</p>
+<section id="input-checks" class="level3">
+<h3 class="anchored" data-anchor-id="input-checks">Input checks</h3>
 <ol type="1">
 <li><p><strong>Columns.</strong> The page recognises a column by a name that leaves no doubt (<code>beta</code>, <code>standard_error</code>), by the documented layout of BOLT-LMM and SAIGE, or by a common convention (<code>A1</code>, <code>ALT</code> as the effect allele) that the allele frequencies then have to confirm. You see the first rows and can correct every choice. Needed: the effect and its standard error, the two alleles, and a variant name or chromosome and position. An odds ratio is not converted for you.</p></li>
 <li><p><strong>Filters.</strong> A row counts when its effect and standard error are numbers, its P-value (if given) lies between 0 and 1, its effect-allele frequency (if given) lies between 1% and 99% and its imputation quality (if given) is above 0.9. A variant the file reports more than once is left out.</p></li>
@@ -188,6 +179,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Files of several gigabytes are read as a stream and do not have to fit in memory. If your browser cannot manage, the same computation is available in R as <code>flare_project()</code> of the FLARE package.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -692,6 +684,19 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>FLARE</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="../help/index.html">Reading results</a> · <a href="../graphs/index.html">Graphs</a> · <a href="../run/index.html">Run FLARE</a> · <a href="../about/index.html#privacy">Privacy</a> · <a href="../about/index.html#contact">Contact</a></p>
+</div>
+  </div>
+</footer>
 
 
 

@@ -660,7 +660,13 @@ function end(ctx, u, scene, data, v) {
     write(ctx, s, x + widths[k] / 2, y + tall / 2 + type * 0.35, { size: type, weight: 600, align: "center", alpha: g });
     x += widths[k] + between;
   });
-  write(ctx, `${data.gwas.name} · ${data.eqtl.name} · FLARE ${data.gwas.flare_version}`, W / 2, sq ? 706 : 770,
+  // The address of the site, for whoever sees the film somewhere else.
+  const address = data.site && data.site.address;
+  if (address) {
+    write(ctx, address, W / 2, sq ? 670 : 722,
+      { size: sq ? 27 : 34, weight: 600, align: "center", alpha: out(span(u, 1.3, 2.0)) });
+  }
+  write(ctx, `${data.gwas.name} · ${data.eqtl.name} · FLARE ${data.gwas.flare_version}`, W / 2, address ? (sq ? 716 : 784) : (sq ? 706 : 770),
     { size: sq ? 18 : 24, colour: SOFT, align: "center", alpha: smooth(span(u, 1.8, 2.6)) });
 }
 

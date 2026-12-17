@@ -1,10 +1,8 @@
-// The home page: the backdrop behind the title, the film and its controls,
-// the numbers and the small pictures on the cards. All of it draws
-// home/film-data.json; the page loads nothing else and sends nothing.
+// The atlas figure uses unrounded data. The film and gallery share their
+// original, compact data asset and never need a request to another site.
+import { drawMatrix } from "./home-matrix.js";
+import { FORMATS, drawAmbient, drawFilm, drawTrack, filmSeconds, sceneAt, scenes } from "./film.js";
 
-import { FORMATS, drawAmbient, drawFilm, drawLoadings, drawPlaced, drawTrack, filmSeconds, sceneAt, scenes } from "./film.js";
-
-const get = (object, dotted) => dotted.split(".").reduce((o, k) => (o == null ? o : o[k]), object);
 const clock = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 // The film and the small pictures are drawn on canvases, and a canvas draws
@@ -47,15 +45,15 @@ function seen(element, onChange, threshold = 0.15) {
   new IntersectionObserver((entries) => entries.forEach((e) => onChange(e.isIntersecting)), { threshold }).observe(element);
 }
 
-function backdrop(canvas, data, still) {
+function backdrop(canvas, data) {
   const ctx = canvas.getContext("2d");
   let visible = true;
   let started = null;
-  const draw = (now = 0) => drawAmbient(ctx, canvas.width, canvas.height, still ? 4 : now / 1000, data);
+  const draw = (now = 0) => drawAmbient(ctx, canvas.width, canvas.height, now / 1000, data);
   sized(canvas, () => draw(performance.now()), { widest: 1920 });
-  if (still) return;
   seen(canvas, (v) => { visible = v; }, 0);
   const frame = (now) => {
+    if (canvas.parentElement.hidden) return;
     if (started === null) started = now;
     if (visible) draw(now - started);
     requestAnimationFrame(frame);
@@ -64,18 +62,23 @@ function backdrop(canvas, data, still) {
 }
 
 function player(root, data, { still, at }) {
-  const canvas = root.querySelector("canvas");
+  const canvas = root.querySelector(".fxl-film");
+  const poster = root.querySelector(".fxl-poster");
   const ctx = canvas.getContext("2d");
   const play = root.querySelector(".fxl-play");
   const bar = root.querySelector(".fxl-progress");
-  const fill = bar.firstElementChild;
   const time = root.querySelector(".fxl-clock");
-  const chips = root.querySelector(".fxl-chips");
+  const chips = root.closest("#film").querySelector(".fxl-chips");
   const list = scenes(data);
   const total = filmSeconds(data);
   // Without motion the film rests on the first factor, once it is fully drawn.
   let t = at ?? (still ? list.find((s) => s.kind === "factor").start + 6.5 : 0);
-  let playing = !still && at == null;
+  let playing = false;
+  bar.max = total;
+  if (!still && at == null) {
+    poster.hidden = false;
+    backdrop(poster.querySelector("canvas"), data);
+  }
   let visible = false;
   let last = null;
   let shown = null;
@@ -84,9 +87,16 @@ function player(root, data, { still, at }) {
     const b = document.createElement("button");
     b.type = "button";
     b.className = "fxl-chip";
-    b.textContent = s.label;
+    const stamp = document.createElement("span");
+    stamp.textContent = clock(s.start);
+    b.append(stamp, s.label);
+    b.setAttribute("aria-label", `${clock(s.start)} ${s.label}`);
     b.dataset.scene = s.id;
-    b.addEventListener("click", () => { t = s.start + (playing ? 0 : Math.min(6.5, s.seconds - 0.6)); paint(); });
+    b.addEventListener("click", () => {
+      poster.hidden = true;
+      t = s.start + (playing ? 0 : Math.min(6.5, s.seconds - 0.6));
+      paint();
+    });
     chips.append(b);
   }
 
@@ -97,14 +107,20 @@ function player(root, data, { still, at }) {
     ctx.setTransform(canvas.width / format.width, 0, 0, canvas.height / format.height, 0, 0);
     const scene = drawFilm(ctx, t, data, format.id);
     const now = sceneAt(t, data).time;
-    fill.style.width = `${(now / total) * 100}%`;
+    bar.value = now;
+    bar.setAttribute("aria-valuetext", clock(now));
     time.textContent = `${clock(now)} / ${clock(total)}`;
     if (scene.id !== shown) {
       shown = scene.id;
-      for (const b of chips.children) b.classList.toggle("fxl-chip-on", b.dataset.scene === shown);
+      for (const b of chips.children) {
+        const current = b.dataset.scene === shown;
+        b.classList.toggle("fxl-chip-on", current);
+        b.setAttribute("aria-pressed", String(current));
+      }
     }
   }
   function setPlaying(on) {
+    if (on) poster.hidden = true;
     playing = on;
     last = null;
     play.setAttribute("aria-label", on ? "Pause the film" : "Play the film");
@@ -112,9 +128,10 @@ function player(root, data, { still, at }) {
   }
   play.addEventListener("click", () => setPlaying(!playing));
   canvas.addEventListener("click", () => setPlaying(!playing));
-  bar.addEventListener("click", (event) => {
-    const box = bar.getBoundingClientRect();
-    t = Math.min(0.999, Math.max(0, (event.clientX - box.left) / box.width)) * total;
+  poster.addEventListener("click", () => { setPlaying(true); play.focus({ preventScroll: true }); });
+  bar.addEventListener("input", () => {
+    poster.hidden = true;
+    t = Math.min(total - 0.001, Number(bar.value));
     paint();
   });
 
@@ -131,40 +148,6 @@ function player(root, data, { still, at }) {
   };
   requestAnimationFrame(frame);
   return { paint, seek: (seconds) => { t = seconds; paint(); }, total };
-}
-
-function numbers(root, data, still) {
-  for (const el of root.querySelectorAll("[data-count]")) {
-    const target = Number(get(data, el.dataset.count));
-    if (!Number.isFinite(target)) continue;
-    const show = (v) => { el.textContent = Math.round(v).toLocaleString("en-US"); };
-    if (still) { show(target); continue; }
-    let done = false;
-    seen(el, (visible) => {
-      if (!visible || done) return;
-      done = true;
-      const from = performance.now();
-      const step = (now) => {
-        const p = Math.min(1, (now - from) / 1100);
-        show(target * (1 - (1 - p) ** 3));
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    }, 0.6);
-  }
-}
-
-function pictures(root, data) {
-  const draw = { loadings: drawLoadings, placed: drawPlaced };
-  for (const canvas of root.querySelectorAll("canvas[data-mini]")) {
-    const ctx = canvas.getContext("2d");
-    sized(canvas, () => {
-      ctx.setTransform(1, 0, 0, 1, 0, 0);
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      const pad = canvas.width * 0.05;
-      draw[canvas.dataset.mini](ctx, data.gwas, pad, pad, canvas.width - 2 * pad, canvas.height - 2 * pad);
-    }, { widest: 1200 });
-  }
 }
 
 // The gallery: one card per factor of a panel that has a name given on
@@ -228,10 +211,6 @@ function gallery(root, panel, still) {
   }
 }
 
-function reveals(root) {
-  for (const el of root.querySelectorAll(".fxl-reveal")) seen(el, (visible) => { if (visible) el.classList.add("fxl-in"); }, 0.12);
-}
-
 // With ?solo=1 the film alone fills the window, ?film=<seconds> holds it at
 // one moment and ?format=square asks for the square format: this is how
 // single frames and the video files are taken.
@@ -256,7 +235,12 @@ export async function initHome() {
   const at = query.has("film") && Number.isFinite(Number(query.get("film"))) ? Number(query.get("film")) : null;
   const still = (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) || query.has("still");
   if (still) document.body.classList.add("fxl-still");
-  reveals(root);
+  if (!query.has("solo")) {
+    drawMatrix(root.querySelector(".fxl-figure")).catch((error) => {
+      // The static caption and direct link to the atlas remain usable.
+      console.warn("The loading matrix is unavailable.", error);
+    });
+  }
   // A single frame or a video must not be taken with another typeface, so the
   // film alone waits longer than the page does.
   const face = typeface(query.has("solo") ? 15000 : 2000);
@@ -270,11 +254,8 @@ export async function initHome() {
     return;
   }
   if (query.has("solo")) { await face; solo(data, at, FORMATS[query.get("format")] || FORMATS.wide); return; }
-  backdrop(root.querySelector(".fxl-ambient"), data, still);     // no words in it: it need not wait
   await face;
   player(root.querySelector(".fxl-player"), data, { still, at });
-  numbers(root, data, still);
-  pictures(root, data);
   gallery(root, data.gallery, still);
   // An address that names a part of the page (#film, #factors) was followed
   // before that part was there to scroll to; go there now.

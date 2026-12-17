@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Run FLARE on your own panel – FLARE</title>
+<title>Pipeline documentation – FLARE</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -71,6 +71,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<link href="../home/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -78,10 +79,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-2e3e6ab8a21ea7f6f625fd6ec16c7f88.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0c374b8295d5843bd52363a9cb257626.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-1fe210f9563a7e2f28127eab3d3a369e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-183a2e4824bc03bec2565cf8a805ad1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -131,36 +132,24 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../index.html"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="../atlas/index.html"> 
 <span class="menu-text">Atlas</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../viewer/index.html"> 
-<span class="menu-text">Open a report</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../project/index.html"> 
 <span class="menu-text">Project a trait</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="../run/index.html" aria-current="page"> 
-<span class="menu-text">Run FLARE</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../graphs/index.html"> 
-<span class="menu-text">Graphs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="../help/index.html"> 
-<span class="menu-text">Reading results</span></a>
+    <a class="nav-link" href="../viewer/index.html"> 
+<span class="menu-text">Report viewer</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../about/index.html"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../about/index.html#how-to-cite"> 
+<span class="menu-text">Cite</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -180,7 +169,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Run FLARE on your own panel</h1>
+<h1 class="title">Pipeline documentation</h1>
 </div>
 
 
@@ -197,9 +186,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </header>
 
 
-<div class="fx-status">
-<p><strong>Status.</strong> The pipeline, <code>flare-run</code> (version 0.4.3, fitting with FLARE 4.0.0), is not released yet. It has gone from raw summary-statistics files to the report on two real panels shown in the <a href="../atlas/index.html">atlas</a>, the 120 traits of BioBank Japan and the 137 traits of Pan-UKBB (the second with the number of factors set by hand), and from a prepared table of effects to the report on a third, the TenK10K eQTL panel; it meets its own benchmark on simulated panels. The text-embedding graph and the figures of the report are not implemented. This page describes what a run does, so that a report opened on this site can be understood. Nothing can be uploaded to this site: a run happens on your own computer or cluster.</p>
-</div>
+<p><code>flare-run</code> processes GWAS summary statistics on a local computer or cluster. This guide describes version 0.4.3 with FLARE 4.0.0. A public installer is not yet available. <a href="../viewer/index.html?example=1">Open an example report</a>.</p>
+<p>The BioBank Japan and Pan-UK Biobank fits start from summary-statistics files. The TenK10K analysis starts at stage 6 with a prepared table of eQTL effects and standard errors.</p>
 <section id="what-a-run-does" class="level2">
 <h2 class="anchored" data-anchor-id="what-a-run-does">What a run does</h2>
 <p><code>flare-run</code> reads a run specification, a short YAML file, goes through ten fixed stages and writes a report bundle. The same specification and the same inputs give the same report.</p>
@@ -220,7 +208,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="odd">
 <td>1 to 5: intake, LD score regression, trait selection, variant selection, sampling covariance</td>
 <td>Reads the summary-statistics files and prepares the table that is fitted</td>
-<td>Yes (run on one real panel so far)</td>
+<td>BioBank Japan and Pan-UK Biobank</td>
 </tr>
 <tr class="even">
 <td>6 bundle</td>
@@ -245,7 +233,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <tr class="even">
 <td>10 report</td>
 <td>Writes the report bundle</td>
-<td>Tables yes, figures no</td>
+<td>Tables, HTML report and figures (PDF and PNG)</td>
 </tr>
 </tbody>
 </table>
@@ -336,7 +324,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="with-an-ai-assistant" class="level2">
 <h2 class="anchored" data-anchor-id="with-an-ai-assistant">With an AI assistant</h2>
-<p>A skill that lets an AI coding assistant drive this pipeline through a fixed set of tools is being prepared. The division of labour stays the same with or without it: every number in a report comes from the pipeline, and what an assistant says beyond the report is not a result.</p>
+<p>The local command-line assistant, <code>flare-chat</code>, can inspect reports and call pipeline tools. Numerical results come from the fitted report. Check any proposed biological interpretation against the source tables and relevant literature. The website has no active chat service.</p>
 </section>
 <section id="hosted-runs" class="level2">
 <h2 class="anchored" data-anchor-id="hosted-runs">Hosted runs</h2>
@@ -848,6 +836,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>FLARE</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="../help/index.html">Reading results</a> · <a href="../graphs/index.html">Graphs</a> · <a href="../run/index.html">Run FLARE</a> · <a href="../about/index.html#privacy">Privacy</a> · <a href="../about/index.html#contact">Contact</a></p>
+</div>
+  </div>
+</footer>
 
 
 

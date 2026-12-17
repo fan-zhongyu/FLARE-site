@@ -110,8 +110,8 @@ export function barChart(items, { labelWidth = 240, barWidth = 300, valueWidth =
     const open = d.action ? `<g class="fx-click" role="link" tabindex="0"${attrs(d.action)}>` : "<g>";
     return `${open}${title}${label}${bar}${value}</g>`;
   }).join("");
-  return `<svg class="fx-chart" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img">` +
-    `<line x1="${zero}" y1="0" x2="${zero}" y2="${height}" class="fx-axis"></line>${rows}</svg>`;
+  return `<div class="fx-scroll"><svg class="fx-chart" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img">` +
+    `<line x1="${zero}" y1="0" x2="${zero}" y2="${height}" class="fx-axis"></line>${rows}</svg></div>`;
 }
 
 // How strongly a cell of the heat map is coloured, between 0 and 1. The two
@@ -612,7 +612,7 @@ export function renderExplorer(ctx) {
   // The left column is a div, not an aside: Quarto's themes treat every aside as a
   // margin note, grey it and pin it to the page's outer column.
   return `${banner}<div class="fx-explorer">` +
-    `<div class="fx-side">${selectors(ctx, nouns)}${cards(model, nouns)}${reliabilityLine(model)}${sideTables(ctx, nouns)}</div>` +
+    `<div class="fx-side">${selectors(ctx, nouns)}${cards(model, nouns)}${reliabilityLine(model)}<div class="fx-side-tables">${sideTables(ctx, nouns)}</div></div>` +
     `<section class="fx-main">${tabBar(state, nouns)}<div class="fx-panel" role="tabpanel">${body}</div></section>` +
     `</div>`;
 }

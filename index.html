@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Explore genetic factors estimated from BioBank Japan, Pan-UK Biobank and TenK10K summary statistics.">
 
 <title>FLARE</title>
 <style>
@@ -36,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./home/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -43,10 +45,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-2e3e6ab8a21ea7f6f625fd6ec16c7f88.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-0c374b8295d5843bd52363a9cb257626.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1fe210f9563a7e2f28127eab3d3a369e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-183a2e4824bc03bec2565cf8a805ad1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -96,36 +98,24 @@ ul.task-list li input[type="checkbox"] {
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
-    <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Home</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./atlas/index.html"> 
 <span class="menu-text">Atlas</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./viewer/index.html"> 
-<span class="menu-text">Open a report</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./project/index.html"> 
 <span class="menu-text">Project a trait</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./run/index.html"> 
-<span class="menu-text">Run FLARE</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./graphs/index.html"> 
-<span class="menu-text">Graphs</span></a>
-  </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./help/index.html"> 
-<span class="menu-text">Reading results</span></a>
+    <a class="nav-link" href="./viewer/index.html"> 
+<span class="menu-text">Report viewer</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./about/index.html"> 
-<span class="menu-text">About</span></a>
+<span class="menu-text">Methods</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about/index.html#how-to-cite"> 
+<span class="menu-text">Cite</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -145,101 +135,89 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="home/landing.css">
-<div class="fxl">
+<div class="fxl" role="main">
+  <header class="fxl-intro">
+    <h1>Genetic factors across traits and cell types</h1>
+    <p>FLARE uses a graph of functional annotations to estimate trait loadings and variant scores from GWAS and eQTL summary statistics.</p>
+  </header>
 
-<section class="fxl-hero">
-  <canvas class="fxl-ambient" aria-hidden="true"></canvas>
-  <div class="fxl-hero-inner">
-    <p class="fxl-kicker">Graph-guided factors for GWAS summary statistics</p>
-    <h1 class="fxl-title">FLARE</h1>
-    <p class="fxl-tagline">Shared factors behind many traits <span>from GWAS summary statistics</span></p>
-    <div class="fxl-actions">
-      <a class="fxl-btn fxl-btn-main" href="atlas/index.html">Browse the atlas</a>
-      <a class="fxl-btn" href="project/index.html">Project a trait</a>
-      <a class="fxl-btn" href="run/index.html">Run your own panel</a>
-      <a class="fx-button fxl-btn fxl-btn-quiet" href="viewer/index.html?example=1">Try it with example data</a>
+  <div class="fxl-atlas">
+    <section class="fxl-studies" aria-labelledby="studies">
+      <h2 id="studies">Study panels</h2>
+      <a href="atlas/index.html?fit=bbj120-baselineLD">
+        <strong>BioBank Japan</strong>
+        <span><span data-count="gwas.traits">120</span> traits · <span data-count="gwas.variants">6,751</span> variants</span>
+        <small><span data-count="gwas.factors">44</span>/46 passed the noise screen · <i>K</i> estimated</small>
+      </a>
+      <a href="atlas/index.html?fit=panukbb137-baselineLD">
+        <strong>Pan-UK Biobank</strong>
+        <span><span data-count="gallery.traits">137</span> traits · 45,699 variants</span>
+        <small><span data-count="gallery.factors.length">42</span>/42 passed the noise screen · <i>K</i> fixed</small>
+      </a>
+      <a href="atlas/index.html?fit=tenk10k-baselineLD">
+        <strong>TenK10K</strong>
+        <span><span data-count="eqtl.traits">28</span> cell types · <span data-count="eqtl.variants">9,370</span> cis-eQTLs</span>
+        <small><span data-count="eqtl.factors">26</span>/26 passed the noise screen · <i>K</i> fixed</small>
+      </a>
+    </section>
+
+    <figure class="fxl-figure figure" aria-labelledby="matrix-title">
+      <h2 id="matrix-title">BioBank Japan <span>Selected trait loadings</span></h2>
+      <div data-matrix="">
+        <p class="fxl-fallback"><a href="atlas/index.html?fit=bbj120-baselineLD">View the complete loading matrix in the atlas</a></p>
+      </div>
+      <div class="fxl-key" hidden="">
+        <span data-readout="">Labels at |loading| ≥ 0.30</span>
+        <span class="fxl-scale">−0.9 <i aria-hidden="true"></i> +0.9</span>
+        <a href="help/index.html#fit-scale">Fit scale</a>
+      </div>
+      <figcaption aria-live="polite" aria-atomic="true">
+        <a data-factor-link="" href="atlas/index.html?fit=bbj120-baselineLD&amp;factor=8&amp;tab=factor">F8 · LDL cholesterol</a>
+        <p data-description="">LDL cholesterol, total cholesterol and statin use account for 99% of the sum of squared loadings on F8. The leading variant is rs7412 in <i>APOE</i>.</p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <nav class="fxl-meta" aria-label="Atlas resources">
+    <span>FLARE 4.0.0 · December 2026</span>
+    <a href="about/index.html#data">Data sources</a>
+    <a href="viewer/index.html?example=1" data-example-report="">Example report</a>
+    <a href="#film" class="fxl-watch">Watch the film</a>
+  </nav>
+
+  <section class="fxl-section" id="film" aria-labelledby="film-title">
+    <header>
+      <h2 id="film-title">FLARE in one minute</h2>
+      <p>The film follows factors 8, 6 and 17 in BioBank Japan and compares 28 blood cell types in TenK10K.</p>
+    </header>
+    <div class="fxl-player">
+      <div class="fxl-stage">
+        <canvas class="fxl-film" width="1920" height="1080" role="img" aria-label="Animation of the two fitted panels, the graph of functional annotations and the projection of a new trait."></canvas>
+        <button type="button" class="fxl-poster" aria-label="Play the film from the start" hidden="">
+          <canvas class="fxl-ambient" aria-hidden="true"></canvas>
+          <span>FLARE</span>
+        </button>
+      </div>
+      <div class="fxl-controls">
+        <button type="button" class="fxl-play" aria-label="Play the film"></button>
+        <input type="range" class="fxl-progress" aria-label="Film position" min="0" value="0" step="0.1">
+        <span class="fxl-clock"></span>
+      </div>
     </div>
-  </div>
-  <a class="fxl-down" href="#film">The film</a>
-</section>
-
-<section class="fxl-section" id="film">
-  <header class="fxl-head fxl-reveal">
-    <p class="fxl-over">One minute</p>
-    <h2>What a fit looks like</h2>
-    <p>A minute through two fits of the atlas: BioBank Japan with 120 traits, and the TenK10K single-cell eQTL panel with 28 blood cell types. Every number on screen is read from their tables.</p>
-  </header>
-  <div class="fxl-player fxl-reveal">
-    <canvas width="1920" height="1080" role="img" aria-label="Animation of two fits: the loadings of 120 traits on 44 factors, three factors with their leading traits and loci, the graph that guides the fit, the loadings of 28 blood cell types on 26 factors, and one trait placed on the factors."></canvas>
-    <div class="fxl-controls">
-      <button type="button" class="fxl-play" aria-label="Pause the film"></button>
-      <div class="fxl-progress"><div></div></div>
-      <span class="fxl-clock"></span>
+    <div class="fxl-contents">
+      <div class="fxl-chips" role="group" aria-label="Film chapters"></div>
+      <a href="atlas/index.html?fit=bbj120-baselineLD">All 44 retained BioBank Japan factors ↗</a>
     </div>
-    <div class="fxl-chips"></div>
-  </div>
-  <p class="fxl-note">The film looks closely at factors 8, 6 and 17 of the BioBank Japan fit. All 44 are in the <a href="atlas/index.html?fit=bbj120-baselineLD">atlas</a>.</p>
-</section>
+  </section>
 
-<section class="fxl-section fxl-numbers">
-  <div class="fxl-number fxl-reveal"><b data-count="gwas.traits">120</b><span>traits of BioBank Japan</span></div>
-  <div class="fxl-number fxl-reveal"><b data-count="gwas.factors">44</b><span>factors</span></div>
-  <div class="fxl-number fxl-reveal"><b data-count="gwas.variants">6,751</b><span>variants in the panel</span></div>
-  <div class="fxl-number fxl-reveal"><b data-count="gwas.graph.edges">25,460</b><span>edges in the graph</span></div>
-  <div class="fxl-number fxl-other fxl-reveal"><b data-count="eqtl.traits">28</b><span>blood cell types of TenK10K</span></div>
-  <div class="fxl-number fxl-other fxl-reveal"><b data-count="eqtl.factors">26</b><span>factors</span></div>
-</section>
-
-<section class="fxl-section fxl-gallery" id="factors">
-  <header class="fxl-head fxl-reveal">
-    <p class="fxl-over">From the atlas</p>
-    <h2>The factors of one panel</h2>
-    <p>The <span data-count="gallery.factors.length">42</span> factors of the Pan-UKBB panel, <span data-count="gallery.traits">137</span> traits of European ancestry. Each card shows the scores of a factor along the genome, the name it was given on review and its three leading traits. Choose one to open it in the atlas.</p>
-  </header>
-  <div class="fxl-factors" data-gallery=""></div>
-  <div class="fxl-factors-more"><button type="button" class="fxl-more" data-gallery-more="" aria-expanded="false">Show all factors</button></div>
-</section>
-
-<section class="fxl-section">
-  <header class="fxl-head fxl-reveal">
-    <p class="fxl-over">How it works</p>
-    <h2>From a table of summary statistics to factors</h2>
-  </header>
-  <ol class="fxl-steps">
-    <li class="fxl-reveal"><h3>A table, variants by traits</h3><p>FLARE reads a table of GWAS summary statistics, variants by traits, and describes it with a small number of factors.</p></li>
-    <li class="fxl-reveal"><h3>Loadings and scores, mostly zero</h3><p>A factor has a loading for every trait and a score for every variant, and most of these are exactly zero, so each factor names a group of traits together with the variants behind it.</p></li>
-    <li class="fxl-reveal"><h3>Guided by a graph</h3><p>The fit is guided by a graph that connects variants with similar functional annotation. The same method reads other tables of that shape, such as eQTL effects by cell type.</p></li>
-  </ol>
-</section>
-
-<section class="fxl-section">
-  <header class="fxl-head fxl-reveal">
-    <p class="fxl-over">Use it</p>
-    <h2>Start here</h2>
-  </header>
-  <div class="fxl-cards">
-    <a class="fxl-card fxl-reveal" href="atlas/index.html">
-      <div class="fxl-card-picture"><canvas data-mini="loadings" aria-hidden="true"></canvas></div>
-      <div class="fxl-card-text"><h3>Browse the atlas</h3><p>Fits of public panels: which traits share a factor, which variants carry it, and which gene sets it is enriched for.</p><span class="fxl-card-go">Open the atlas</span></div>
-    </a>
-    <a class="fxl-card fxl-reveal" href="project/index.html">
-      <div class="fxl-card-picture"><canvas data-mini="placed" aria-hidden="true"></canvas></div>
-      <div class="fxl-card-text"><h3>Project a trait</h3><p>Place a trait of your own on the factors of an atlas fit, in your browser: on the Pan-UKBB panel (European ancestry), the BioBank Japan panel (East Asian ancestry) or the simulated example.</p><span class="fxl-card-go">Project a trait</span></div>
-    </a>
-    <a class="fxl-card fxl-reveal" href="run/index.html">
-      <div class="fxl-card-picture"><ol class="fxl-pipe"><li>summary statistics</li><li>panel</li><li>graph</li><li>fit</li><li>report</li></ol></div>
-      <div class="fxl-card-text"><h3>Run your own panel</h3><p>Run FLARE on your own set of traits, then open the report on this site.</p><span class="fxl-card-go">How to run it</span></div>
-    </a>
-  </div>
-</section>
-
-<section class="fxl-section fxl-close">
-  <div class="fxl-status fxl-reveal">
-    <p><strong>This site is being built.</strong> The atlas holds three real panels, Pan-UKBB with 137 traits, BioBank Japan with 120 traits and the TenK10K single-cell eQTL panel with 28 blood cell types, and one simulated example. A new trait can be projected onto the Pan-UKBB panel, the BioBank Japan panel or the example.</p>
-  </div>
-  <p class="fxl-small">No account is needed. The site sets no tracking cookies, and a file you open here is read by your browser and is not sent anywhere (<a href="about/index.html#privacy">privacy</a>). New to these pages? Start with <a href="help/index.html">how to read the results</a>.</p>
-</section>
-
+  <section class="fxl-section fxl-gallery" id="factors" aria-labelledby="gallery-title">
+    <header>
+      <h2 id="gallery-title">Pan-UK Biobank factors</h2>
+      <p>Each plot shows variant scores across the genome and the three traits with the largest absolute loadings. Select a factor to inspect its loci, loadings and gene set enrichment.</p>
+    </header>
+    <div class="fxl-factors" data-gallery="" id="factor-list"></div>
+    <button type="button" class="fxl-more" data-gallery-more="" aria-expanded="false" aria-controls="factor-list">Show all factors</button>
+  </section>
 </div>
 <script type="module" src="js/landing.js"></script>
 <script type="module" src="js/page.js"></script>
@@ -748,6 +726,19 @@ ul.task-list li input[type="checkbox"] {
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>FLARE</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p><a href="./help/index.html">Reading results</a> · <a href="./graphs/index.html">Graphs</a> · <a href="./run/index.html">Run FLARE</a> · <a href="./about/index.html#privacy">Privacy</a> · <a href="./about/index.html#contact">Contact</a></p>
+</div>
+  </div>
+</footer>
 
 
 

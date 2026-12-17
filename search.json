@@ -2,49 +2,49 @@
   {
     "objectID": "about/index.html",
     "href": "about/index.html",
-    "title": "About",
+    "title": "Methods and data",
     "section": "",
-    "text": "FLARE factorises a matrix of GWAS effect estimates, variants by traits, into sparse variant scores and sparse trait loadings. The loss weights every estimate by its standard error and removes the correlation between traits that is caused by overlapping samples. A graph built from functional annotations encourages variants with similar annotation profiles to share factors.\nThe number of factors is chosen from the data: the count of directions that can be told apart from noise with the available sample size. It is best read as an upper limit on the resolution the data support, not as a number of biologically distinct processes."
+    "text": "FLARE factorises a matrix of GWAS effect estimates, variants by traits, into sparse variant scores and sparse trait loadings. The loss weights every estimate by its standard error and removes the correlation between traits that is caused by overlapping samples. A graph built from functional annotations encourages variants with similar annotation profiles to share factors.\nThe number of factors (K) can be estimated from the data or specified in advance. After fitting, a noise screen identifies factors to retain for interpretation. Several factors can reflect the same biological process.\n\n\n\nPanel\nChoice of K\nFitted\nPassed the noise screen\n\n\n\n\nBioBank Japan\nEstimated\n46\n44\n\n\nPan-UK Biobank\nFixed\n42\n42\n\n\nTenK10K\nFixed\n26\n26\n\n\n\nThe initial estimate of K for Pan-UK Biobank was 90. That fit exceeded the pipeline’s design matrix size limit. The atlas presents a separate fit with K fixed at 42. See annotation graphs and the pipeline documentation for details of the fitting procedure."
   },
   {
     "objectID": "about/index.html#method",
     "href": "about/index.html#method",
-    "title": "About",
+    "title": "Methods and data",
     "section": "",
-    "text": "FLARE factorises a matrix of GWAS effect estimates, variants by traits, into sparse variant scores and sparse trait loadings. The loss weights every estimate by its standard error and removes the correlation between traits that is caused by overlapping samples. A graph built from functional annotations encourages variants with similar annotation profiles to share factors.\nThe number of factors is chosen from the data: the count of directions that can be told apart from noise with the available sample size. It is best read as an upper limit on the resolution the data support, not as a number of biologically distinct processes."
+    "text": "FLARE factorises a matrix of GWAS effect estimates, variants by traits, into sparse variant scores and sparse trait loadings. The loss weights every estimate by its standard error and removes the correlation between traits that is caused by overlapping samples. A graph built from functional annotations encourages variants with similar annotation profiles to share factors.\nThe number of factors (K) can be estimated from the data or specified in advance. After fitting, a noise screen identifies factors to retain for interpretation. Several factors can reflect the same biological process.\n\n\n\nPanel\nChoice of K\nFitted\nPassed the noise screen\n\n\n\n\nBioBank Japan\nEstimated\n46\n44\n\n\nPan-UK Biobank\nFixed\n42\n42\n\n\nTenK10K\nFixed\n26\n26\n\n\n\nThe initial estimate of K for Pan-UK Biobank was 90. That fit exceeded the pipeline’s design matrix size limit. The atlas presents a separate fit with K fixed at 42. See annotation graphs and the pipeline documentation for details of the fitting procedure."
   },
   {
     "objectID": "about/index.html#versions",
     "href": "about/index.html#versions",
-    "title": "About",
+    "title": "Methods and data",
     "section": "Versions",
-    "text": "Versions\nEvery fit records the versions it was made with. In the atlas and in the report viewer they are in the run record of the fit: the FLARE package, the pipeline and R. A fit in the atlas is never overwritten; when a panel is fitted again, the new fit is added and becomes the one shown."
+    "text": "Versions\nThe atlas uses FLARE 4.0.0. Each panel links to a run record with the fit date, package versions and run specification. Previously published fits remain available when a panel is refitted."
   },
   {
     "objectID": "about/index.html#data",
     "href": "about/index.html#data",
-    "title": "About",
+    "title": "Methods and data",
     "section": "Data in the atlas",
     "text": "Data in the atlas\nThe atlas shows fits of public summary statistics. The fits were made for this site from the files below. The groups that released the files did not take part in the fits.\n\n\n\nPanel\nSummary statistics\nTerms of the files\nReference\n\n\n\n\nPan-UKBB, 137 traits\nEuropean-ancestry results of the Pan-UK Biobank project, which analysed data of UK Biobank\nCC BY 4.0; use is also bound by the terms of UK Biobank\nKarczewski et al., Nature Genetics 57, 2408–2417 (2025)\n\n\nBioBank Japan, 120 traits\nNBDC Human Database, research IDs hum0197 (101 traits) and hum0014 (19 traits)\nUnrestricted-access data under the NBDC Guidelines for Human Data Sharing\nSakaue et al., Nature Genetics 53, 1415–1424 (2021); Kanai et al., Nature Genetics 50, 390–400 (2018)\n\n\nTenK10K single-cell eQTL, 28 cell types\ncis-eQTL results of the first phase of TenK10K, doi:10.5281/zenodo.18221260\nCC BY 4.0\nCuomo et al., Nature 659, 417–428 (2026)\n\n\n\nThe gene sets of the enrichment tables are those of the Gene Ontology and of Reactome. The annotations behind the graph are described on the Graphs page. The simulated example contains no real data."
   },
   {
     "objectID": "about/index.html#how-to-cite",
     "href": "about/index.html#how-to-cite",
-    "title": "About",
+    "title": "Methods and data",
     "section": "How to cite",
-    "text": "How to cite\nThe paper describing FLARE is in preparation, and its citation will be added here. Until then, cite the address of this site together with the fit you used: the panel, the version of FLARE and the date of the fit, all shown in its run record. For the data behind a panel, cite the references in the table above."
+    "text": "How to cite\nThe FLARE methods paper is in preparation. For now, cite this site and identify the panel, annotation graph, software version and fit date. Cite the corresponding data publications in the source table.\n\nFLARE genetic factor atlas. BioBank Japan, 120 traits, baselineLD graph. FLARE 4.0.0, fit of 7 December 2026. Run record."
   },
   {
     "objectID": "about/index.html#contact",
     "href": "about/index.html#contact",
-    "title": "About",
+    "title": "Methods and data",
     "section": "Contact",
     "text": "Contact\nQuestions and reports of problems go to the issue tracker of the site."
   },
   {
     "objectID": "about/index.html#privacy",
     "href": "about/index.html#privacy",
-    "title": "About",
+    "title": "Methods and data",
     "section": "Privacy",
     "text": "Privacy\n\nNo uploads. The site is a set of static pages. The atlas shows fits of public data. The report viewer reads the file you choose in your own browser, and the file is not sent anywhere.\nNo account. Nothing on the site needs a login.\nNo tracking. The site sets no tracking cookies and loads no third-party analytics.\nSummary statistics only. FLARE works on summary statistics. Do not use individual-level genotype or phenotype data with any part of it.\n\nHosted runs and a chat about results are planned for a later phase. They need a server, and this section will state what is kept and for how long before either is switched on."
   },
@@ -95,75 +95,75 @@
     "href": "project/index.html",
     "title": "Project a trait",
     "section": "",
-    "text": "Projection answers one question: given the factors of an atlas fit, where does a trait that was not in the panel fall? The scores of the fit stay as they are and one set of loadings is solved for your trait, with the penalty its loadings would have had in the fit. Your file is read in your browser and is not uploaded. How to read the result.\nThe page computes what flare_project() of the R package computes (FLARE 4.0.0, the version that made the fits of the atlas) and is tested against it. Before projecting, it estimates the extra variance of your trait, as a fit does for its own traits, and widens the standard errors accordingly."
+    "text": "Estimate loadings for a new trait using an existing set of variant scores. Your summary statistics stay in this browser. Interpreting a projection"
   },
   {
-    "objectID": "project/index.html#what-the-page-does-with-your-file",
-    "href": "project/index.html#what-the-page-does-with-your-file",
+    "objectID": "project/index.html#projection-method",
+    "href": "project/index.html#projection-method",
     "title": "Project a trait",
-    "section": "What the page does with your file",
-    "text": "What the page does with your file\n\nColumns. The page recognises a column by a name that leaves no doubt (beta, standard_error), by the documented layout of BOLT-LMM and SAIGE, or by a common convention (A1, ALT as the effect allele) that the allele frequencies then have to confirm. You see the first rows and can correct every choice. Needed: the effect and its standard error, the two alleles, and a variant name or chromosome and position. An odds ratio is not converted for you.\nFilters. A row counts when its effect and standard error are numbers, its P-value (if given) lies between 0 and 1, its effect-allele frequency (if given) lies between 1% and 99% and its imputation quality (if given) is above 0.9. A variant the file reports more than once is left out.\nGenome build. The positions are compared with those of the fit in GRCh37 and in GRCh38. If they do not clearly fit one build, the page asks.\nCoverage. At least 80% of the variants the projection can use must carry an estimate of your trait. Variants without one are left out; nothing is imputed. Variants of the fit with the alleles A/T or C/G are never used, because their strand cannot be told from a file.\nEffect allele and ancestry. The allele frequencies of the file are compared with those of the panel. If they run the other way, the page asks which allele the effects are counted for. If they agree too little (correlation below 0.9), the file is taken to come from another ancestry and is not projected. Where frequencies cannot settle a question, the page asks you.\nOne question no file answers: whether your trait shares samples with the cohort of the panel. If it does, the result says what that means.\nExtra variance of your trait. Variants act on a trait in ways the shared factors do not carry. A fit of FLARE 4.0.0 allows every trait a variance for such effects and widens its standard errors by it. For your trait the page measures what its Z-scores leave after a regression on the scores of the fit; what exceeds sampling noise is the extra variance, and the standard errors are multiplied by the square root of one plus it. The result names both numbers.\n\nThe result gives the loadings of your trait with jackknife standard errors, a statement whether the trait falls on the factors (1,000 permutations), the panel traits that load the same way, and a link from each factor to its page in the atlas. It can be downloaded as a table and as a one-page report. Reloading the page clears everything; a projection has no address to bookmark.\nFiles of several gigabytes are read as a stream and do not have to fit in memory. If your browser cannot manage, the same computation is available in R as flare_project() of the FLARE package."
+    "section": "Projection method",
+    "text": "Projection method\nThe calculation is tested against flare_project() in FLARE 4.0.0. It keeps the fitted variant scores fixed and applies the same loading penalty used for the original traits. It first estimates the extra variance of the new trait and adjusts the standard errors accordingly.\n\nInput checks\n\nColumns. The page recognises a column by a name that leaves no doubt (beta, standard_error), by the documented layout of BOLT-LMM and SAIGE, or by a common convention (A1, ALT as the effect allele) that the allele frequencies then have to confirm. You see the first rows and can correct every choice. Needed: the effect and its standard error, the two alleles, and a variant name or chromosome and position. An odds ratio is not converted for you.\nFilters. A row counts when its effect and standard error are numbers, its P-value (if given) lies between 0 and 1, its effect-allele frequency (if given) lies between 1% and 99% and its imputation quality (if given) is above 0.9. A variant the file reports more than once is left out.\nGenome build. The positions are compared with those of the fit in GRCh37 and in GRCh38. If they do not clearly fit one build, the page asks.\nCoverage. At least 80% of the variants the projection can use must carry an estimate of your trait. Variants without one are left out; nothing is imputed. Variants of the fit with the alleles A/T or C/G are never used, because their strand cannot be told from a file.\nEffect allele and ancestry. The allele frequencies of the file are compared with those of the panel. If they run the other way, the page asks which allele the effects are counted for. If they agree too little (correlation below 0.9), the file is taken to come from another ancestry and is not projected. Where frequencies cannot settle a question, the page asks you.\nOne question no file answers: whether your trait shares samples with the cohort of the panel. If it does, the result says what that means.\nExtra variance of your trait. Variants act on a trait in ways the shared factors do not carry. A fit of FLARE 4.0.0 allows every trait a variance for such effects and widens its standard errors by it. For your trait the page measures what its Z-scores leave after a regression on the scores of the fit; what exceeds sampling noise is the extra variance, and the standard errors are multiplied by the square root of one plus it. The result names both numbers.\n\nThe result gives the loadings of your trait with jackknife standard errors, a statement whether the trait falls on the factors (1,000 permutations), the panel traits that load the same way, and a link from each factor to its page in the atlas. It can be downloaded as a table and as a one-page report. Reloading the page clears everything; a projection has no address to bookmark.\nFiles of several gigabytes are read as a stream and do not have to fit in memory. If your browser cannot manage, the same computation is available in R as flare_project() of the FLARE package."
   },
   {
     "objectID": "atlas/index.html",
     "href": "atlas/index.html",
     "title": "Atlas",
     "section": "",
-    "text": "Fits of public panels, each made with one of the provided graphs. Choose a panel, a graph and a factor on the left. Every view has its own address, so it can be bookmarked and sent to someone else. How to read these pages. Where the data come from.\n\n  The atlas is drawn in your browser and needs JavaScript."
+    "text": "Explore fitted factors by panel, annotation graph and trait. Reading results · Data sources\n\n  The atlas is drawn in your browser and needs JavaScript."
   },
   {
     "objectID": "viewer/index.html",
     "href": "viewer/index.html",
     "title": "Open a report",
     "section": "",
-    "text": "A run of the FLARE pipeline ends with a report bundle: a folder report/ with the tables of the fit, a manifest and the record of the run. Open one here to see it laid out like the atlas. You can also send the zipped report to a collaborator, who opens it on this page without installing anything.\n\n  The viewer reads the report in your browser and needs JavaScript.\n\n\n\n\nMaking the zip\nIn the folder of the run:\nzip -r report.zip report\nThe viewer reads manifest.json, status.json, run_spec.yaml and the tables in tables/. If the record of the run says that the fit did not converge or that the run did not finish, no factors are shown, only the record. How to read a report."
+    "text": "Open a FLARE report folder or ZIP file to explore its factors, traits and loci. The viewer reads your files locally in this browser. Reading results\n\n  The viewer reads the report in your browser and needs JavaScript.\n\n\n\n\nMaking the zip\nIn the folder of the run:\nzip -r report.zip report\nThe viewer reads manifest.json, status.json, run_spec.yaml and the tables in tables/. If the record of the run says that the fit did not converge or that the run did not finish, no factors are shown, only the record. How to read a report."
   },
   {
     "objectID": "run/index.html",
     "href": "run/index.html",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "",
-    "text": "Status. The pipeline, flare-run (version 0.4.3, fitting with FLARE 4.0.0), is not released yet. It has gone from raw summary-statistics files to the report on two real panels shown in the atlas, the 120 traits of BioBank Japan and the 137 traits of Pan-UKBB (the second with the number of factors set by hand), and from a prepared table of effects to the report on a third, the TenK10K eQTL panel; it meets its own benchmark on simulated panels. The text-embedding graph and the figures of the report are not implemented. This page describes what a run does, so that a report opened on this site can be understood. Nothing can be uploaded to this site: a run happens on your own computer or cluster."
+    "text": "flare-run processes GWAS summary statistics on a local computer or cluster. This guide describes version 0.4.3 with FLARE 4.0.0. A public installer is not yet available. Open an example report.\nThe BioBank Japan and Pan-UK Biobank fits start from summary-statistics files. The TenK10K analysis starts at stage 6 with a prepared table of eQTL effects and standard errors."
   },
   {
     "objectID": "run/index.html#what-a-run-does",
     "href": "run/index.html#what-a-run-does",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "What a run does",
-    "text": "What a run does\nflare-run reads a run specification, a short YAML file, goes through ten fixed stages and writes a report bundle. The same specification and the same inputs give the same report.\n\n\n\n\n\n\n\n\nStage\nWhat happens\nAvailable now\n\n\n\n\n1 to 5: intake, LD score regression, trait selection, variant selection, sampling covariance\nReads the summary-statistics files and prepares the table that is fitted\nYes (run on one real panel so far)\n\n\n6 bundle\nChecks the table of effects and standard errors\nYes (a prepared bundle enters here)\n\n\n7 graph\nBuilds the graph over the variants of the panel, or reads yours, and checks it\nbaselineLD and your own graph\n\n\n8 fit\nEstimates the extra variance of every trait, then fits FLARE. The number of factors is chosen from the data unless you fix it\nYes\n\n\n9 validate\nNoise screen of the factors; gene-set enrichment of the factors that pass\nYes\n\n\n10 report\nWrites the report bundle\nTables yes, figures no\n\n\n\nThree rules hold for every run.\n\nEvery fit uses a graph. There is no option to fit without one; see Graphs.\nThe pipeline does not guess. When it meets something it cannot decide, it stops and writes its questions to questions.json. One example: a few standard errors that are more than ten times smaller than both the rest of their trait and the rest of their variant, which usually means a damaged file. You answer in the run specification and run again.\nNo report without convergence. If the fit does not converge, the run ends with a diagnostics folder and no report bundle."
+    "text": "What a run does\nflare-run reads a run specification, a short YAML file, goes through ten fixed stages and writes a report bundle. The same specification and the same inputs give the same report.\n\n\n\n\n\n\n\n\nStage\nWhat happens\nAvailable now\n\n\n\n\n1 to 5: intake, LD score regression, trait selection, variant selection, sampling covariance\nReads the summary-statistics files and prepares the table that is fitted\nBioBank Japan and Pan-UK Biobank\n\n\n6 bundle\nChecks the table of effects and standard errors\nYes (a prepared bundle enters here)\n\n\n7 graph\nBuilds the graph over the variants of the panel, or reads yours, and checks it\nbaselineLD and your own graph\n\n\n8 fit\nEstimates the extra variance of every trait, then fits FLARE. The number of factors is chosen from the data unless you fix it\nYes\n\n\n9 validate\nNoise screen of the factors; gene-set enrichment of the factors that pass\nYes\n\n\n10 report\nWrites the report bundle\nTables, HTML report and figures (PDF and PNG)\n\n\n\nThree rules hold for every run.\n\nEvery fit uses a graph. There is no option to fit without one; see Graphs.\nThe pipeline does not guess. When it meets something it cannot decide, it stops and writes its questions to questions.json. One example: a few standard errors that are more than ten times smaller than both the rest of their trait and the rest of their variant, which usually means a damaged file. You answer in the run specification and run again.\nNo report without convergence. If the fit does not converge, the run ends with a diagnostics folder and no report bundle."
   },
   {
     "objectID": "run/index.html#commands",
     "href": "run/index.html#commands",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "Commands",
     "text": "Commands\nflare-run check spec.yaml\nchecks the run specification and that the files it names exist.\nflare-run plan spec.yaml\nlists the ten stages: which are skipped, which are cached, which will run.\nflare-run run spec.yaml\nruns the stages. check and plan are light; run does the fit and belongs in a batch job on a cluster.\n\n\n\n\n\n\n\nExit code\nMeaning\n\n\n\n\n0\nFinished; the report bundle is written\n\n\n1\nThe run specification itself is wrong\n\n\n2\nThe pipeline needs an answer; see questions.json in the run folder\n\n\n3\nA stage failed, which includes a fit that did not converge; no report bundle, only diagnostics"
   },
   {
     "objectID": "run/index.html#the-run-specification",
     "href": "run/index.html#the-run-specification",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "The run specification",
     "text": "The run specification\nStarting from a prepared bundle. Fields that are left out take their defaults.\nspec_version: 1\nrun:\n  name: myrun\n  seed: 20261203\npanel:\n  ancestry: EUR            # EUR or EAS\n  cohort: my cohort\nbundle: my_bundle.rds      # relative to the folder of this file\nchecks:\n  se_ratio: 10             # stop and ask about standard errors this many times too small\ngraph:\n  type: baselineLD         # baselineLD, or custom with a file of your own\n  k: 5\nfit:\n  flare_version: \"4.0.0\"   # the run fails if another version is installed\n  K: auto                  # auto, or a whole number\n  alpha: 1\n  lambda: 3\n  gamma: 5\n  extra_variance: true     # a variance per trait for effects on that trait alone\nvalidation:\n  gene_sets: [GO, Reactome]\nanswers: {}\nA misspelt field name is reported, not ignored."
   },
   {
     "objectID": "run/index.html#what-you-get",
     "href": "run/index.html#what-you-get",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "What you get",
     "text": "What you get\nmyrun.run/\n  run_spec.yaml      the specification with defaults and answers filled in\n  stages/            one folder per stage\n  logs/\n  questions.json     only when the run stopped to ask\n  report/            only when the run finished\n  diagnostics/       only when a stage failed\nreport/ is the report bundle: manifest.json with the versions and the checksums of all inputs and tables, status.json with the outcome and the messages of the run, and tables/. Open it in the report viewer; the page reads it in your browser."
   },
   {
     "objectID": "run/index.html#with-an-ai-assistant",
     "href": "run/index.html#with-an-ai-assistant",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "With an AI assistant",
-    "text": "With an AI assistant\nA skill that lets an AI coding assistant drive this pipeline through a fixed set of tools is being prepared. The division of labour stays the same with or without it: every number in a report comes from the pipeline, and what an assistant says beyond the report is not a result."
+    "text": "With an AI assistant\nThe local command-line assistant, flare-chat, can inspect reports and call pipeline tools. Numerical results come from the fitted report. Check any proposed biological interpretation against the source tables and relevant literature. The website has no active chat service."
   },
   {
     "objectID": "run/index.html#hosted-runs",
     "href": "run/index.html#hosted-runs",
-    "title": "Run FLARE on your own panel",
+    "title": "Pipeline documentation",
     "section": "Hosted runs",
     "text": "Hosted runs\nUploading a panel to this site and having it run here is planned for a later phase and needs a server. It does not exist yet."
   },
@@ -179,7 +179,7 @@
     "href": "help/index.html#what-a-fit-consists-of",
     "title": "Reading results",
     "section": "What a fit consists of",
-    "text": "What a fit consists of\nFLARE describes a table of effect estimates, variants by traits, with K factors. Two tables hold the result.\n\nLoadings: one number per trait and factor. The traits with a non-zero loading on a factor are the traits that the factor connects.\nScores: one number per variant and factor. The variants with a non-zero score on a factor are the variants that carry it.\n\nMost loadings and scores are exactly zero. That is what makes a factor readable: a few traits, and the variants behind them.\nSigns. The sign of a factor is arbitrary: changing the sign of all its loadings and all its scores gives the same fit. Read signs within a factor. Traits whose loadings have the same sign move together along that factor, and traits with opposite signs move against each other.\nNumbering. Factors are numbered within one fit. Factor 3 of one fit has nothing to do with factor 3 of another.\nFor an eQTL panel the rows are eQTLs and the columns are cell types. The pages are the same with those words."
+    "text": "What a fit consists of\nFLARE describes a table of effect estimates, variants by traits, with K factors. Two tables hold the result.\n\nLoadings: one number per trait and factor. The traits with a non-zero loading on a factor are the traits that the factor connects.\nScores: one number per variant and factor. The variants with a non-zero score on a factor are the variants that carry it.\n\nThe proportion of zero entries varies by panel. In BioBank Japan, 71% of trait loadings and 30% of variant scores are exactly zero across the 44 factors that passed the noise screen.\nSigns. The sign of a factor is arbitrary: changing the sign of all its loadings and all its scores gives the same fit. Read signs within a factor. Traits whose loadings have the same sign move together along that factor, and traits with opposite signs move against each other.\nNumbering. Factors are numbered within one fit. Factor 3 of one fit has nothing to do with factor 3 of another.\nFor an eQTL panel the rows are eQTLs and the columns are cell types. The pages are the same with those words."
   },
   {
     "objectID": "help/index.html#the-left-column",
