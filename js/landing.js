@@ -1,5 +1,6 @@
 // The atlas figure uses unrounded data. The film and gallery share their
 // original, compact data asset and never need a request to another site.
+import { initPlate } from "./plate.js";
 import { drawMatrix } from "./home-matrix.js";
 import { FORMATS, drawAmbient, drawFilm, drawTrack, filmSeconds, sceneAt, scenes } from "./film.js";
 
@@ -236,6 +237,10 @@ export async function initHome() {
   const still = (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) || query.has("still");
   if (still) document.body.classList.add("fxl-still");
   if (!query.has("solo")) {
+    initPlate(root).catch((error) => {
+      root.querySelector(".fxl-plate").hidden = true;
+      console.warn("Study illustration unavailable", error);
+    });
     drawMatrix(root.querySelector(".fxl-figure")).catch((error) => {
       // The static caption and direct link to the atlas remain usable.
       console.warn("The loading matrix is unavailable.", error);

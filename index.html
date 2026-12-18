@@ -48,7 +48,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-0c374b8295d5843bd52363a9cb257626.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-183a2e4824bc03bec2565cf8a805ad1c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-f070b09bbffba84f7f1c3f2d56c82273.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -102,6 +102,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Atlas</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./catalog/index.html"> 
+<span class="menu-text">Factor index</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./project/index.html"> 
 <span class="menu-text">Project a trait</span></a>
   </li>  
@@ -136,10 +140,96 @@ ul.task-list li input[type="checkbox"] {
 
 <link rel="stylesheet" href="home/landing.css">
 <div class="fxl" role="main">
-  <header class="fxl-intro">
-    <h1>Genetic factors across traits and cell types</h1>
-    <p>FLARE uses a graph of functional annotations to estimate trait loadings and variant scores from GWAS and eQTL summary statistics.</p>
-  </header>
+  <section class="fxl-cover" aria-labelledby="atlas-title">
+    <header class="fxl-intro">
+      <div class="fxl-copy">
+        <h1 id="atlas-title">Genetic factor atlas</h1>
+        <p>Explore <strong data-retained="">112</strong> factors across three studies. FLARE uses functional annotations to estimate trait loadings and variant scores from GWAS and eQTL summary statistics.</p>
+      </div>
+      <div class="fxl-lookup">
+        <form action="catalog/index.html" role="search" aria-label="Search the factor index">
+          <input type="search" name="query" placeholder="Search a trait, gene or variant" aria-label="Trait, cell type, factor, gene or variant" autocomplete="off">
+          <button type="submit" aria-label="Search factors">→</button>
+        </form>
+        <div class="fxl-suggest">
+          <a class="fxl-primary" href="catalog/index.html">Browse all factors</a>
+          <a href="catalog/index.html?query=APOE">APOE</a>
+          <a href="catalog/index.html?query=HbA1c">HbA1c</a>
+          <a href="catalog/index.html?query=CD4+TCM">CD4 TCM</a>
+        </div>
+      </div>
+    </header>
+
+    <figure class="fxl-plate figure" aria-label="Factor and chromosome map">
+      <div class="fxl-tools">
+        <div class="fxl-switch" role="group" aria-label="Study">
+          <button type="button" data-study="bbj120" aria-pressed="true">BioBank Japan <span>44</span></button>
+          <button type="button" data-study="panukbb137" aria-pressed="false">Pan-UK Biobank <span>42</span></button>
+          <button type="button" data-study="tenk10k" aria-pressed="false">TenK10K <span>26</span></button>
+        </div>
+        <div class="fxl-options">
+          <button type="button" class="fxl-key-open" aria-label="How to read this map" hidden=""><span aria-hidden="true">?</span> How to read</button>
+          <div class="fxl-modes" role="group" aria-label="Map layout">
+            <button type="button" data-mode="linear" aria-label="Linear map" title="Linear map" aria-pressed="true">
+              <svg viewbox="0 0 24 20" aria-hidden="true"><path d="M2 2h20M2 18h20M3 5c0 6 18 4 18 10M12 5v10M21 5c0 6-18 4-18 10"></path></svg>
+              Linear
+            </button>
+            <button type="button" data-mode="radial" aria-label="Circular map" title="Circular map" aria-pressed="false">
+              <svg viewbox="0 0 24 20" aria-hidden="true"><circle cx="12" cy="10" r="8"></circle><path d="M6 5q2 7 13 9M6 15q7-4 11-11M11 2q4 6-1 16"></path></svg>
+              Circular
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="fxl-map" data-mode="linear">
+        <div class="fxl-traces">
+          <div class="fxl-axis fxl-factor-axis" role="group" aria-label="Factors in this study"><span>Factor</span><div data-factors=""></div></div>
+          <div class="fxl-ribbons">
+            <canvas data-lines="" role="img" aria-describedby="plate-key" aria-label="Leading scores by factor and chromosome"></canvas>
+            <canvas data-highlight="" aria-hidden="true" hidden=""></canvas>
+            <a class="fxl-marker" data-lead="" hidden=""></a>
+          </div>
+          <div class="fxl-axis fxl-chr-axis" role="group" aria-label="Chromosomes"><span>Chr.</span><div data-chrs=""></div></div>
+        </div>
+        <div class="fxl-print" hidden="">
+          <canvas width="1536" height="1536" aria-describedby="circle-key" role="img" aria-label="Leading rows for each retained factor, grouped by chromosome"></canvas>
+          <div>
+            <h2 data-panel-name="">BioBank Japan</h2>
+            <p id="circle-key">Each inner dot is a retained factor. Its lines run to its 100 highest-ranked rows, grouped by chromosome. Rows are ordered by position and spaced evenly within each sector.</p>
+            <p>Sectors with more rows receive more space. Dots nearer the outer band rank higher.</p>
+            <a data-panel-index="" href="catalog/index.html?panel=bbj120">Browse factors in this study →</a>
+          </div>
+        </div>
+      </div>
+      <figcaption>
+        <div class="fxl-selection" aria-live="polite" aria-atomic="true">
+          <div data-overview="">
+            <strong data-panel-kind="">GWAS</strong>
+            <span data-panel-stats="">120 traits · 6,751 variants · 44 factors</span>
+          </div>
+          <div data-selection="" hidden=""></div>
+        </div>
+        <select class="fxl-picker" aria-label="Trace a factor or chromosome"></select>
+        <button type="button" class="fxl-clear" hidden="">Clear selection ×</button>
+        <a class="fxl-open" data-panel-open="" href="atlas/index.html?fit=bbj120-baselineLD">Open study <span aria-hidden="true">→</span></a>
+      </figcaption>
+      <div class="fxl-instructions">
+        <p data-hint="">Select a factor or chromosome to trace its connections. Each factor links to its top 100 variants by absolute score.</p>
+        <a href="#film" class="fxl-watch"><span aria-hidden="true"></span>Watch the film <small>1:01</small></a>
+      </div>
+      <dialog class="fxl-guide" aria-labelledby="plate-guide-heading">
+        <form method="dialog"><button type="submit" aria-label="Close figure key">×</button></form>
+        <h2 id="plate-guide-heading">Reading the map</h2>
+        <p id="plate-key">In the linear map, the top row shows factors that passed the noise screen. Each line connects a factor to one of its 100 highest-ranked rows by absolute score. The most opaque line marks rank 1. Colour identifies the chromosome. Each factor dot takes the colour of its leading row.</p>
+        <p data-panel-rows="">Each GWAS row represents a variant. Positions use GRCh37.</p>
+        <p>Chromosomes 1–22 have equal widths in the linear map. Within each chromosome, positions run from zero to the last position shown. Higher dots represent higher ranks. A row can appear for several factors.</p>
+        <p>Lines encode score rankings. They do not indicate physical contacts or establish causality. Factor numbers are specific to each study.</p>
+        <p>Choose a factor to trace its lines or a chromosome to find the factors that map to it. Use the arrow keys to move along an axis and Escape to clear the selection.</p>
+        <a href="help/index.html#noise-screen">About the noise screen →</a>
+      </dialog>
+      <p role="status"></p>
+    </figure>
+  </section>
 
   <div class="fxl-atlas">
     <section class="fxl-studies" aria-labelledby="studies">
@@ -182,7 +272,7 @@ ul.task-list li input[type="checkbox"] {
     <span>FLARE 4.0.0 · December 2026</span>
     <a href="about/index.html#data">Data sources</a>
     <a href="viewer/index.html?example=1" data-example-report="">Example report</a>
-    <a href="#film" class="fxl-watch">Watch the film</a>
+    <a href="catalog/index.html">Search all factors →</a>
   </nav>
 
   <section class="fxl-section" id="film" aria-labelledby="film-title">

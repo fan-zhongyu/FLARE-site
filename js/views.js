@@ -341,19 +341,25 @@ function factorTab(ctx, nouns) {
   // A reviewed name takes the place of the label of the pipeline, which stays
   // on the page: explanations refer to it ("its automatic name").
   const name = reviewedName(model, state.factor);
-  parts.push(keyValues([
-    ["Label", factorLabel(model, f) || "–"],
-    ["Basis of the label", name ? `name given on review (${label.reviewed}); see the explanation below` : (f.label_basis ?? "–")],
-    ...(name ? [["Automatic label", `${automaticLabel(model, f) || "–"} (${f.label_basis ?? "basis not recorded"})`]] : []),
-    ["Noise screen", `${screenText(f)} (statistic ${fmt(f.screen_statistic)}, threshold ${fmt(f.screen_threshold)})`],
-    [`${nouns.Cols} with a loading`, fmt(f.n_traits)],
-    [`${nouns.Rows} with a score`, fmt(f.n_variants)],
-  ]));
   if (label && label.text) {
     parts.push(`<div class="fx-explanation"><p>${esc(label.text)}</p><p class="fx-note">Written in advance` +
       `${label.date ? ` on ${esc(label.date)}` : ""}` +
       `${label.basis ? `, from ${esc(label.basis)}` : ""}${label.reviewed ? `; reviewed ${esc(label.reviewed)}` : "; not yet reviewed"}.</p></div>`);
   }
+  if (name && f.pass_screen && ctx.mode === "atlas" && ctx.fit && !ctx.example && ctx.fit.graph === "baselineLD") {
+    parts.push(`<a class="fx-trace-link" href="../index.html?panel=${esc(ctx.fit.panel)}&amp;trace=${esc(state.factor)}">Trace ${esc(state.factor)} on the chromosome map →</a>`);
+  }
+  const stats = keyValues([
+    ["Label", factorLabel(model, f) || "–"],
+    ["Basis of the label", name ? `name given on review (${label.reviewed})` : (f.label_basis ?? "–")],
+    ...(name ? [["Automatic label", `${automaticLabel(model, f) || "–"} (${f.label_basis ?? "basis not recorded"})`]] : []),
+    ["Noise screen", `${screenText(f)} (statistic ${fmt(f.screen_statistic)}, threshold ${fmt(f.screen_threshold)})`],
+    [`${nouns.Cols} with a loading`, fmt(f.n_traits)],
+    [`${nouns.Rows} with a score`, fmt(f.n_variants)],
+  ]);
+  parts.push(name && label.text && f.pass_screen
+    ? `<details class="fx-more fx-fit-stats"><summary>Factor statistics and original label</summary>${stats}</details>`
+    : stats);
   parts.push(`<h3>Loadings</h3>${barChart(loadings, { empty: `No ${nouns.col} loads on this factor.` })}` +
     `<p class="fx-note">${esc(scaleNote(model))}</p>`);
   parts.push(`<h3>Top ${esc(nouns.rows)}</h3>${table(lociColumns, loci.slice(0, 20), { empty: "No scores listed for this factor." })}`);
